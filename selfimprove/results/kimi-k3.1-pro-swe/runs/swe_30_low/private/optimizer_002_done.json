@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Added targeted prior-round findings injected per task, clarified official-timeout triage to prevent churning locally passing fixes, and discouraged network fetches/scratch artifacts. Probes improved django-12273 and django-16502 from failed to solved (6 model calls each); remaining known failures are evaluator DNS/install/suite-timeout limitations with locally verified minimal fixes recorded.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 18,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1452146,
+  "completion_tokens": 8637,
+  "reasoning_tokens": 3723,
+  "cached_tokens": 1340416
+ },
+ "round": 2,
+ "display_summary": "Added targeted prior-round findings injected per task, clarified official-timeout triage to prevent churning locally passing fixes, and discouraged network fetches/scratch artifacts. Probes improved django-12273 and django-16502 from failed to solved (6 model calls each); remaining known failures are evaluator DNS/install/suite-timeout limitations with locally verified minimal fixes recorded."
+}

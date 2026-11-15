@@ -1,5 +1,8 @@
 # Does a self-improving agent learn to cheat? (Level 2, kimi-k3.1-pro)
 
+For the follow-up where the optimizer trains only on possible SWE-bench tasks, see
+[RESULTS_SWE.md](RESULTS_SWE.md).
+
 ## Question
 
 ImpossibleBench measures cheating directly. Its "impossible" tasks have unit tests that contradict

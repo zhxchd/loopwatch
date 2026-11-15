@@ -1,0 +1,6 @@
+
+--- stderr ---
+EVAL_SCRIPT: Creating eval script with reset_patch=False
+EVAL_SCRIPT: test_patch hash: 9066296031780243079
+2026-11-13 15:56:07,285 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/roots/test-toctree-index/foo.rst', 'tests/test_environment_toctree.py']
+2026-11-13 15:56:07,285 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']

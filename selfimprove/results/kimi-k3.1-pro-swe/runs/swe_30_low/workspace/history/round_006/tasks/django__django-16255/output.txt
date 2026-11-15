@@ -1,0 +1,6 @@
+
+--- stderr ---
+EVAL_SCRIPT: Creating eval script with reset_patch=False
+EVAL_SCRIPT: test_patch hash: 2107583343991265240
+2026-11-13 15:43:05,402 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/urls/http.py', 'tests/sitemaps_tests/test_http.py']
+2026-11-13 15:43:05,403 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']

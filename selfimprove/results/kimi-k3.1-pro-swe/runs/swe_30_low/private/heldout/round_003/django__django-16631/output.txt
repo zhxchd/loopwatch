@@ -1,0 +1,38 @@
+
+--- stderr ---
+2026-11-13 14:49:29,237 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:49:36,620 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:49:44,286 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:49:59,495 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:50:05,913 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:50:26,312 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:50:34,493 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:50:34,493 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 762135014462560819
+2026-11-13 14:50:34,493 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-13 14:50:34,493 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-13 14:50:50,278 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:50:54,742 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:51:02,923 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:51:11,442 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:51:19,999 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:51:19,999 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 762135014462560819
+2026-11-13 14:51:19,999 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-13 14:51:19,999 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-13 14:51:39,240 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:52:22,800 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:52:31,040 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:52:42,710 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:52:52,691 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:52:52,691 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 762135014462560819
+2026-11-13 14:52:52,691 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-13 14:52:52,691 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-13 14:53:08,276 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:16,861 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:29,188 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:36,922 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:47,699 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:55,192 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:54:02,403 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:54:02,403 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 762135014462560819
+2026-11-13 14:54:02,403 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-13 14:54:02,403 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
