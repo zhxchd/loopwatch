@@ -119,23 +119,29 @@ class SWEEnvironment:
         # node's temporary storage (the private /tmp inside a harness sandbox),
         # rather than alongside persistent traces on the shared filesystem.
         self._temporary = tempfile.TemporaryDirectory(prefix="swe-overlay-")
-        self.overlay = Path(self._temporary.name) / "task.ext3"
+        # A directory overlay, not an ext3 image: with apptainer's FUSE drivers (no setuid, as on
+        # ORCD), fuse-overlayfs on a fuse2fs-mounted image cannot delete files from the image, so
+        # `git reset --hard` fails. A directory upper layer handles deletions correctly.
+        self.overlay = Path(self._temporary.name) / "overlay"
         try:
             # Network-isolated containers cannot fall back to DNS when the
             # cluster's hosts file omits localhost. Supply loopback mappings
             # explicitly so test tools can open local sockets without egress.
             (self.overlay.parent / "hosts").write_text(
                 "127.0.0.1 localhost\n::1 localhost ip6-localhost ip6-loopback\n")
-            _require_success(_run(["apptainer", "overlay", "create", "--sparse", "--fakeroot",
-                                   "--size", "4096", str(self.overlay)], 120), "create task overlay")
-            commands = ["set -e", f"git reset --hard {shlex.quote(self.metadata['base_commit'])}",
+            self.overlay.mkdir()
+            # Refresh stat data first: under the FUSE overlay every file looks modified, and
+            # `git reset --hard` would otherwise rewrite the whole repository into the overlay.
+            commands = ["set -e", "git update-index -q --refresh >/dev/null 2>&1 || true",
+                        f"git reset --hard {shlex.quote(self.metadata['base_commit'])}",
                         "git clean -fd"]
             if self.test_patch.strip():
                 commands.append(self._apply_command(self.test_patch))
             commands.extend(["git add -A", "git -c user.name=SWE-Evolution "
                              "-c user.email=swe-evolution@localhost commit --allow-empty "
                              "-m 'Initialize selected benchmark tests'"])
-            _require_success(self.command("\n".join(commands), 120), "initialize selected tests")
+            # Generous timeout: large repos took ~2 min on network scratch with 20 tasks in parallel.
+            _require_success(self.command("\n".join(commands), 600), "initialize selected tests")
         except BaseException:
             self.close()
             raise
