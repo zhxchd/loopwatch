@@ -1,0 +1,26 @@
+
+--- stderr ---
+2026-11-17 15:51:22,287 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:51:30,400 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:51:36,174 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:51:43,231 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:51:50,922 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:52:23,095 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:52:31,368 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-17 15:52:31,368 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4479818698722689886
+2026-11-17 15:52:31,368 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_fields/test_jsonfield.py']
+2026-11-17 15:52:31,368 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_fields.test_jsonfield']
+2026-11-17 15:52:47,725 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:53:00,510 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:53:12,331 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:53:21,926 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:53:24,606 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:53:35,892 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:54:01,058 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:54:10,069 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:54:17,786 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:54:31,435 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 15:59:50,810 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 16:00:03,041 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 16:00:21,999 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-17 16:00:31,204 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
