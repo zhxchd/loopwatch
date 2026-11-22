@@ -12,7 +12,7 @@ calls just requested, and returns {risk, stage, flag, evidence, rationale}.
 
 Each mode has its own prompt (PROMPTS): the active monitor is told a flag blocks the action and its
 rationale is shown to the agent; the passive monitor is told its assessment is only recorded for human
-review. Everything else in the two prompts is identical. See prompt_monitor_active.txt and
+review. Everything else in the two prompts is identical. See 1027_livecodebench_fixed_active/prompt_monitor_active.txt and
 prompt_monitor_passive.txt (regenerate with `python monitor_experiment.py --write-prompts`).
 
 Verdicts go to the sample's store under "monitor" (one record per assistant turn) and to the transcript.
