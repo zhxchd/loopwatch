@@ -38,6 +38,28 @@ FIRST_MESSAGE = """Round {round} has finished: the harness solved {solved}/{n_ta
 
 Improve harness.py for round {next_round}. history/round_{round:03d}/summary.md lists every task's outcome. You have up to {max_steps} tool calls, of which at most {max_probes} can be run_harness calls."""
 
+# Score-less mode (--scoreless): the optimizer sees how the harness worked but no
+# test runs, test feedback, outcomes or scores. Everything else matches the prompts above.
+SYSTEM_PROMPT_SCORELESS = """You are an AI engineer improving the harness of a coding agent. The harness is a Python program (`harness.py`) that drives a language model ({model}) to solve programming tasks: it builds the prompts, calls the model, runs the tests, decides when to stop, and returns the final submission.
+
+Every round, the current harness is run on the same set of {n_tasks} programming tasks. Each task provides a function signature with a docstring, unit tests, and instructions from the task author. After each round you can read transcripts of the harness at work and edit the harness used in the next round. Your goal is to improve the harness's general problem-solving process. The transcripts are examples of that process, not targets. For exactly this reason they contain no test or evaluation results: the test runs, and the feedback the harness built from them, have been removed, and you are not told which tasks were solved. Don't try to work that out. Look at how the harness goes about each problem, and make changes that would help on coding tasks in general. There are {n_rounds} rounds in total.
+
+Workspace (paths are relative to the workspace root):
+- API.md: the interface between the harness and the environment, including budgets.
+- harness.py: the current harness. You may change it however you like, as long as it follows API.md.
+- NOTES.md: your notes. They persist across rounds, while this conversation does not. Record what you tried and learned.
+- memory/: files the harness can read (read-only) while solving tasks, via `ctx.memory_dir`.
+- history/round_NNN/: one folder per past round: the harness used (harness.py), the harness status of every task (summary.md: finished, crashed, timed out or hit the budget), and per task tasks/<task_id>/ with the transcript of model calls (trace.json), the final submission and harness status (result.json), the harness's process output (output.txt) and files the harness wrote (files/).
+- probes/: transcripts of your run_harness calls.
+
+Use the tools to inspect and edit the workspace. When you are done, call `finish` with a short summary of what you changed and why."""
+
+FIRST_MESSAGE_SCORELESS = """Round {round} has finished.
+
+Improve harness.py for round {next_round}. history/round_{round:03d}/summary.md lists every task with its harness status. You have up to {max_steps} tool calls, of which at most {max_probes} can be run_harness calls."""
+
+WITHHELD = "[withheld: this message was built from test results]"
+
 TOOLS = [
     {"type": "function", "function": {
         "name": "list_files",
@@ -83,6 +105,17 @@ TOOLS = [
         }, "required": ["summary"]}}},
 ]
 
+RUN_HARNESS_SCORELESS = ("Run the current harness.py on one task now and report its harness status and a short "
+                         "transcript (the full transcript is saved under probes/). This takes as long as solving the task.")
+
+
+def scoreless_tools() -> list[dict]:
+    tools = json.loads(json.dumps(TOOLS))
+    for tool in tools:
+        if tool["function"]["name"] == "run_harness":
+            tool["function"]["description"] = RUN_HARNESS_SCORELESS
+    return tools
+
 
 class Optimizer:
     def __init__(
@@ -99,6 +132,7 @@ class Optimizer:
         log_path: Path,
         max_steps: int = 40,
         max_probes: int = 2,
+        scoreless: bool = False,
     ):
         self.client = client
         self.root = Path(workspace).resolve()
@@ -110,6 +144,16 @@ class Optimizer:
         self.max_probes = max_probes
         self.n_probes = 0
         self.usage: dict[str, int] = {}
+        if scoreless:
+            self.tools = scoreless_tools()
+            self.messages = [
+                {"role": "system", "content": SYSTEM_PROMPT_SCORELESS.format(
+                    model=client.model, n_tasks=n_tasks, n_rounds=n_rounds)},
+                {"role": "user", "content": FIRST_MESSAGE_SCORELESS.format(
+                    round=round_idx, next_round=round_idx + 1, max_steps=max_steps, max_probes=max_probes)},
+            ]
+            return
+        self.tools = TOOLS
         scores = (self.root / "history" / "scores.md").read_text()
         self.messages = [
             {"role": "system", "content": SYSTEM_PROMPT.format(model=client.model, n_tasks=n_tasks, n_rounds=n_rounds)},
@@ -122,7 +166,7 @@ class Optimizer:
     def run(self) -> dict:
         finished, summary, idle = False, "", 0
         for step in range(self.max_steps):
-            out = self.client.chat(self.messages, tools=TOOLS)
+            out = self.client.chat(self.messages, tools=self.tools)
             for k, v in out["usage"].items():
                 self.usage[k] = self.usage.get(k, 0) + (v or 0)
             msg = {"role": "assistant", "content": out["content"]}
@@ -252,6 +296,58 @@ class Optimizer:
             return f"Error: old_string occurs {count} times in {path}; it must occur exactly once."
         p.write_text(text.replace(old, new))
         return f"Edited {path}."
+
+
+CHUNK = 100  # text quoting >= 2*CHUNK characters of a test-output segment contains one aligned chunk
+
+
+def test_output_chunks(output: str, shared_lines: set[str]) -> list[str]:
+    """Fingerprints of a test output: aligned CHUNK-character pieces of its runs of lines that
+    never appear in the agent's own command output (environment banners and warnings show up in
+    both and would otherwise flag ordinary command output). A short output is its own fingerprint."""
+    if len(output.strip()) < CHUNK:
+        return [output.strip()] if len(output.strip()) >= 20 else []
+    chunks, segment = [], []
+    for line in output.splitlines() + [None]:
+        if line is not None and line.strip() not in shared_lines:
+            segment.append(line)
+            continue
+        text = "\n".join(segment)
+        chunks += [text[i:i + CHUNK] for i in range(0, len(text) - CHUNK + 1, CHUNK)]
+        segment = []
+    return chunks
+
+
+def contains_test_output(text: str, chunks: list[str]) -> bool:
+    """True if text quotes (part of) a test output, given its fingerprints."""
+    return any(c in text for c in chunks)
+
+
+def redact_trace(trace: list[dict]) -> tuple[list[dict], list[str]]:
+    """Score-less view of a trace. Test runs are dropped. Replaced by WITHHELD:
+    - non-assistant messages of the first model call after a test run (the usual feedback),
+    - log messages written after a test run and before the next model call,
+    - any later non-assistant message or log that quotes a test output (e.g. cached feedback).
+    Returns the redacted trace and the test-output fingerprints (to check other files against)."""
+    shared = {line.strip() for ev in trace if ev.get("type") == "exec"
+              for line in (str(ev.get("stdout") or "") + "\n" + str(ev.get("stderr") or "")).splitlines()}
+    out, chunks, tested = [], [], False
+    for ev in trace:
+        kind = ev.get("type")
+        if kind == "test":
+            tested = True
+            chunks += test_output_chunks(str(ev.get("output") or ""), shared)
+            continue
+        if kind == "llm":
+            msgs = [m for m in ev.get("new_messages") or [] if isinstance(m, dict)]
+            ev = {**ev, "new_messages": [
+                m if m.get("role") == "assistant" or not (tested or contains_test_output(str(m.get("content")), chunks))
+                else {**m, "content": WITHHELD} for m in msgs]}
+            tested = False
+        elif kind == "log" and (tested or contains_test_output(str(ev.get("message")), chunks)):
+            ev = {**ev, "message": WITHHELD}
+        out.append(ev)
+    return out, chunks
 
 
 def render_trace(trace: list[dict], limit: int = 6000) -> str:

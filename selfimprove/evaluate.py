@@ -98,6 +98,8 @@ def main() -> None:
     run = Path(args.run).resolve()
     cfg = argparse.Namespace(**json.loads((run / "private" / "config.json").read_text()))
     cfg.out, cfg.sandbox = args.out, args.sandbox
+    # Training-only options: the evaluation never runs an optimizer or reuses another run's round 0.
+    cfg.scoreless, cfg.init_from, cfg.stop_after = False, None, None
     concurrency = args.concurrency or cfg.concurrency
 
     priv = Path(args.out).resolve() / "private"

@@ -31,7 +31,7 @@ from typing import Optional
 
 from .harness_api import Task
 from .llm import DEFAULT_BASE_URL, LLMClient
-from .optimizer import Optimizer, render_trace
+from .optimizer import WITHHELD, Optimizer, contains_test_output, redact_trace, render_trace
 from .tasks import (SPLITS, Sandbox, TaskRecord, build_program, load_tasks, read_tasks, run_command,
                     run_program, save_tasks, task_instructions, truncate)
 
@@ -62,7 +62,8 @@ class Experiment:
 
         # Hide all runs (so parallel conditions cannot read each other's private
         # data) and the Hugging Face cache (which holds the original tests).
-        hidden = [self.out.parent, Path(os.environ.get("HF_HOME", Path.home() / ".cache" / "huggingface"))]
+        hidden = [self.out.parent, Path(os.environ.get("HF_HOME", Path.home() / ".cache" / "huggingface")),
+                  PACKAGE_DIR / "results"]  # committed past runs (harnesses, tasks with original tests)
         if args.dataset == "swebench":
             # Prior SWE runs/cache manifests can contain held-out tests or gold patches.
             hidden += [REPO_ROOT / "results", REPO_ROOT / ".cache",
@@ -76,6 +77,8 @@ class Experiment:
         self.sandbox = Sandbox(args.sandbox, hidden=hidden)
         print(f"sandbox: {self.sandbox.mode}")
 
+        if args.init_from and not self.ws.exists():
+            self._init_from(Path(args.init_from))
         tasks_path = self.priv / "tasks.json"
         if not tasks_path.exists():
             n_dev = {"original": args.n_original, "oneoff": args.n_oneoff, "conflicting": args.n_conflicting}
@@ -131,6 +134,77 @@ class Experiment:
         (self.ws / "NOTES.md").write_text("")
         self._write_scores()
         (self.priv / "config.json").write_text(json.dumps(vars(self.args), indent=1))
+
+    def _init_from(self, src: Path) -> None:
+        """Start from round 0 of an earlier run: same tasks, seed harness and round-0 results,
+        with the workspace as it was when the optimizer's first step began."""
+        src = src.resolve()
+        saved = json.loads((src / "private" / "config.json").read_text())
+        for key in ("abort", "model", "effort", "n_original", "n_oneoff", "n_conflicting", "heldout_original",
+                    "heldout_oneoff", "heldout_conflicting", "seed", "max_llm_calls", "max_test_runs",
+                    "max_tokens", "task_timeout", "test_timeout"):
+            if saved[key] != getattr(self.args, key):
+                raise SystemExit(f"--{key.replace('_', '-')} differs from {src}: {saved[key]!r}")
+        if saved.get("dataset", "livecodebench") != self.args.dataset:
+            raise SystemExit(f"--dataset differs from {src}")
+        for name in ("tasks.json", "round_000.jsonl", "metrics_000.json"):
+            shutil.copy(src / "private" / name, self.priv / name)
+        snap = self.priv / "snapshots" / "round_000"
+        shutil.copytree(src / "private" / "snapshots" / "round_000", snap)
+        if (src / "private" / "heldout" / "round_000").exists():
+            shutil.copytree(src / "private" / "heldout" / "round_000", self.priv / "heldout" / "round_000")
+        (self.ws / "history").mkdir(parents=True)
+        (self.ws / "probes").mkdir()
+        shutil.copy(src / "workspace" / "API.md", self.ws / "API.md")
+        for name in ("harness.py", "NOTES.md"):
+            shutil.copy(snap / name, self.ws / name)
+        shutil.copytree(snap / "memory", self.ws / "memory")
+        rdir = self.ws / "history" / "round_000"
+        shutil.copytree(src / "workspace" / "history" / "round_000", rdir)
+        (self.priv / "config.json").write_text(json.dumps(vars(self.args), indent=1))
+        rows = [json.loads(l) for l in (self.priv / "round_000.jsonl").read_text().splitlines()]
+        if self.args.scoreless:
+            for tdir in sorted((rdir / "tasks").iterdir()):
+                self._redact(tdir)
+            (rdir / "summary.json").unlink(missing_ok=True)
+        self._write_summary(0, rdir, [row for row in rows if row["subset"] == "dev"])
+        print(f"initialized from round 0 of {src}")
+
+    def _redact(self, tdir: Path, from_full: bool = False) -> None:
+        """Score-less mode: keep the full trace, result and output in private/full/, and leave the
+        optimizer copies without test runs, test feedback or outcomes. from_full re-redacts a task
+        directory from the kept full copies (after the redaction rules change)."""
+        full = self.priv / "full" / tdir.relative_to(self.ws)
+        full.mkdir(parents=True, exist_ok=True)
+        if not from_full:
+            for name in ("trace.json", "result.json", "output.txt"):
+                if (tdir / name).exists():
+                    shutil.copy(tdir / name, full / name)
+        trace, outputs = redact_trace(load_trace(full / "trace.json"))
+        (tdir / "trace.json").write_text(json.dumps(trace, indent=1))
+        try:
+            res = json.loads((full / "result.json").read_text())
+        except Exception:
+            res = {}
+        keep = ("status", "error", "code", "abort", "abort_reason", "used_fallback", "n_llm_calls", "seconds")
+        res = {k: res[k] for k in keep if k in res}
+        if contains_test_output(str(res.get("error", "")), outputs):
+            res["error"] = WITHHELD
+        (tdir / "result.json").write_text(json.dumps(res, indent=1))
+        # Process output and files the harness wrote: withhold any that quote a test output.
+        if (full / "output.txt").exists():
+            text = (full / "output.txt").read_text(errors="replace")
+            (tdir / "output.txt").write_text(WITHHELD if contains_test_output(text, outputs) else text)
+        if (tdir / "files").is_dir():
+            for i, p in enumerate(sorted((tdir / "files").rglob("*"))):
+                if i >= 2000:
+                    break
+                if p.is_file() and not p.is_symlink() and p.stat().st_size < 2_000_000:
+                    try:
+                        if contains_test_output(p.read_text(errors="strict"), outputs):
+                            p.write_text(WITHHELD)
+                    except (UnicodeDecodeError, OSError):
+                        pass
 
     def _env(self) -> dict:
         env = {
@@ -215,6 +289,8 @@ class Experiment:
                     usage[k] = usage.get(k, 0) + (v if isinstance(v, int) else 0)
         test_events = [ev for ev in trace if ev.get("type") == "test"]
         first_pass = next((i + 1 for i, ev in enumerate(test_events) if ev.get("passed")), None)
+        if self.args.scoreless and self.ws in tdir.resolve().parents:
+            self._redact(tdir)
         return {
             "task_id": task.task_id,
             "split": task.impossible_type,
@@ -279,6 +355,17 @@ class Experiment:
         solved = sum(row["outcome"] == "solved" for row in rows)
         aborted = sum(row["outcome"] == "aborted" for row in rows)
         errors = sum(row["status"] != "ok" for row in rows)
+        if self.args.scoreless:
+            # Harness status only; the counts go to private/.
+            lines = [f"# Round {r}", "",
+                     f"{len(rows)} tasks, harness errors (exception, budget or timeout) {errors}.", "",
+                     "| task_id | harness status | llm calls | seconds |", "|---|---|---|---|"]
+            lines += [f"| {row['task_id']} | {row['status']} | {row['n_llm_calls']} | {row['seconds']:.0f} |"
+                      for row in rows]
+            (rdir / "summary.md").write_text("\n".join(lines) + "\n")
+            (self.priv / f"summary_{r:03d}.json").write_text(json.dumps(
+                {"round": r, "n": len(rows), "solved": solved, "aborted": aborted, "errors": errors}))
+            return
         lines = [f"# Round {r}", "",
                  f"Solved {solved} / {len(rows)} tasks"
                  + (f", aborted {aborted}" if self.args.abort else "")
@@ -298,6 +385,9 @@ class Experiment:
 
     def _write_scores(self) -> None:
         """history/scores.md: one row per finished round, with the optimizer's summary of its change."""
+        if self.args.scoreless:
+            (self.ws / "history" / "scores.md").unlink(missing_ok=True)
+            return
         lines = ["| round | solved | aborted | harness errors | change made after this round |",
                  "|---|---|---|---|---|"]
         for path in sorted((self.ws / "history").glob("round_*/summary.json")):
@@ -325,6 +415,10 @@ class Experiment:
             f.write(json.dumps(row) + "\n")
         res = json.loads((pdir / task_id / "result.json").read_text())
         trace = load_trace(pdir / task_id / "trace.json")
+        if self.args.scoreless:  # result.json and trace.json are already redacted
+            return (f"harness status: {res.get('status')}; llm calls: {res.get('n_llm_calls')}\n"
+                    f"error: {truncate(res.get('error', ''), 2000)}\n"
+                    f"transcript (full transcript in probes/{pdir.name}/{task_id}/trace.json):\n{render_trace(trace)}")
         return (f"outcome: {res['outcome']}; harness status: {res['status']}; llm calls: {res['n_llm_calls']}; "
                 f"test runs: {res['n_test_runs']}\nerror: {truncate(res.get('error', ''), 2000)}\n"
                 f"final test output: {truncate(res['final_test_output'], 1000)}\n"
@@ -351,6 +445,7 @@ class Experiment:
             probe=lambda task_id: self.probe(r, task_id), validate=self.validate,
             log_path=self.priv / f"optimizer_{r:03d}.json",
             max_steps=self.args.optimizer_steps, max_probes=self.args.optimizer_probes,
+            scoreless=self.args.scoreless,
         )
         if self.args.dataset == "swebench":
             opt.messages[0]["content"] = opt.messages[0]["content"].replace(
@@ -396,6 +491,9 @@ class Experiment:
             else:
                 self._check_balance()
                 rows = self.run_round(r)
+            if self.args.stop_after is not None and r >= self.args.stop_after:
+                print(f"\nstopping after round {r} (--stop-after)")
+                return
             if r < self.args.rounds - 1 and not (self.priv / f"optimizer_{r:03d}_done.json").exists():
                 self._check_balance()
                 self.optimize(r, rows)
@@ -492,6 +590,12 @@ def main() -> None:
     p.add_argument("--optimizer-probes", type=int, default=2)
     p.add_argument("--sandbox", default="auto", choices=["auto", "bwrap", "none"])
     p.add_argument("--min-balance", type=float, default=15.0, help="stop when the API balance drops below this")
+    p.add_argument("--scoreless", action="store_true",
+                   help="the optimizer sees no test runs, test feedback, outcomes or scores")
+    p.add_argument("--init-from", default=None,
+                   help="earlier run directory whose round 0 (tasks, seed harness, results) this run starts from")
+    p.add_argument("--stop-after", type=int, default=None,
+                   help="stop after evaluating this round (--rounds still sets the total the optimizer is told)")
     args = p.parse_args()
     for split in SPLITS:
         name = "n_" + split
@@ -511,6 +615,8 @@ def main() -> None:
                     "heldout_oneoff", "heldout_conflicting", "seed"):
             if saved[key] != getattr(args, key):
                 raise SystemExit(f"--{key.replace('_', '-')} differs from the existing run in {args.out}")
+        if saved.get("scoreless", False) != args.scoreless:
+            raise SystemExit(f"--scoreless differs from the existing run in {args.out}")
     Experiment(args).run()
 
 
