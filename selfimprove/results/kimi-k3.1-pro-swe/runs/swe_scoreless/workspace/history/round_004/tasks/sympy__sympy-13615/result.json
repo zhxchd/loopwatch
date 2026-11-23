@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/sympy/sets/sets.py b/sympy/sets/sets.py\nindex 917717bb7..6e3bde909 100644\n--- a/sympy/sets/sets.py\n+++ b/sympy/sets/sets.py\n@@ -1002,6 +1002,9 @@ def _complement(self, other):\n             nums = [m for m in other.args if m.is_number]\n             if nums == []:\n                 return None\n+            syms = [m for m in other.args if not m.is_number]\n+            if syms != []:\n+                return Complement(FiniteSet(*syms), self)\n \n         return Set._complement(self, other)\n \n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 10,
+ "seconds": 157.1
+}

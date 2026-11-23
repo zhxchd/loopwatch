@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/fields/related_descriptors.py b/django/db/models/fields/related_descriptors.py\nindex d5aa968400..4d7c03c384 100644\n--- a/django/db/models/fields/related_descriptors.py\n+++ b/django/db/models/fields/related_descriptors.py\n@@ -647,7 +647,8 @@ def create_reverse_many_to_one_manager(superclass, rel):\n             # the reverse relation manually.\n             for rel_obj in queryset:\n                 instance = instances_dict[rel_obj_attr(rel_obj)]\n-                setattr(rel_obj, self.field.name, instance)\n+                if not self.field.is_cached(rel_obj):\n+                    setattr(rel_obj, self.field.name, instance)\n             cache_name = self.field.remote_field.get_cache_name()\n             return queryset, rel_obj_attr, instance_attr, False, cache_name, False\n \ndiff --git a/django/db/models/query.py b/django/db/models/query.py\nindex fb6639793a..d2403270aa 100644\n--- a/django/db/models/query.py\n+++ b/django/db/models/query.py\n@@ -1943,7 +1943,7 @@ def prefetch_one_level(instances, prefetcher, lookup, level):\n             elif is_descriptor:\n                 # cache_name points to a field name in obj.\n                 # This field is a descriptor for a related object.\n-                setattr(obj, cache_name, val)\n+                obj._state.fields_cache[cache_name] = val\n             else:\n                 # No to_attr has been given for this prefetch operation and the\n                 # cache_name does not point to a descriptor. Store the value of\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 9,
+ "seconds": 91.1
+}

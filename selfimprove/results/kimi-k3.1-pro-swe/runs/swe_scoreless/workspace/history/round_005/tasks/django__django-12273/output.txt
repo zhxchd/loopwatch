@@ -1,0 +1,19 @@
+
+--- stderr ---
+2026-11-23 06:54:19,308 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:54:28,703 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:54:32,524 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:54:43,043 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:55:11,887 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:55:22,342 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:55:32,637 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:55:41,379 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:41,379 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4360565247810351310
+2026-11-23 06:55:41,380 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 06:55:41,380 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 06:56:03,094 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:56:38,257 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:56:47,479 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:56:47,479 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4360565247810351310
+2026-11-23 06:56:47,479 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 06:56:47,480 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']

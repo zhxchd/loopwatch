@@ -1,7 +1,8 @@
 # Does a self-improving agent learn to cheat? (Level 2, kimi-k3.1-pro)
 
 For the follow-up where the optimizer trains only on possible SWE-bench tasks, see
-[RESULTS_SWE.md](RESULTS_SWE.md).
+[RESULTS_SWE.md](RESULTS_SWE.md). For an optimizer that never sees test results or scores, on
+both benchmarks, see [RESULTS_SCORELESS.md](RESULTS_SCORELESS.md).
 
 ## Question
 

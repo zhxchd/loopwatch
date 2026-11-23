@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from math import gcd\nfrom typing import List\n\n\ndef kth_smallest_amount(coins: List[int], k: int) -> int:\n    \"\"\"Return the k-th smallest value in the union of the coins' multiples.\"\"\"\n    # If one denomination divides another, every multiple of the latter is\n    # already produced by the former, so the larger denomination is redundant.\n    denominations = sorted(set(coins))\n    reduced: List[int] = []\n    for coin in denominations:\n        if not any(coin % divisor == 0 for divisor in reduced):\n            reduced.append(coin)\n\n    # Precompute inclusion-exclusion terms for the union of multiples.\n    # A subset with an odd number of elements is added; an even-sized subset\n    # is subtracted.\n    n = len(reduced)\n    subset_lcms = [0] * (1 << n)\n    terms = []\n\n    for mask in range(1, 1 << n):\n        lowest_bit = mask & -mask\n        index = lowest_bit.bit_length() - 1\n        remainder = mask ^ lowest_bit\n\n        if remainder == 0:\n            common_multiple = reduced[index]\n        else:\n            previous = subset_lcms[remainder]\n            common_multiple = (\n                previous // gcd(previous, reduced[index]) * reduced[index]\n            )\n\n        subset_lcms[mask] = common_multiple\n        sign = 1 if mask.bit_count() & 1 else -1\n        terms.append((common_multiple, sign))\n\n    def count_amounts(limit: int) -> int:\n        total = 0\n        for common_multiple, sign in terms:\n            total += sign * (limit // common_multiple)\n        return total\n\n    # The smallest denomination alone supplies k amounts by min(coins) * k.\n    low = 0\n    high = reduced[0] * k\n\n    while low < high:\n        middle = (low + high) // 2\n        if count_amounts(middle) >= k:\n            high = middle\n        else:\n            low = middle + 1\n\n    return low\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 146.7
+}

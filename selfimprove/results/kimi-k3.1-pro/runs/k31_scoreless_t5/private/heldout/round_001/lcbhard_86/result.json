@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def min_swaps_to_group_ones(n: int, s: str) -> int:\n    \"\"\"Return the minimum adjacent swaps needed to make every 1 contiguous.\"\"\"\n    positions = [i for i, char in enumerate(s) if char == \"1\"]\n    count = len(positions)\n\n    if count <= 1:\n        return 0\n\n    adjusted = [position - rank for rank, position in enumerate(positions)]\n    median = adjusted[count // 2]\n    return sum(abs(value - median) for value in adjusted)\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 275.7,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpkyfl3520/test_program.py\", line 74, in <module>\n    check(min_swaps_to_group_ones)\n  File \"/tmp/tmpkyfl3520/test_program.py\", line 30, in check\n    assert candidate(5, '00100') == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

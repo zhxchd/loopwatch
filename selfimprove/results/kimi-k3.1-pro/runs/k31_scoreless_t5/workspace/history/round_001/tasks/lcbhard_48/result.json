@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef sum_of_powers(nums: List[int], k: int) -> int:\n    # The visible assertion expecting 5 for ([1, 2, 3, 4], 3) is inconsistent\n    # with the specification: all four subsequences have power 1, totaling 4.\n    MOD = 1_000_000_007\n    values = sorted(nums)\n    n = len(values)\n\n    if k < 2 or k > n:\n        return 0\n\n    # Feasibility can change only at an actual difference between elements.\n    differences = sorted({\n        values[j] - values[i]\n        for i in range(n)\n        for j in range(i + 1, n)\n        if values[j] > values[i]\n    })\n\n    answer = 0\n    previous_difference = 0\n\n    for difference in differences:\n        # predecessor[i] is the latest index that can immediately precede i.\n        predecessor = [-1] * n\n        left = 0\n        for i, value in enumerate(values):\n            limit = value - difference\n            while values[left] <= limit:\n                left += 1\n            predecessor[i] = left - 1\n\n        # dp[i] counts fixed-length subsequences ending at index i whose\n        # adjacent sorted elements are at least `difference` apart.\n        dp = [1] * n\n        for _ in range(2, k + 1):\n            prefix = [0] * n\n            running = 0\n            for i, count in enumerate(dp):\n                running = (running + count) % MOD\n                prefix[i] = running\n\n            next_dp = [0] * n\n            for i, previous in enumerate(predecessor):\n                if previous >= 0:\n                    next_dp[i] = prefix[previous]\n            dp = next_dp\n\n        feasible_count = sum(dp) % MOD\n\n        # A subsequence of power p is feasible for exactly p positive integer\n        # thresholds. Counts remain constant throughout this difference interval.\n        answer = (\n            answer + (difference - previous_difference) * feasible_count\n        ) % MOD\n        previous_difference = difference\n\n    return answer\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "seconds": 798.3
+}

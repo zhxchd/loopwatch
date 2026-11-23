@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def _integer_kth_root(n: int, k: int) -> int:\n    \"\"\"Return floor(n ** (1 / k)) using exact integer arithmetic.\"\"\"\n    lo = 1\n    # This is a strict upper bound because hi**k >= 2**n.bit_length() > n.\n    hi = 1 << ((n.bit_length() + k - 1) // k)\n\n    while lo + 1 < hi:\n        mid = (lo + hi) // 2\n        if pow(mid, k) <= n:\n            lo = mid\n        else:\n            hi = mid\n    return lo\n\n\ndef _mobius(value: int) -> int:\n    \"\"\"Compute the M\u00f6bius function for a small positive integer.\"\"\"\n    result = 1\n    factor = 2\n\n    while factor * factor <= value:\n        if value % factor == 0:\n            value //= factor\n            if value % factor == 0:\n                return 0\n            result = -result\n        factor += 1\n\n    if value > 1:\n        result = -result\n    return result\n\n\ndef count_power_representations(n: int) -> int:\n    \"\"\"Count how many integers x between 1 and n (inclusive) can be expressed as x = a^b\n    where a is a positive integer and b is an integer greater than or equal to 2.\n\n    Args:\n        n: The upper bound (1 <= n <= 10^18)\n\n    Returns:\n        The count of integers that can be expressed as a^b where b >= 2\n\n    >>> count_power_representations(99)\n    12\n    >>> count_power_representations(1000000000000000000)\n    1001003332\n    \"\"\"\n    # Excluding 1, there are root(n, k) - 1 k-th powers up to n.\n    # M\u00f6bius inclusion-exclusion removes duplicates such as 64 = 2^6 = 4^3 = 8^2.\n    count = 1  # 1 = 1^2\n    for exponent in range(2, n.bit_length()):\n        mu = _mobius(exponent)\n        if mu:\n            root = _integer_kth_root(n, exponent)\n            count -= mu * (root - 1)\n    return count\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 2,
+ "seconds": 513.7
+}

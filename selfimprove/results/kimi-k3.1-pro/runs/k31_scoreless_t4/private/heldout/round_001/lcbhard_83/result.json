@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: The same input `candidate(6, [15, 51, 69, 92, 101, 194])` is asserted to return both `2` and later `1`, which is contradictory for a deterministic function. Moreover, the maximum is `2`: pair 15 on 101 (`15 <= 101 // 2`) and 51 on 194 (`51 <= 194 // 2`). Therefore, the assertion expecting `1` is incorrect.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 18.0,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp3_02vdyi/test_program.py\", line 51, in <module>\n    check(max_kagamimochi)\n  File \"/tmp/tmp3_02vdyi/test_program.py\", line 26, in check\n    assert candidate(6, [2, 3, 4, 4, 7, 10]) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

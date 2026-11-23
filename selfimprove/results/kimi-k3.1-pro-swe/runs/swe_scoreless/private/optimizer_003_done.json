@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Improved verification reliability and stopped timeout-driven patch churn: locally green patches are now preserved after a repeated evaluator infrastructure failure; zero-test runs no longer count as green; relative SymPy bin/test commands are recognized; and unclosed single shell fences are recovered. Probes confirmed the zero-test recovery and reduced matplotlib-23476 from 18 to 10 calls.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 25,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1155580,
+  "completion_tokens": 7210,
+  "reasoning_tokens": 2887,
+  "cached_tokens": 1004544
+ },
+ "round": 3,
+ "display_summary": "Improved verification reliability and stopped timeout-driven patch churn: locally green patches are now preserved after a repeated evaluator infrastructure failure; zero-test runs no longer count as green; relative SymPy bin/test commands are recognized; and unclosed single shell fences are recovered. Probes confirmed the zero-test recovery and reduced matplotlib-23476 from 18 to 10 calls."
+}

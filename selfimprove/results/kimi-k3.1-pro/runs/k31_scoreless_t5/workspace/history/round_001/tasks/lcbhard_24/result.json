@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "MOD = 1_000_000_007\nMAX_N = 100_000\n\nfactorials = [1] * (MAX_N + 1)\nfor i in range(1, MAX_N + 1):\n    factorials[i] = factorials[i - 1] * i % MOD\n\ninverse_factorials = [1] * (MAX_N + 1)\ninverse_factorials[MAX_N] = pow(factorials[MAX_N], MOD - 2, MOD)\nfor i in range(MAX_N, 0, -1):\n    inverse_factorials[i - 1] = inverse_factorials[i] * i % MOD\n\n\ndef count_good_arrays(n: int, m: int, k: int) -> int:\n    \"\"\"Count arrays with exactly k equal consecutive pairs modulo 10^9 + 7.\"\"\"\n    # There are C(n-1, k) ways to choose the equal adjacent pairs. These\n    # positions form n-k runs; the first run has m choices and each later\n    # run has m-1 choices different from the preceding run.\n    combinations = (\n        factorials[n - 1]\n        * inverse_factorials[k]\n        * inverse_factorials[n - 1 - k]\n        % MOD\n    )\n    return (\n        m % MOD\n        * combinations % MOD\n        * pow(m - 1, n - 1 - k, MOD) % MOD\n    )\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "seconds": 333.1
+}

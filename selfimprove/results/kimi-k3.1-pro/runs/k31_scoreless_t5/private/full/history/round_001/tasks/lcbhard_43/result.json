@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 3,
+ "n_test_runs": 0,
+ "seconds": 252.6,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpho91mdjp/test_program.py\", line 67, in <module>\n    check(min_weight_hamiltonian_walk)\n  File \"/tmp/tmpho91mdjp/test_program.py\", line 32, in check\n    assert candidate(3, 4, [(1, 2, 5), (2, 1, -3), (2, 3, -4), (3, 1, 100)]) == -2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/sql/query.py b/django/db/models/sql/query.py\nindex 8419dc0d54..27b8497c07 100644\n--- a/django/db/models/sql/query.py\n+++ b/django/db/models/sql/query.py\n@@ -266,7 +266,7 @@ class Query(BaseExpression):\n     @property\n     def has_select_fields(self):\n         return bool(\n-            self.select or self.annotation_select_mask or self.extra_select_mask\n+            self.select or self.values_select or self.extra_select_mask\n         )\n \n     @cached_property\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 18,
+ "seconds": 169.3
+}

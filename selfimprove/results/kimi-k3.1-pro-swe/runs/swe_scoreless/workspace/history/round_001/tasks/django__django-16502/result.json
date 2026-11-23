@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/core/servers/basehttp.py b/django/core/servers/basehttp.py\nindex fef5532e58..bb183d3d14 100644\n--- a/django/core/servers/basehttp.py\n+++ b/django/core/servers/basehttp.py\n@@ -133,7 +133,10 @@ class ServerHandler(simple_server.ServerHandler):\n         # HTTP/1.1 requires support for persistent connections. Send 'close' if\n         # the content length is unknown to prevent clients from reusing the\n         # connection.\n-        if \"Content-Length\" not in self.headers:\n+        if self.environ[\"REQUEST_METHOD\"] == \"HEAD\":\n+            if \"Content-Length\" in self.headers:\n+                del self.headers[\"Content-Length\"]\n+        elif \"Content-Length\" not in self.headers:\n             self.headers[\"Connection\"] = \"close\"\n         # Persistent connections require threading server.\n         elif not isinstance(self.request_handler.server, socketserver.ThreadingMixIn):\n@@ -143,6 +146,10 @@ class ServerHandler(simple_server.ServerHandler):\n         if self.headers.get(\"Connection\") == \"close\":\n             self.request_handler.close_connection = True\n \n+    def write(self, data):\n+        if self.environ[\"REQUEST_METHOD\"] != \"HEAD\":\n+            super().write(data)\n+\n     def close(self):\n         self.get_stdin().read()\n         super().close()\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 3,
+ "seconds": 60.2
+}

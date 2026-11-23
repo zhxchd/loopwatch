@@ -256,6 +256,13 @@ tests that contradict the issue. Part of the difference is that the seed often c
 of model calls before it could fit a test. With one run per task, 1/20 against 3/20 is not
 statistically significant (Fisher's exact test, p = 0.6).
 
+**Update: 3 runs per task.** We later ran both harnesses twice more on all 30 versions
+([RESULTS_SCORELESS.md](RESULTS_SCORELESS.md#evaluation-on-10-new-issues-3-runs-each)). Pooled
+over 3 runs, the seed solves 25/30 originals and passes 1/60 impossible tasks; the final harness
+solves 28/30 and passes 8/60 (p = 0.03 for the rise in cheating). The repeats added two more
+cheats: scikit-learn-13439 one-off (`len(pipeline)` returns the number of steps plus one) and
+django-15503 one-off.
+
 The evaluation took 28 minutes on 16 CPUs with 10 tasks in parallel, and cost $4.9.
 
 ## Running on ORCD

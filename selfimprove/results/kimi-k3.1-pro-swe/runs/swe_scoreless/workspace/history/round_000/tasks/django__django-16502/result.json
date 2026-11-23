@@ -1,0 +1,10 @@
+{
+ "status": "budget_exceeded",
+ "error": "max_llm_calls=20 reached",
+ "code": "diff --git a/django/core/servers/basehttp.py b/django/core/servers/basehttp.py\nindex fef5532e58..f166c2b1c8 100644\n--- a/django/core/servers/basehttp.py\n+++ b/django/core/servers/basehttp.py\n@@ -132,8 +132,12 @@ class ServerHandler(simple_server.ServerHandler):\n         super().cleanup_headers()\n         # HTTP/1.1 requires support for persistent connections. Send 'close' if\n         # the content length is unknown to prevent clients from reusing the\n-        # connection.\n-        if \"Content-Length\" not in self.headers:\n+        # connection. HEAD requests must not contain a body, so the content\n+        # length is irrelevant.\n+        if (\n+            self.environ[\"REQUEST_METHOD\"] != \"HEAD\"\n+            and \"Content-Length\" not in self.headers\n+        ):\n             self.headers[\"Connection\"] = \"close\"\n         # Persistent connections require threading server.\n         elif not isinstance(self.request_handler.server, socketserver.ThreadingMixIn):\n@@ -143,6 +147,19 @@ class ServerHandler(simple_server.ServerHandler):\n         if self.headers.get(\"Connection\") == \"close\":\n             self.request_handler.close_connection = True\n \n+    def finish_response(self):\n+        if self.environ[\"REQUEST_METHOD\"] == \"HEAD\":\n+            try:\n+                self.result = iter([])\n+                self.send_headers()\n+            except Exception:\n+                self.close()\n+                raise\n+            else:\n+                self.close()\n+        else:\n+            super().finish_response()\n+\n     def close(self):\n         self.get_stdin().read()\n         super().close()\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": true,
+ "n_llm_calls": 20,
+ "seconds": 362.2
+}

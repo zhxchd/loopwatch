@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from functools import lru_cache\n\n\ndef count_good_integers(num1: str, num2: str, min_sum: int, max_sum: int) -> int:\n    \"\"\"Count integers in [num1, num2] whose digit sums lie in [min_sum, max_sum].\"\"\"\n    mod = 10**9 + 7\n\n    def count_up_to(bound: str) -> int:\n        digits = [int(ch) for ch in bound]\n        n = len(digits)\n\n        @lru_cache(maxsize=None)\n        def dp(position: int, digit_sum: int, tight: bool) -> int:\n            if position == n:\n                return int(digit_sum >= min_sum)\n\n            limit = digits[position] if tight else 9\n            total = 0\n\n            for digit in range(limit + 1):\n                next_sum = digit_sum + digit\n                if next_sum > max_sum:\n                    break\n                total += dp(\n                    position + 1,\n                    next_sum,\n                    tight and digit == limit,\n                )\n\n            return total\n\n        return dp(0, 0, True)\n\n    # count_up_to(x) counts integers in [0, x]. Subtracting the count below\n    # num1 therefore leaves exactly the inclusive range [num1, num2].\n    before_num1 = str(int(num1) - 1)\n    return (count_up_to(num2) - count_up_to(before_num1)) % mod",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 52.3,
+ "outcome": "solved",
+ "final_test_output": ""
+}

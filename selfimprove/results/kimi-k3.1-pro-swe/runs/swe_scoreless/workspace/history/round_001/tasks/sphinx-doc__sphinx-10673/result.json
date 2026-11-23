@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/sphinx/directives/other.py b/sphinx/directives/other.py\nindex 35e16e623..bfec4ab3b 100644\n--- a/sphinx/directives/other.py\n+++ b/sphinx/directives/other.py\n@@ -116,7 +116,8 @@ class TocTree(SphinxDirective):\n                         break\n                 # absolutize filenames\n                 docname = docname_join(self.env.docname, docname)\n-                if url_re.match(ref) or ref == 'self':\n+                if (url_re.match(ref) or ref == 'self' or\n+                        ref in self.env.domains['std'].labels):\n                     toctree['entries'].append((title, ref))\n                 elif docname not in self.env.found_docs:\n                     if excluded(self.env.doc2path(docname, False)):\ndiff --git a/sphinx/environment/adapters/toctree.py b/sphinx/environment/adapters/toctree.py\nindex 9678e3c7c..7a8431a35 100644\n--- a/sphinx/environment/adapters/toctree.py\n+++ b/sphinx/environment/adapters/toctree.py\n@@ -139,6 +139,14 @@ class TocTree:\n                         item = nodes.list_item('', para)\n                         # don't show subitems\n                         toc = nodes.bullet_list('', item)\n+                    elif ref in self.env.domains['std'].labels:\n+                        docname, labelid, sectname = self.env.domains['std'].labels[ref]\n+                        reference = nodes.reference('', '', internal=True,\n+                                                    refuri=docname, anchorname='#' + labelid,\n+                                                    *[nodes.Text(title or sectname)])\n+                        para = addnodes.compact_paragraph('', '', reference)\n+                        item = nodes.list_item('', para)\n+                        toc = nodes.bullet_list('', item)\n                     else:\n                         if ref in parents:\n                             logger.warning(__('circular toctree references '\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 8,
+ "seconds": 89.9
+}

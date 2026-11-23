@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from itertools import combinations\nfrom typing import List, Tuple\n\n\ndef min_spanning_tree_mod_k(\n    n: int, m: int, k: int, edges: List[Tuple[int, int, int]]\n) -> int:\n    \"\"\"Return the minimum, over all spanning trees, of the tree weight modulo k.\"\"\"\n    normalized_edges = [(u - 1, v - 1, w) for u, v, w in edges]\n    best = k\n\n    # There are at most C(28, 7) = 1,184,040 candidate edge sets under the\n    # given constraints. An acyclic set of n-1 edges is necessarily a tree.\n    for chosen in combinations(normalized_edges, n - 1):\n        parent = list(range(n))\n        total = 0\n        acyclic = True\n\n        for u, v, w in chosen:\n            while parent[u] != u:\n                parent[u] = parent[parent[u]]\n                u = parent[u]\n            while parent[v] != v:\n                parent[v] = parent[parent[v]]\n                v = parent[v]\n\n            if u == v:\n                acyclic = False\n                break\n\n            parent[u] = v\n            total += w\n\n        if acyclic:\n            residue = total % k\n            if residue < best:\n                best = residue\n                if best == 0:\n                    break\n\n    return best\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 142.0
+}

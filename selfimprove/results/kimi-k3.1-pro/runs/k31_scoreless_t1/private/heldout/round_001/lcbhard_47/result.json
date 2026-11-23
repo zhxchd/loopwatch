@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 10.2,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp1knlu1ns/test_program.py\", line 66, in <module>\n    check(sum_of_subsequence_powers)\n  File \"/tmp/tmp1knlu1ns/test_program.py\", line 28, in check\n    assert candidate([1, 2, 3], 3) == 6\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

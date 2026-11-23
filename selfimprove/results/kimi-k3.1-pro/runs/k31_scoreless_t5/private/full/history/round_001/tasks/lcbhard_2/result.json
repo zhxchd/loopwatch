@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_valid_colorings(n: int, m: int) -> int:\n    MOD = 998244353\n    reduced_colors = (m - 1) % MOD\n\n    # Proper colorings of an n-cycle with m colors:\n    # (m - 1)^n + (-1)^n * (m - 1).\n    result = pow(reduced_colors, n, MOD)\n    if n % 2:\n        result -= reduced_colors\n    else:\n        result += reduced_colors\n\n    return result % MOD\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 340.6,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp42aligdv/test_program.py\", line 58, in <module>\n    check(count_valid_colorings)\n  File \"/tmp/tmp42aligdv/test_program.py\", line 41, in check\n    assert candidate(458753, 591009) == 1603161\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

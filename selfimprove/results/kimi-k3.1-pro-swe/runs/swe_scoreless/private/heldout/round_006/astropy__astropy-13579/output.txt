@@ -1,0 +1,25 @@
+
+--- stderr ---
+2026-11-23 07:14:39,555 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:14:57,081 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:15:09,080 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:15:24,118 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:15:33,843 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:16:04,079 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:16:19,846 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:16:47,104 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:16:57,978 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:17:11,701 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:17:21,130 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:21,130 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2958780946116198730
+2026-11-23 07:17:21,130 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:17:21,130 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:17:42,459 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:17:51,426 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:17:57,630 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:18:26,532 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:18:38,946 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:18:47,816 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:47,816 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2958780946116198730
+2026-11-23 07:18:47,816 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:18:47,816 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']

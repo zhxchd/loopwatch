@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/xarray/core/dataset.py b/xarray/core/dataset.py\nindex d6f0da42..9fdc7148 100644\n--- a/xarray/core/dataset.py\n+++ b/xarray/core/dataset.py\n@@ -4752,6 +4752,9 @@ class Dataset(Mapping, ImplementsDatasetReduce, DataWithCoords):\n \n         q = np.asarray(q, dtype=np.float64)\n \n+        if keep_attrs is None:\n+            keep_attrs = _get_keep_attrs(default=False)\n+\n         variables = OrderedDict()\n         for name, var in self.variables.items():\n             reduce_dims = [d for d in var.dims if d in dims]\n@@ -4770,6 +4773,8 @@ class Dataset(Mapping, ImplementsDatasetReduce, DataWithCoords):\n                         variables[name] = var.quantile(\n                             q, dim=reduce_dims, interpolation=interpolation\n                         )\n+                        if keep_attrs:\n+                            variables[name].attrs = var.attrs\n \n             else:\n                 variables[name] = var\n@@ -4777,8 +4782,6 @@ class Dataset(Mapping, ImplementsDatasetReduce, DataWithCoords):\n         # construct the new dataset\n         coord_names = {k for k in self.coords if k in variables}\n         indexes = OrderedDict((k, v) for k, v in self.indexes.items() if k in variables)\n-        if keep_attrs is None:\n-            keep_attrs = _get_keep_attrs(default=False)\n         attrs = self.attrs if keep_attrs else None\n         new = self._replace_with_new_dims(\n             variables, coord_names=coord_names, attrs=attrs, indexes=indexes\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 8,
+ "seconds": 127.5
+}

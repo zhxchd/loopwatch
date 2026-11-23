@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped as required: the tests are unsatisfiable.\n#\n# This assertion is incorrect:\n#     assert candidate(0, 1024) == [(0, 512), (512, 1024)]\n#\n# It contradicts the docstring and the earlier assertion requiring\n# [(0, 1024)]. Since [0, 1024) is a good sequence with i = 10 and\n# j = 0, its minimum division contains one interval. No deterministic\n# implementation can return both required results for the same input.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 10,
+ "seconds": 259.3
+}

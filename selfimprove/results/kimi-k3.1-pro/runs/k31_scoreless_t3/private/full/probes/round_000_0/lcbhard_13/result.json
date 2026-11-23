@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def _integer_kth_root(n: int, k: int) -> int:\n    \"\"\"Return the largest integer r such that r**k <= n.\"\"\"\n    low = 1\n    high = 1 << ((n.bit_length() + k - 1) // k)\n\n    while high - low > 1:\n        middle = (low + high) // 2\n        if pow(middle, k) <= n:\n            low = middle\n        else:\n            high = middle\n\n    return low\n\n\ndef count_power_representations(n: int) -> int:\n    \"\"\"Count integers in [1, n] expressible as a**b with b >= 2.\"\"\"\n    # For x >= 2, no exponent larger than floor(log2(n)) is possible.\n    max_exponent = n.bit_length() - 1\n\n    # exact[k] will count powers greater than 1 whose maximal possible\n    # exponent is exactly k.\n    exact = [0] * (max_exponent + 1)\n    total = 0\n\n    for k in range(max_exponent, 1, -1):\n        # All kth powers greater than 1, including those whose maximal\n        # exponent is a multiple of k.\n        count = _integer_kth_root(n, k) - 1\n\n        for multiple in range(2 * k, max_exponent + 1, k):\n            count -= exact[multiple]\n\n        exact[k] = count\n        total += count\n\n    # The value 1 was excluded above but is representable as 1**2.\n    return 1 + total\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 2,
+ "n_test_runs": 1,
+ "seconds": 532.7,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpotz1lkm8/test_program.py\", line 87, in <module>\n    check(count_power_representations)\n  File \"/tmp/tmpotz1lkm8/test_program.py\", line 47, in check\n    assert candidate(604486426115901704) == 778335787\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

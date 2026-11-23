@@ -1,0 +1,11 @@
+
+--- stderr ---
+2026-11-23 06:51:29,965 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:51:37,238 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:51:44,332 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:51:55,906 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:52:07,693 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:52:14,629 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:52:14,629 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2086223783553995190
+2026-11-23 06:52:14,629 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/foo.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/index.rst']
+2026-11-23 06:52:14,629 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']

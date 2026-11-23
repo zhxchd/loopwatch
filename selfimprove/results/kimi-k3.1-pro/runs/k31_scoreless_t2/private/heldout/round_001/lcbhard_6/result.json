@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 311.2,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmphy33558o/test_program.py\", line 62, in <module>\n    check(can_tile_grid)\n  File \"/tmp/tmphy33558o/test_program.py\", line 30, in check\n    assert candidate(5, 5, 5, [(1, 1), (3, 3), (4, 4), (2, 3), (2, 5)]) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

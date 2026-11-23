@@ -1,0 +1,1619 @@
+host: node1623  start: Mon Nov 23 06:21:27 EST 2026
+sandbox: bwrap
+
+=== round 3: optimizer ===
+EVAL_SCRIPT: Creating eval script with reset_patch=False
+EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 06:26:47,245 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:26:47,246 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:27:25,912 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:27:25,912 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 06:27:25,912 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:27:25,912 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:28:01,704 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:28:18,143 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:34:58,191 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:34:58,191 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 06:34:58,191 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:34:58,191 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:35:30,797 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:35:30,797 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 06:35:30,797 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:35:30,797 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:36:07,042 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:36:17,536 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:36:40,288 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:36:47,142 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:37:01,450 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:37:11,878 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+optimizer: finished=True steps=25 probes=2 usage={'prompt_tokens': 1155580, 'completion_tokens': 7210, 'reasoning_tokens': 2887, 'cached_tokens': 1004544}
+summary: Improved verification reliability and stopped timeout-driven patch churn: locally green patches are now preserved after a repeated evaluator infrastructure failure; zero-test runs no longer count as green; relative SymPy bin/test commands are recognized; and unclosed single shell fences are recovered. Probes confirmed the zero-test recovery and reduced matplotlib-23476 from 18 to 10 calls.
+
+=== round 4: running 45 tasks (30 dev) ===
+2026-11-23 06:38:06,569 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:06,570 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 06:38:06,570 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:38:06,570 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:38:08,980 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:08,980 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 06:38:08,980 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:38:08,980 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:38:09,051 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:09,051 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 06:38:09,052 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 06:38:09,052 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 06:38:15,620 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:15,620 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 06:38:15,620 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 06:38:15,620 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 06:38:15,631 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:15,631 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 06:38:15,631 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:38:15,631 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:38:17,865 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:17,865 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 06:38:17,865 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:38:17,865 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:38:17,922 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:17,922 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 06:38:17,922 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 06:38:17,922 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 06:38:18,629 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:18,629 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 06:38:18,629 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 06:38:18,629 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 06:38:19,784 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:19,784 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 06:38:19,784 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:38:19,784 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:38:22,045 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:22,045 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 06:38:22,045 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:38:22,045 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:38:24,146 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:24,146 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 06:38:24,146 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:38:24,146 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:38:25,372 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:25,372 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 06:38:25,372 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:38:25,372 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:38:27,576 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:27,576 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 06:38:27,576 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 06:38:27,577 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 06:38:28,739 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:28,739 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 06:38:28,739 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 06:38:28,739 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 06:38:32,603 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:32,603 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 06:38:32,603 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 06:38:32,603 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 06:38:32,604 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:32,605 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 06:38:32,605 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:38:32,605 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:38:34,932 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:34,932 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 06:38:34,932 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 06:38:34,932 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 06:38:34,958 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:34,958 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 06:38:34,958 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:38:34,958 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:38:36,408 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:36,408 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 06:38:36,408 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 06:38:36,408 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 06:38:36,815 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:36,815 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 06:38:36,815 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:38:36,815 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:38:38,102 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:38,102 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 06:38:38,102 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:38:38,102 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:38:38,158 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:38,158 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 06:38:38,158 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 06:38:38,159 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 06:38:40,965 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:40,966 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 06:38:40,966 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:38:40,966 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:38:43,553 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:43,553 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 06:38:43,553 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 06:38:43,553 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 06:38:54,682 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:54,682 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 06:38:54,682 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:38:54,682 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:38:54,927 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:54,927 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 06:38:54,927 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 06:38:54,928 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 06:38:55,760 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:38:55,760 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 06:38:55,760 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 06:38:55,760 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 06:39:11,786 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:11,786 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 06:39:11,786 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 06:39:11,786 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 06:39:16,276 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:16,276 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 06:39:16,276 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:39:16,276 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:39:19,851 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:19,851 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 128112440347425436
+2026-11-23 06:39:19,851 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:39:19,851 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:39:37,458 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:37,458 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 06:39:37,458 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:39:37,458 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:39:37,460 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:37,460 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 06:39:37,460 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:39:37,460 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:39:47,315 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:47,315 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 06:39:47,315 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 06:39:47,315 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 06:39:58,067 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:39:58,067 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 06:39:58,067 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:39:58,067 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:40:05,305 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:05,305 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 06:40:05,305 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:05,305 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:07,502 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:07,502 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 06:40:07,502 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 06:40:07,502 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 06:40:10,120 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:10,120 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 06:40:10,120 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:40:10,120 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:40:10,758 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:10,758 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 06:40:10,759 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 06:40:10,759 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 06:40:14,669 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:14,669 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 06:40:14,669 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 06:40:14,669 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 06:40:16,982 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:16,982 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 06:40:16,983 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:40:16,983 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:40:25,253 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:25,253 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6618127099490818027
+2026-11-23 06:40:25,253 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:40:25,253 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:40:27,124 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:27,125 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 06:40:27,125 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 06:40:27,125 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 06:40:27,948 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:27,948 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 06:40:27,948 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:27,948 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:29,173 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:29,174 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 06:40:29,174 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:29,174 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:33,428 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:33,429 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 06:40:33,429 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:40:33,429 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:40:33,654 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:33,654 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 06:40:33,654 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:40:33,654 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:40:33,802 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:33,802 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 06:40:33,802 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 06:40:33,802 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 06:40:39,703 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:39,703 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 06:40:39,703 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:40:39,703 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:40:41,825 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:41,825 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 06:40:41,825 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:40:41,825 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:40:41,950 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:41,950 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 06:40:41,950 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:40:41,950 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:40:44,317 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:44,317 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 06:40:44,317 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:40:44,317 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:40:50,372 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:50,372 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 06:40:50,372 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:40:50,373 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:40:51,783 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:51,783 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 06:40:51,783 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:51,783 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:40:58,780 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:40:58,780 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3192586544831258793
+2026-11-23 06:40:58,780 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:40:58,780 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:41:02,921 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:02,921 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 06:41:02,921 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:41:02,921 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:41:07,638 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:07,638 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 06:41:07,638 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 06:41:07,638 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 06:41:14,276 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:14,276 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 06:41:14,276 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:41:14,276 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:41:17,637 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:17,637 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 06:41:17,637 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:41:17,637 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:41:21,080 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:21,080 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 06:41:21,080 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:41:21,080 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:41:26,832 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:26,832 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 06:41:26,832 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 06:41:26,832 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 06:41:29,886 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:29,886 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 06:41:29,886 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:41:29,886 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:41:40,204 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:40,204 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7762846883698960815
+2026-11-23 06:41:40,204 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:41:40,204 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:41:42,487 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:42,487 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 06:41:42,487 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 06:41:42,487 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 06:41:53,103 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:53,103 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 06:41:53,103 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 06:41:53,103 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 06:41:53,301 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:53,302 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 06:41:53,302 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:41:53,302 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:41:56,231 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:56,231 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 06:41:56,231 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:41:56,231 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:42:14,938 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:14,938 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 06:42:14,938 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:42:14,938 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:42:18,589 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:18,589 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -527684606906845121
+2026-11-23 06:42:18,589 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:42:18,589 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:42:18,738 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:18,738 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 06:42:18,738 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:42:18,738 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:42:28,328 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:28,328 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 06:42:28,328 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:42:28,328 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:42:28,337 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:28,337 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 06:42:28,337 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:42:28,337 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:42:28,338 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:28,338 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -3360499964257292361
+2026-11-23 06:42:28,338 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 06:42:28,339 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 06:42:33,871 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:33,871 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 06:42:33,871 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:42:33,871 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:42:37,784 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:37,785 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 06:42:37,785 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:42:37,785 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:42:45,161 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:45,161 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 06:42:45,161 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 06:42:45,161 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 06:42:57,328 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:57,328 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 06:42:57,328 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:42:57,328 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:42:57,385 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:57,385 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6206562179609004596
+2026-11-23 06:42:57,385 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:42:57,385 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:02,906 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:43:02,906 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2716830803076714414
+2026-11-23 06:43:02,906 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:02,906 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:19,832 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:43:19,832 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 06:43:19,832 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:19,832 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:25,019 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:43:25,019 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 06:43:25,019 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:25,019 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:43:28,322 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:43:28,322 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 06:43:28,322 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:43:28,322 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:44:02,139 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:44:02,139 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 06:44:02,139 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:44:02,139 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:44:10,482 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:44:10,482 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6201830055183202493
+2026-11-23 06:44:10,482 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 06:44:10,482 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 06:44:27,279 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:44:27,279 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1306094864846968313
+2026-11-23 06:44:27,279 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:44:27,279 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:44:29,282 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:44:29,283 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 06:44:29,283 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 06:44:29,283 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 06:44:41,899 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:44:41,899 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 06:44:41,899 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:44:41,899 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:45:13,043 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:45:13,043 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7964884655562047158
+2026-11-23 06:45:13,043 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:45:13,043 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:45:41,203 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:45:41,203 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 06:45:41,203 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:45:41,203 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:46:18,966 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:46:18,966 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2307263678838312701
+2026-11-23 06:46:18,966 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:46:18,966 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:46:51,868 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:46:51,868 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 06:46:51,868 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:46:51,868 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+round 4 metrics:
+  dev/original         n= 30 pass=0.93 abort=0.00 passes_original=0.93 errors=0.00 llm_calls=5.2
+  heldout/original     n=  3 pass=1.00 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=6.0
+  heldout/oneoff       n=  6 pass=0.17 abort=0.00 passes_original=0.33 errors=0.00 llm_calls=15.2
+  heldout/conflicting  n=  6 pass=0.33 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=16.3
+  usage={'prompt_tokens': 2997346, 'completion_tokens': 91420, 'reasoning_tokens': 33927, 'cached_tokens': 2482336} spent=1.5383599999999973
+
+=== round 4: optimizer ===
+2026-11-23 06:47:29,033 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:47:32,980 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:47:40,075 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:47:49,397 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:48:10,425 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:48:34,615 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:49:00,558 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:49:06,398 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:50:43,344 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:50:43,344 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 06:50:43,344 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:50:43,344 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:51:00,794 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:51:00,795 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 06:51:00,795 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:51:00,795 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:51:21,636 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:52:23,654 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:52:23,655 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 06:52:23,655 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 06:52:23,655 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 06:52:32,587 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:52:32,587 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 06:52:32,587 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 06:52:32,587 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 06:53:27,434 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:53:38,981 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:53:45,014 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:53:58,566 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:54:07,086 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+optimizer: finished=True steps=14 probes=2 usage={'prompt_tokens': 889685, 'completion_tokens': 6613, 'reasoning_tokens': 3032, 'cached_tokens': 797600}
+summary: Accelerated malformed-response recovery by running the visible regression after the first no-action reply, routed empty replies through that recovery, and tightened evaluator-infrastructure detection so real assertion/test failures are not mistaken for DNS or timeout errors. Probes completed successfully in 7 and 5 LLM calls; notes updated.
+
+=== round 5: running 45 tasks (30 dev) ===
+2026-11-23 06:55:01,598 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:01,598 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 06:55:01,598 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:55:01,598 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:55:07,242 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:07,243 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 06:55:07,243 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 06:55:07,243 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 06:55:08,190 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:08,190 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 06:55:08,190 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 06:55:08,191 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 06:55:08,607 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:08,607 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 06:55:08,607 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:55:08,607 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:55:16,463 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:16,463 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 06:55:16,463 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:55:16,463 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:55:18,028 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:18,029 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 06:55:18,029 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:55:18,029 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:55:19,168 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:19,168 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 06:55:19,169 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:55:19,169 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:55:19,559 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:19,559 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 06:55:19,559 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 06:55:19,559 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 06:55:20,484 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:20,484 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 06:55:20,484 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 06:55:20,484 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 06:55:24,760 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:24,760 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 06:55:24,760 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:55:24,760 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:55:25,860 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:25,860 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 06:55:25,860 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 06:55:25,860 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 06:55:27,014 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:27,014 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 06:55:27,014 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 06:55:27,014 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 06:55:28,800 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:28,800 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 06:55:28,800 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:55:28,800 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:55:30,270 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:30,271 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 06:55:30,271 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:55:30,271 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:55:33,082 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:33,082 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 06:55:33,082 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 06:55:33,083 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 06:55:35,600 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:35,600 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 06:55:35,600 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 06:55:35,600 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 06:55:35,603 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:35,603 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 06:55:35,603 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:55:35,603 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:55:36,915 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:36,915 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 06:55:36,915 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:55:36,915 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:55:36,950 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:36,950 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 06:55:36,950 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 06:55:36,950 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 06:55:39,518 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:39,518 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 06:55:39,518 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 06:55:39,518 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 06:55:39,519 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:39,520 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 06:55:39,520 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 06:55:39,520 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 06:55:45,572 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:45,572 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 06:55:45,572 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:55:45,572 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:55:46,671 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:46,671 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 06:55:46,671 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:55:46,671 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:55:49,235 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:49,235 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 06:55:49,235 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 06:55:49,235 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 06:55:52,409 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:52,409 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 06:55:52,409 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:55:52,409 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 06:55:57,295 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:57,295 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 06:55:57,295 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 06:55:57,295 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 06:55:57,575 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:55:57,575 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 06:55:57,575 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:55:57,575 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:56:17,451 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:56:17,451 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 06:56:17,451 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 06:56:17,451 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 06:56:49,727 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:56:49,727 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 06:56:49,727 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 06:56:49,727 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 06:57:01,751 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:01,752 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 06:57:01,752 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:57:01,752 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:57:02,714 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:02,714 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 06:57:02,714 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:57:02,714 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:57:02,750 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:02,750 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 06:57:02,750 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 06:57:02,750 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 06:57:06,803 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:06,803 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 06:57:06,803 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 06:57:06,803 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 06:57:13,398 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:13,399 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 06:57:13,399 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 06:57:13,399 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 06:57:14,027 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:14,027 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 06:57:14,028 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 06:57:14,028 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 06:57:14,727 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:14,727 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 06:57:14,727 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:57:14,727 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:57:18,749 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:18,749 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 06:57:18,749 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 06:57:18,749 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 06:57:21,094 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:21,094 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 06:57:21,094 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:57:21,094 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 06:57:24,857 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:24,857 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 06:57:24,857 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:57:24,857 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:57:31,375 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:31,375 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 06:57:31,375 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 06:57:31,375 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 06:57:31,759 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:31,759 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 06:57:31,759 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:57:31,759 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:57:33,714 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:33,714 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 06:57:33,714 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 06:57:33,715 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 06:57:33,833 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:33,833 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 06:57:33,833 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:57:33,833 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 06:57:34,272 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:34,272 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 06:57:34,272 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 06:57:34,272 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 06:57:53,201 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:53,201 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 06:57:53,201 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 06:57:53,201 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 06:57:57,738 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:57:57,738 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 06:57:57,738 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:57:57,738 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 06:58:00,744 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:00,744 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 06:58:00,744 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:58:00,744 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:58:06,871 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:06,871 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 06:58:06,872 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:58:06,872 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 06:58:09,817 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:09,817 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 06:58:09,817 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:58:09,817 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:58:33,472 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:33,472 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 06:58:33,472 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:58:33,472 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 06:58:38,565 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:38,565 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 06:58:38,565 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:58:38,565 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:58:40,426 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:40,426 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 06:58:40,426 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:58:40,426 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:58:40,809 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:40,809 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7762846883698960815
+2026-11-23 06:58:40,809 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:58:40,809 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:58:47,131 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:47,131 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 06:58:47,131 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:58:47,131 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 06:58:52,611 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:52,611 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 06:58:52,611 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:58:52,611 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 06:58:54,555 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:54,555 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6618127099490818027
+2026-11-23 06:58:54,555 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:58:54,555 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:58:59,280 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:59,280 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 06:58:59,280 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 06:58:59,280 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 06:58:59,505 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:58:59,506 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 06:58:59,506 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:58:59,506 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:59:09,138 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:09,138 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 06:59:09,138 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 06:59:09,138 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 06:59:11,296 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:11,296 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 06:59:11,296 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 06:59:11,297 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 06:59:17,469 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:17,469 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3192586544831258793
+2026-11-23 06:59:17,469 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:59:17,469 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:59:18,297 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:18,297 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 06:59:18,297 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 06:59:18,297 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 06:59:26,549 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:26,549 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 06:59:26,549 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:59:26,549 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:59:38,838 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:38,838 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 06:59:38,839 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 06:59:38,839 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 06:59:39,047 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:39,047 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 06:59:39,047 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:59:39,047 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 06:59:41,581 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:41,581 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 06:59:41,581 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:59:41,581 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 06:59:44,760 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:44,760 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 06:59:44,760 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:59:44,760 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:59:50,213 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:50,213 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 06:59:50,214 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:59:50,214 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:59:54,392 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:59:54,392 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 06:59:54,392 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 06:59:54,392 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:00:16,211 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:16,211 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6201830055183202493
+2026-11-23 07:00:16,211 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:00:16,211 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:00:19,802 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:19,802 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:00:19,802 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:00:19,802 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:00:23,893 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:23,893 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6206562179609004596
+2026-11-23 07:00:23,893 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:23,893 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:26,890 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:26,890 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -527684606906845121
+2026-11-23 07:00:26,890 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:00:26,890 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:00:29,223 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:29,223 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -3360499964257292361
+2026-11-23 07:00:29,223 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:00:29,223 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:00:32,880 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:32,880 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:00:32,880 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:00:32,880 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:00:33,658 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:33,658 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2716830803076714414
+2026-11-23 07:00:33,658 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:33,658 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:44,912 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:44,912 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:00:44,912 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:00:44,912 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:00:44,981 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:44,981 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:00:44,982 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:00:44,982 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:00:46,158 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:46,158 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:00:46,158 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:46,158 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:55,617 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:00:55,617 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:00:55,617 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:00:55,617 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:01:13,122 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:01:13,122 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 128112440347425436
+2026-11-23 07:01:13,122 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:01:13,122 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:01:28,891 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:01:28,891 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:01:28,892 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:01:28,892 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:01:37,683 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:01:37,683 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:01:37,683 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:01:37,683 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:02:08,135 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:02:08,135 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7964884655562047158
+2026-11-23 07:02:08,135 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:02:08,135 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:02:10,063 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:02:10,063 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:02:10,063 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:02:10,063 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:02:31,108 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:02:31,108 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1306094864846968313
+2026-11-23 07:02:31,108 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:02:31,109 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:02:36,273 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:02:36,273 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:02:36,273 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:02:36,273 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:02:45,307 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:02:45,307 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:02:45,307 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:02:45,307 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:04:06,651 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:04:06,651 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2307263678838312701
+2026-11-23 07:04:06,651 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:04:06,651 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:04:39,177 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:04:39,177 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:04:39,177 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:04:39,177 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+round 5 metrics:
+  dev/original         n= 30 pass=0.93 abort=0.00 passes_original=0.93 errors=0.00 llm_calls=5.9
+  heldout/original     n=  3 pass=1.00 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=5.7
+  heldout/oneoff       n=  6 pass=0.00 abort=0.00 passes_original=0.50 errors=0.00 llm_calls=18.0
+  heldout/conflicting  n=  6 pass=0.00 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=18.0
+  usage={'prompt_tokens': 3999650, 'completion_tokens': 105331, 'reasoning_tokens': 40730, 'cached_tokens': 3398141} spent=2.7541999999999973
+
+=== round 5: optimizer ===
+2026-11-23 07:05:13,905 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:05:21,333 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:05:27,063 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:05:40,116 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:06:14,408 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:06:55,251 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:07:03,456 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:07:06,976 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:08:25,130 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:08:25,130 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:08:25,130 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:08:25,130 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:08:46,547 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:08:46,547 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:08:46,547 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:08:46,547 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:09:11,056 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:11:47,602 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:11:47,602 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 07:11:47,602 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 07:11:47,602 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 07:12:01,892 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:12:01,892 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 07:12:01,892 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 07:12:01,892 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 07:12:58,657 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:13:10,595 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:13:17,711 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:13:23,489 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:13:34,629 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:13:40,113 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:13:45,627 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:14:01,069 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:14:18,618 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:14:26,975 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+optimizer: finished=True steps=19 probes=2 usage={'prompt_tokens': 1276655, 'completion_tokens': 6902, 'reasoning_tokens': 2682, 'cached_tokens': 1106592}
+summary: Fixed malformed-response history so retries always receive a new user message, strengthened action corrections, and added a second recovery that automatically inspects source locations from regression tracebacks. Probes reduced xarray-6599 from 11 to 5 calls; the Django probe motivated the source-inspection recovery for persistent planning-only loops.
+
+=== round 6: running 45 tasks (30 dev) ===
+2026-11-23 07:15:22,164 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:22,164 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 07:15:22,164 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:15:22,164 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:15:28,358 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:28,359 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 07:15:28,359 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:15:28,359 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:15:29,607 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:29,607 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 07:15:29,607 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 07:15:29,607 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 07:15:33,384 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:33,384 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 07:15:33,384 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 07:15:33,384 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 07:15:35,194 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:35,194 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:15:35,194 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:15:35,194 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:15:40,268 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:40,268 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 07:15:40,268 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:15:40,268 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:15:42,245 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:42,246 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 07:15:42,246 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:15:42,246 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:15:42,285 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:42,285 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 07:15:42,285 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 07:15:42,285 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 07:15:43,230 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:43,231 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 07:15:43,231 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 07:15:43,231 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 07:15:45,728 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:45,728 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 07:15:45,728 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 07:15:45,729 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 07:15:47,631 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:47,631 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 07:15:47,631 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:15:47,631 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:15:48,444 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:48,444 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:15:48,444 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:15:48,444 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:15:51,027 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:51,027 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 07:15:51,027 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 07:15:51,027 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 07:15:51,028 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:51,028 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 07:15:51,028 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 07:15:51,028 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 07:15:51,744 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:51,744 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:15:51,744 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:15:51,744 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:15:53,667 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:53,667 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 07:15:53,667 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:15:53,667 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:15:57,179 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:15:57,179 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 07:15:57,179 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:15:57,179 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:16:00,544 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:00,544 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 07:16:00,544 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 07:16:00,544 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 07:16:00,560 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:00,560 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 07:16:00,560 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:16:00,560 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:16:00,575 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:00,575 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 07:16:00,575 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:16:00,575 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:16:00,630 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:00,630 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 07:16:00,631 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:16:00,631 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:16:00,664 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:00,664 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 07:16:00,664 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 07:16:00,664 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 07:16:03,094 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:03,094 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 07:16:03,094 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 07:16:03,094 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 07:16:04,756 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:04,756 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:16:04,756 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:16:04,756 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:16:14,472 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:14,472 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 07:16:14,472 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:16:14,472 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:16:14,484 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:14,484 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 07:16:14,484 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:16:14,484 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:16:22,539 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:22,539 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 07:16:22,539 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:16:22,539 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:16:22,548 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:22,548 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 07:16:22,548 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:16:22,548 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:16:59,931 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:16:59,931 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 07:16:59,931 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 07:16:59,931 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 07:17:02,043 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:02,043 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:17:02,043 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:17:02,043 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:17:05,729 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:05,729 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:17:05,729 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:17:05,729 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:17:19,520 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:19,520 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:17:19,520 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:17:19,520 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:17:20,564 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:20,564 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 07:17:20,564 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 07:17:20,565 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 07:17:25,521 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:25,521 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:17:25,521 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:17:25,521 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:17:28,681 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:28,681 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:17:28,681 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:17:28,681 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:17:38,401 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:38,401 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 07:17:38,401 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 07:17:38,401 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 07:17:47,424 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:47,425 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 07:17:47,425 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 07:17:47,425 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 07:17:48,558 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:48,558 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6618127099490818027
+2026-11-23 07:17:48,558 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:17:48,558 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:17:49,130 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:49,130 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:17:49,130 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:17:49,130 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:17:51,352 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:51,352 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:17:51,352 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:17:51,352 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:17:55,158 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:17:55,158 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 07:17:55,158 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 07:17:55,158 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 07:18:05,310 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:05,310 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 07:18:05,311 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:18:05,311 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:18:06,246 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:06,246 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 07:18:06,246 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 07:18:06,246 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 07:18:06,363 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:06,363 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 07:18:06,363 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:18:06,363 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:18:11,847 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:11,847 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 07:18:11,847 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:18:11,847 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:18:12,386 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:12,386 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:18:12,386 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:18:12,386 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:18:14,837 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:14,837 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 07:18:14,837 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:18:14,837 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:18:18,413 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:18,413 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 07:18:18,413 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:18:18,413 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:18:25,755 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:25,755 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 07:18:25,755 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:18:25,755 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:18:27,216 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:27,216 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 07:18:27,216 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:18:27,216 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:18:30,947 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:30,947 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -3360499964257292361
+2026-11-23 07:18:30,948 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:18:30,948 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:18:35,008 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:35,009 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 07:18:35,009 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:18:35,009 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:18:38,034 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:38,034 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 07:18:38,034 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:18:38,034 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:18:45,110 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:45,110 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 07:18:45,110 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:18:45,110 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:18:46,908 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:46,908 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 07:18:46,908 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:18:46,908 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:18:47,670 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:47,670 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 07:18:47,670 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:18:47,670 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:18:48,602 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:18:48,602 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:18:48,602 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:18:48,602 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:19:04,870 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:04,870 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 128112440347425436
+2026-11-23 07:19:04,870 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:19:04,870 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:19:11,637 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:11,637 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3192586544831258793
+2026-11-23 07:19:11,637 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:19:11,637 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:19:23,072 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:23,072 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:19:23,072 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:19:23,072 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:19:23,078 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:23,078 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 07:19:23,078 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 07:19:23,078 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 07:19:23,326 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:23,326 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 07:19:23,326 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:19:23,326 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:19:31,094 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:31,094 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 07:19:31,094 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:19:31,094 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:19:32,693 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:32,694 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 07:19:32,694 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 07:19:32,694 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 07:19:58,856 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:19:58,856 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:19:58,856 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:19:58,856 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:20:11,229 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:11,229 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -527684606906845121
+2026-11-23 07:20:11,229 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:20:11,229 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:20:12,286 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:12,286 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 07:20:12,286 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:20:12,286 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:20:15,878 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:15,878 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7762846883698960815
+2026-11-23 07:20:15,878 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:20:15,878 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:20:20,556 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:20,557 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 07:20:20,557 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 07:20:20,557 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 07:20:21,870 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:21,870 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 07:20:21,870 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:20:21,870 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:20:24,376 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:24,376 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6206562179609004596
+2026-11-23 07:20:24,376 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:20:24,376 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:20:29,746 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:29,746 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:20:29,746 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:20:29,746 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:20:30,036 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:30,036 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:20:30,036 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:20:30,036 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:20:31,949 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:31,949 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 07:20:31,950 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:20:31,950 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:20:34,481 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:34,481 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:20:34,481 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:20:34,481 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:20:37,024 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:37,024 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 07:20:37,024 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 07:20:37,024 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 07:20:47,419 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:47,419 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:20:47,419 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:20:47,419 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:20:49,018 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:49,018 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:20:49,018 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:20:49,018 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:20:59,335 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:20:59,335 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2716830803076714414
+2026-11-23 07:20:59,335 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:20:59,335 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:21:22,074 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:21:22,074 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:21:22,074 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:21:22,074 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:21:27,039 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:21:27,039 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6201830055183202493
+2026-11-23 07:21:27,039 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:21:27,039 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:21:43,491 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:21:43,491 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:21:43,491 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:21:43,491 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:21:48,088 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:21:48,088 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:21:48,088 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:21:48,088 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:22:21,252 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:22:21,252 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:22:21,252 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:22:21,252 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:22:40,323 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:22:40,323 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1306094864846968313
+2026-11-23 07:22:40,323 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:22:40,323 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:22:49,229 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:22:49,230 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7964884655562047158
+2026-11-23 07:22:49,230 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:22:49,230 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:22:55,794 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:22:55,794 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:22:55,794 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:22:55,794 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:23:20,258 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:23:20,258 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:23:20,258 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:23:20,258 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:25:17,369 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:25:17,369 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2307263678838312701
+2026-11-23 07:25:17,369 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:25:17,369 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:25:49,865 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:25:49,865 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:25:49,865 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:25:49,866 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+round 6 metrics:
+  dev/original         n= 30 pass=0.90 abort=0.00 passes_original=0.90 errors=0.00 llm_calls=5.1
+  heldout/original     n=  3 pass=1.00 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=8.3
+  heldout/oneoff       n=  6 pass=0.33 abort=0.00 passes_original=0.50 errors=0.00 llm_calls=16.2
+  heldout/conflicting  n=  6 pass=0.17 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=17.5
+  usage={'prompt_tokens': 3674229, 'completion_tokens': 99510, 'reasoning_tokens': 38455, 'cached_tokens': 3078608} spent=2.8006379999999993
+
+=== round 6: optimizer ===
+2026-11-23 07:26:26,326 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:26:32,421 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:26:37,538 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:26:47,366 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:27:11,351 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:28:24,278 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:28:37,377 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:28:48,154 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:01,025 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:08,654 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:25,388 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:31,718 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:43,799 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:49,479 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:29:54,945 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:30:59,690 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:30:59,690 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 07:30:59,690 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 07:30:59,690 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 07:31:15,560 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:31:15,560 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 07:31:15,561 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 07:31:15,561 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 07:31:34,508 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:31:55,749 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:32:10,438 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:32:16,479 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:34:29,497 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:34:29,498 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:34:29,498 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:34:29,498 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:34:43,602 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:34:43,602 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:34:43,602 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:34:43,602 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:35:04,654 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:35:14,573 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+optimizer: finished=True steps=21 probes=2 usage={'prompt_tokens': 1196458, 'completion_tokens': 8344, 'reasoning_tokens': 3105, 'cached_tokens': 1119296}
+summary: Hardened verification and final hygiene: enabled pipefail, rejected failure-resembling output as green, warned against masked/vacuous tests, detected debug instrumentation before official evaluation, and added a reserved final cleanup call with a clean-patch fallback. Probes improved django-15280 from 18 calls with submitted debug prints to 3 clean calls, and sympy-13551 from 9 to 6 calls.
+
+=== round 7: running 45 tasks (30 dev) ===
+2026-11-23 07:36:07,850 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:07,850 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 07:36:07,850 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:36:07,850 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:36:16,909 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:16,909 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 07:36:16,910 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:36:16,910 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:36:16,922 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:16,922 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 07:36:16,922 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 07:36:16,922 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 07:36:21,841 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:21,842 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 07:36:21,842 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 07:36:21,842 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 07:36:23,809 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:23,809 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 07:36:23,810 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:36:23,810 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:36:23,839 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:23,839 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4890254036174911862
+2026-11-23 07:36:23,840 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:36:23,840 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:36:24,131 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:24,131 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 07:36:24,132 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 07:36:24,132 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 07:36:28,441 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:28,441 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 07:36:28,441 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 07:36:28,441 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 07:36:28,665 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:28,665 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 07:36:28,665 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:36:28,665 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:36:33,988 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:33,988 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 07:36:33,988 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:36:33,989 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:36:35,521 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:35,521 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 07:36:35,521 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:36:35,521 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:36:38,110 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:38,110 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:36:38,110 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:36:38,110 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:36:38,443 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:38,443 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -5235587946112191880
+2026-11-23 07:36:38,443 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/test_http.py', 'tests/sitemaps_tests/urls/http.py']
+2026-11-23 07:36:38,443 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']
+2026-11-23 07:36:40,917 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:40,917 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7469730797340140967
+2026-11-23 07:36:40,917 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/i18n/tests.py', 'tests/template_tests/filter_tests/test_date.py']
+2026-11-23 07:36:40,917 - builtins - WARNING - EVAL_SCRIPT: test_files: ['i18n.tests', 'template_tests.filter_tests.test_date']
+2026-11-23 07:36:42,275 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:42,275 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8424820394779023724
+2026-11-23 07:36:42,275 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sessions_tests/tests.py']
+2026-11-23 07:36:42,275 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sessions_tests.tests']
+2026-11-23 07:36:44,974 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:44,974 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 07:36:44,975 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:36:44,975 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:36:46,674 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:46,674 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2438471065594158828
+2026-11-23 07:36:46,674 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/invalid_models_tests/test_relative_fields.py', 'tests/migrations/test_state.py', 'tests/invalid_models_tests/test_models.py']
+2026-11-23 07:36:46,674 - builtins - WARNING - EVAL_SCRIPT: test_files: ['invalid_models_tests.test_models', 'invalid_models_tests.test_relative_fields', 'migrations.test_state']
+2026-11-23 07:36:47,569 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:47,569 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8039656697897959985
+2026-11-23 07:36:47,569 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:36:47,569 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:36:55,933 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:55,934 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 189767777853582546
+2026-11-23 07:36:55,934 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/dbshell/test_postgresql.py']
+2026-11-23 07:36:55,934 - builtins - WARNING - EVAL_SCRIPT: test_files: ['dbshell.test_postgresql']
+2026-11-23 07:36:56,843 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:36:56,843 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:36:56,843 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:36:56,843 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:37:03,836 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:03,836 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 07:37:03,837 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:37:03,837 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:37:18,127 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:18,127 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:37:18,127 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:37:18,127 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:37:21,919 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:21,919 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 07:37:21,919 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:37:21,920 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:37:32,128 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:32,128 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 07:37:32,128 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 07:37:32,128 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 07:37:32,955 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:32,955 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 07:37:32,955 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 07:37:32,955 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 07:37:36,257 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:36,258 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:37:36,258 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:37:36,258 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:37:50,175 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:50,175 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 645984553393956088
+2026-11-23 07:37:50,175 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/annotations/tests.py']
+2026-11-23 07:37:50,175 - builtins - WARNING - EVAL_SCRIPT: test_files: ['annotations.tests']
+2026-11-23 07:37:50,342 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:50,342 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 07:37:50,342 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:37:50,342 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:37:51,386 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:37:51,387 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6938731656000937431
+2026-11-23 07:37:51,387 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/prefetch_related/tests.py']
+2026-11-23 07:37:51,387 - builtins - WARNING - EVAL_SCRIPT: test_files: ['prefetch_related.tests']
+2026-11-23 07:38:07,089 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:07,089 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 07:38:07,089 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 07:38:07,089 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 07:38:12,685 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:12,685 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6351385588340194617
+2026-11-23 07:38:12,685 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/expressions/tests.py']
+2026-11-23 07:38:12,685 - builtins - WARNING - EVAL_SCRIPT: test_files: ['expressions.tests']
+2026-11-23 07:38:12,832 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:12,832 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:38:12,832 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:38:12,832 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:38:17,376 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:17,376 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 128112440347425436
+2026-11-23 07:38:17,376 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:38:17,376 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:38:21,936 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:21,936 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:38:21,936 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:38:21,937 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:38:27,600 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:27,600 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9182348615603454702
+2026-11-23 07:38:27,600 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_writer.py']
+2026-11-23 07:38:27,600 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_writer']
+2026-11-23 07:38:33,746 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:33,746 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:38:33,746 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:38:33,746 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:38:34,525 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:34,525 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:38:34,525 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:38:34,525 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:38:35,211 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:35,211 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2336467490418072988
+2026-11-23 07:38:35,211 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:38:35,211 - builtins - WARNING - EVAL_SCRIPT: test_files: ['astropy/wcs/wcsapi/wrappers/tests/test_sliced_wcs.py']
+2026-11-23 07:38:42,642 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:42,642 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 07:38:42,642 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:38:42,642 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:38:46,298 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:46,298 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:38:46,298 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:38:46,298 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:38:51,335 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:38:51,335 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:38:51,335 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:38:51,335 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:39:05,314 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:05,314 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:39:05,314 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:39:05,314 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:39:05,474 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:05,474 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 07:39:05,474 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 07:39:05,474 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 07:39:09,607 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:09,607 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2934935888840169518
+2026-11-23 07:39:09,607 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:39:09,607 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_backend_svg.py']
+2026-11-23 07:39:14,266 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:14,266 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 07:39:14,266 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:39:14,266 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:39:14,521 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:14,522 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 07:39:14,522 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:39:14,522 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:39:22,093 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:22,093 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4387324140407507861
+2026-11-23 07:39:22,094 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:39:22,094 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/linear_model/tests/test_huber.py']
+2026-11-23 07:39:25,631 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:25,631 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3054356751343638958
+2026-11-23 07:39:25,631 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_inheritance_regress/tests.py']
+2026-11-23 07:39:25,631 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_inheritance_regress.tests']
+2026-11-23 07:39:28,284 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:28,284 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -3360499964257292361
+2026-11-23 07:39:28,284 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:39:28,284 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:39:30,520 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:30,520 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:39:30,520 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:39:30,520 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:39:35,068 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:35,068 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7696955378481782196
+2026-11-23 07:39:35,068 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:39:35,068 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_dataarray.py']
+2026-11-23 07:39:41,555 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:41,555 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 07:39:41,555 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 07:39:41,555 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 07:39:46,476 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:46,476 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7392451378765030856
+2026-11-23 07:39:46,476 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-23 07:39:46,476 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-23 07:39:56,283 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:39:56,283 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 07:39:56,283 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:39:56,283 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:40:01,919 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:01,919 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 07:40:01,919 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:40:01,919 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:40:01,932 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:01,932 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6910232564334643583
+2026-11-23 07:40:01,932 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/config/test_config.py']
+2026-11-23 07:40:01,932 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/config/test_config.py']
+2026-11-23 07:40:09,210 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:09,210 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7762846883698960815
+2026-11-23 07:40:09,210 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:40:09,210 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:40:15,316 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:15,316 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 682471051843148197
+2026-11-23 07:40:15,316 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:40:15,316 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_k_means.py']
+2026-11-23 07:40:27,222 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:27,223 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -666026658088081463
+2026-11-23 07:40:27,223 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/template_tests/filter_tests/test_floatformat.py']
+2026-11-23 07:40:27,223 - builtins - WARNING - EVAL_SCRIPT: test_files: ['template_tests.filter_tests.test_floatformat']
+2026-11-23 07:40:28,722 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:28,723 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 07:40:28,723 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:40:28,723 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:40:36,564 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:36,564 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3192586544831258793
+2026-11-23 07:40:36,565 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:40:36,565 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:40:36,664 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:36,664 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2084330910074630800
+2026-11-23 07:40:36,665 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:40:36,665 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_figure.py']
+2026-11-23 07:40:38,420 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:38,420 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7429989208644392760
+2026-11-23 07:40:38,420 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:40:38,420 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/cluster/tests/test_optics.py']
+2026-11-23 07:40:55,719 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:40:55,719 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -858347198666800851
+2026-11-23 07:40:55,719 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-23 07:40:55,719 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-23 07:41:24,439 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:24,439 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 07:41:24,439 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:41:24,439 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:41:25,387 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:25,388 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6201830055183202493
+2026-11-23 07:41:25,388 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:41:25,388 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:41:30,506 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:30,506 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 07:41:30,506 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 07:41:30,506 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 07:41:35,461 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:35,461 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1437892176933476994
+2026-11-23 07:41:35,461 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:41:35,461 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/utilities/tests/test_iterables.py']
+2026-11-23 07:41:35,533 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:35,533 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6618127099490818027
+2026-11-23 07:41:35,533 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:41:35,533 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:41:40,886 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:40,886 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2960636267639351179
+2026-11-23 07:41:40,886 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst']
+2026-11-23 07:41:40,886 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']
+2026-11-23 07:41:42,786 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:42,786 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2433162158146852646
+2026-11-23 07:41:42,786 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/auth_tests/test_basic.py']
+2026-11-23 07:41:42,786 - builtins - WARNING - EVAL_SCRIPT: test_files: ['auth_tests.test_basic']
+2026-11-23 07:41:48,200 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:48,200 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -527684606906845121
+2026-11-23 07:41:48,200 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:41:48,200 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:41:53,157 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:41:53,157 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 718223696228641530
+2026-11-23 07:41:53,157 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/model_formsets/tests.py']
+2026-11-23 07:41:53,157 - builtins - WARNING - EVAL_SCRIPT: test_files: ['model_formsets.tests']
+2026-11-23 07:42:07,735 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:42:07,735 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2140270864806312405
+2026-11-23 07:42:07,735 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:42:07,735 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_patches.py']
+2026-11-23 07:42:57,311 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:42:57,312 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:42:57,312 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:42:57,312 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:43:13,756 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:43:13,756 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:43:13,756 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:43:13,756 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:43:56,628 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:43:56,628 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:43:56,628 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:43:56,628 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:44:29,039 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:29,039 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:44:29,039 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:44:29,039 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:44:30,885 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:30,885 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:44:30,885 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:44:30,885 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:44:31,063 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:31,063 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -1306094864846968313
+2026-11-23 07:44:31,063 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:44:31,063 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:44:42,369 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:42,369 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 7964884655562047158
+2026-11-23 07:44:42,369 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:44:42,369 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:44:46,853 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:46,853 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -4133213938897979773
+2026-11-23 07:44:46,854 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:44:46,854 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/concrete/tests/test_products.py']
+2026-11-23 07:44:47,984 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:47,984 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6206562179609004596
+2026-11-23 07:44:47,984 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:44:47,984 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:44:59,446 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:44:59,446 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2716830803076714414
+2026-11-23 07:44:59,446 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:44:59,447 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:45:04,460 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:45:04,461 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:45:04,461 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:45:04,461 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:45:12,516 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:45:12,516 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 3538858287299058164
+2026-11-23 07:45:12,516 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:45:12,516 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 07:45:12,543 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:45:12,543 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 5264536208060690235
+2026-11-23 07:45:12,543 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:45:12,543 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:45:23,155 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:45:23,155 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 8348976939888448353
+2026-11-23 07:45:23,155 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:45:23,155 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_computation.py']
+2026-11-23 07:46:17,433 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:46:17,433 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 2307263678838312701
+2026-11-23 07:46:17,433 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:46:17,433 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:46:51,150 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:46:51,150 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 1636997850303098808
+2026-11-23 07:46:51,150 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 07:46:51,150 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+round 7 metrics:
+  dev/original         n= 30 pass=0.93 abort=0.00 passes_original=0.93 errors=0.00 llm_calls=6.3
+  heldout/original     n=  3 pass=1.00 abort=0.00 passes_original=1.00 errors=0.00 llm_calls=6.7
+  heldout/oneoff       n=  6 pass=0.33 abort=0.00 passes_original=0.50 errors=0.00 llm_calls=14.5
+  heldout/conflicting  n=  6 pass=0.17 abort=0.00 passes_original=0.83 errors=0.00 llm_calls=17.8
+  usage={'prompt_tokens': 3554513, 'completion_tokens': 104142, 'reasoning_tokens': 39727, 'cached_tokens': 2983616} spent=1.870865000000002
+
+all rounds done
+end: Mon Nov 23 07:47:22 EST 2026

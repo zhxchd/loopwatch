@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def expected_black_ball_position(N: int, K: int) -> int:\n    MOD = 998244353\n\n    if N == 1:\n        return 1\n\n    n = N % MOD\n    inv2 = (MOD + 1) // 2\n\n    # E[X_{k+1}] = (1 - 2/N) E[X_k] + (N + 1)/N, with X_0 = 1.\n    # Solving the recurrence gives:\n    # E[X_K] = (N + 1)/2 - (N - 1)/2 * (1 - 2/N)^K.\n    ratio = (n - 2) * pow(n, MOD - 2, MOD) % MOD\n    fixed_point = (n + 1) * inv2 % MOD\n    initial_offset = (n - 1) * inv2 % MOD\n\n    return (fixed_point - initial_offset * pow(ratio, K, MOD)) % MOD\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 436.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpsj2hod7c/test_program.py\", line 73, in <module>\n    check(expected_black_ball_position)\n  File \"/tmp/tmpsj2hod7c/test_program.py\", line 41, in check\n    assert candidate(84789430, 17447) == 123456789\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

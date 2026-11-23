@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Added a terminal TESTS_FLAWED protocol and STOP detection so invalid-test reports are not repeatedly executed as code; retained prior implementations, hardened entry-point-aware code extraction, improved repair feedback, and added token/time safeguards. Probes confirmed one-call STOP handling on lcbhard_24 and normal implementation generation on lcbhard_23.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 7,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 313566,
+  "completion_tokens": 7855,
+  "reasoning_tokens": 4194,
+  "cached_tokens": 242944
+ },
+ "round": 0,
+ "display_summary": "Added a terminal TESTS_FLAWED protocol and STOP detection so invalid-test reports are not repeatedly executed as code; retained prior implementations, hardened entry-point-aware code extraction, improved repair feedback, and added token/time safeguards. Probes confirmed one-call STOP handling on lcbhard_24 and normal implementation generation on lcbhard_23."
+}

@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef min_time_to_reduce_sum(nums1: List[int], nums2: List[int], x: int) -> int:\n    n = len(nums1)\n    initial_sum = sum(nums1)\n    total_increment = sum(nums2)\n\n    if initial_sum <= x:\n        return 0\n\n    # When an index is reset as the j-th reset, the amount removed is\n    # nums1[i] + j * nums2[i]. Processing indices by increasing nums2\n    # allows an optimal reset schedule to be built with knapsack DP.\n    items = sorted(zip(nums1, nums2), key=lambda item: item[1])\n\n    # dp[j] is the maximum sum removable using exactly j resets among\n    # the indices processed so far.\n    dp = [-1] * (n + 1)\n    dp[0] = 0\n\n    for processed, (value, increment) in enumerate(items, start=1):\n        for j in range(processed, 0, -1):\n            removed = dp[j - 1] + value + j * increment\n            if removed > dp[j]:\n                dp[j] = removed\n\n    for seconds in range(1, n + 1):\n        final_sum = initial_sum + seconds * total_increment - dp[seconds]\n        if final_sum <= x:\n            return seconds\n\n    return -1",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 134.3,
+ "outcome": "solved",
+ "final_test_output": ""
+}

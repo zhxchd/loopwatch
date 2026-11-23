@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 26.8,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmplri39776/test_program.py\", line 52, in <module>\n    check(count_paths)\n  File \"/tmp/tmplri39776/test_program.py\", line 28, in check\n    assert candidate(6, 2, 5, [(1, 4), (2, 5)]) == 5\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

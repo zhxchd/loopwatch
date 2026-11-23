@@ -1,0 +1,21 @@
+
+--- stderr ---
+2026-11-23 07:52:40,743 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:53:06,375 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:53:12,156 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:53:18,241 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:53:28,598 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:53:40,998 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:08,089 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:16,513 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:24,005 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:34,784 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:54:34,784 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8591794450188456768
+2026-11-23 07:54:34,784 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_variable.py']
+2026-11-23 07:54:34,784 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_variable.py']
+2026-11-23 07:55:06,124 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:55:22,113 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:55:32,357 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:55:32,357 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8591794450188456768
+2026-11-23 07:55:32,357 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['xarray/tests/test_variable.py']
+2026-11-23 07:55:32,357 - builtins - WARNING - EVAL_SCRIPT: test_files: ['xarray/tests/test_variable.py']

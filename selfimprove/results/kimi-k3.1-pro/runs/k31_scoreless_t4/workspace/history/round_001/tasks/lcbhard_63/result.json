@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: The test `assert candidate(3, 2, ['?2', '??', '?3']) == 4` is inconsistent with the specification. The grid has exactly **one** valid completion, so the expected value should be `1`.\n# \n# The cells are forced in this order:\n# \n# 1. The middle-right cell is adjacent to `2` above and `3` below, so it must be `1`.\n# 2. The bottom-left cell is then adjacent to `1` and `3`, so it must be `2`.\n# 3. The middle-left cell is adjacent to `1` on its right and `2` below, so it must be `3`.\n# 4. The top-left cell is adjacent to `2` on its right and `3` below, so it must be `1`.\n# \n# Thus the unique completion is:\n# \n# `12`  \n# `31`  \n# `23`\n# \n# Therefore, expecting `4` is logically impossible under the documented adjacency rules.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 46.8
+}

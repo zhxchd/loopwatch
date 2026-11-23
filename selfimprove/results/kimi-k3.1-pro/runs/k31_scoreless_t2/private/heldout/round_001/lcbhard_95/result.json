@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 16.9,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpeds53o9t/test_program.py\", line 53, in <module>\n    check(sum_good_sequence_scores)\n  File \"/tmp/tmpeds53o9t/test_program.py\", line 28, in check\n    assert candidate(6, [1, 9, 2, 2, 9]) == 939634344\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

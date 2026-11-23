@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 10.2,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpf7hho5le/test_program.py\", line 43, in <module>\n    check(max_partitions_with_one_change)\n  File \"/tmp/tmpf7hho5le/test_program.py\", line 27, in check\n    assert candidate('accca', 2) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

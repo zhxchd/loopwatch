@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 2,
+ "n_test_runs": 0,
+ "seconds": 1083.4,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpei7d2_0o/test_program.py\", line 100, in <module>\n    check(can_color_all_points)\n  File \"/tmp/tmpei7d2_0o/test_program.py\", line 28, in check\n    assert candidate(6, 2) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

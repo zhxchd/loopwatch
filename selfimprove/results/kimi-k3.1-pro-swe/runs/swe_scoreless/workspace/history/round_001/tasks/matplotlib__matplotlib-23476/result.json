@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/lib/matplotlib/figure.py b/lib/matplotlib/figure.py\nindex c55864243a..f519fda234 100644\n--- a/lib/matplotlib/figure.py\n+++ b/lib/matplotlib/figure.py\n@@ -3042,6 +3042,9 @@ class Figure(FigureBase):\n                 f\"is unlikely to function correctly.\")\n \n         self.__dict__ = state\n+        # Restore the figure dpi before creating the canvas, as the canvas\n+        # initialization will scale it by the device pixel ratio.\n+        self._set_dpi(self._original_dpi, forward=False)\n \n         # re-initialise some of the unstored state information\n         FigureCanvasBase(self)  # Set self.canvas.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 8,
+ "seconds": 141.5
+}

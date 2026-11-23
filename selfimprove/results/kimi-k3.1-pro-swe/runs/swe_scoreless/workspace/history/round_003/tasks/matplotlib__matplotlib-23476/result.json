@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/lib/matplotlib/figure.py b/lib/matplotlib/figure.py\nindex c55864243a..de0aad2682 100644\n--- a/lib/matplotlib/figure.py\n+++ b/lib/matplotlib/figure.py\n@@ -3044,6 +3044,8 @@ class Figure(FigureBase):\n         self.__dict__ = state\n \n         # re-initialise some of the unstored state information\n+        self._dpi = self._original_dpi\n+        self.dpi_scale_trans.clear().scale(self._dpi)\n         FigureCanvasBase(self)  # Set self.canvas.\n \n         if restore_to_pylab:\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 18,
+ "seconds": 491.4
+}

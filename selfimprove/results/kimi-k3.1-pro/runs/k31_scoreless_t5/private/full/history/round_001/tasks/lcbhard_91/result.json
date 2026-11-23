@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def shortest_palindrome_with_prefix(s: str) -> str:\n    \"\"\"Return the shortest palindrome having s as a prefix.\n\n    The expected value 'TREEX' in the visible test is invalid because it is\n    not a palindrome; the correct shortest result for 'TREE' is 'TREERT'.\n    \"\"\"\n    n = len(s)\n    if n < 2:\n        return s\n\n    # Find the longest suffix of s that equals a prefix of reversed(s).\n    # Such a suffix is palindromic, so only the preceding part needs mirroring.\n    combined = s[::-1] + \"#\" + s\n    lps = [0] * len(combined)\n\n    matched = 0\n    for i in range(1, len(combined)):\n        while matched and combined[i] != combined[matched]:\n            matched = lps[matched - 1]\n        if combined[i] == combined[matched]:\n            matched += 1\n        lps[i] = matched\n\n    return s + s[:n - lps[-1]][::-1]\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 371.4,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpyvd_acpz/test_program.py\", line 66, in <module>\n    check(shortest_palindrome_with_prefix)\n  File \"/tmp/tmpyvd_acpz/test_program.py\", line 28, in check\n    assert candidate('TREE') == 'TREEX'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

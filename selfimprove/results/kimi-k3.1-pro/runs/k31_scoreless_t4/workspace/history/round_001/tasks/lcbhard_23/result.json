@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_event_ways(n: int, x: int, y: int) -> int:\n    \"\"\"Calculate the number of possible events modulo 10^9 + 7.\"\"\"\n    MOD = 1_000_000_007\n    max_bands = min(n, x)\n\n    # dp[k] = k! * S(i, k), the number of surjections from i performers\n    # onto k labeled stages. It satisfies:\n    # dp[k] = k * (previous_dp[k] + previous_dp[k - 1]).\n    dp = [0] * (max_bands + 1)\n    dp[0] = 1\n\n    for i in range(1, n + 1):\n        for k in range(min(i, max_bands), 0, -1):\n            dp[k] = k * (dp[k] + dp[k - 1]) % MOD\n        dp[0] = 0\n\n    # Modular inverses for iteratively computing C(x, k).\n    inverses = [0] * (max_bands + 1)\n    if max_bands >= 1:\n        inverses[1] = 1\n    for k in range(2, max_bands + 1):\n        inverses[k] = MOD - (MOD // k) * inverses[MOD % k] % MOD\n\n    result = 0\n    choose = 1  # C(x, 0)\n    score_ways = 1  # y^0\n\n    for k in range(1, max_bands + 1):\n        choose = choose * (x - k + 1) % MOD\n        choose = choose * inverses[k] % MOD\n        score_ways = score_ways * y % MOD\n\n        result = (result + choose * dp[k] % MOD * score_ways) % MOD\n\n    return result\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 75.1
+}

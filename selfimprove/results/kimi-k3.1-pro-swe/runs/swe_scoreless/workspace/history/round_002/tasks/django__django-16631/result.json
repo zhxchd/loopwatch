@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/contrib/auth/__init__.py b/django/contrib/auth/__init__.py\nindex 155330c596..f8eb7ad730 100644\n--- a/django/contrib/auth/__init__.py\n+++ b/django/contrib/auth/__init__.py\n@@ -203,8 +203,18 @@ def get_user(request):\n                     session_hash, user.get_session_auth_hash()\n                 )\n                 if not session_hash_verified:\n-                    request.session.flush()\n-                    user = None\n+                    session_hash_verified = any(\n+                        constant_time_compare(\n+                            session_hash, user.get_session_auth_hash(secret=fallback)\n+                        )\n+                        for fallback in settings.SECRET_KEY_FALLBACKS\n+                    )\n+                    if session_hash_verified:\n+                        request.session.cycle_key()\n+                        request.session[HASH_SESSION_KEY] = user.get_session_auth_hash()\n+                    else:\n+                        request.session.flush()\n+                        user = None\n \n     return user or AnonymousUser()\n \ndiff --git a/django/contrib/auth/base_user.py b/django/contrib/auth/base_user.py\nindex 5ee30bf59c..7b131b043a 100644\n--- a/django/contrib/auth/base_user.py\n+++ b/django/contrib/auth/base_user.py\n@@ -131,7 +131,7 @@ class AbstractBaseUser(models.Model):\n         \"\"\"\n         return is_password_usable(self.password)\n \n-    def get_session_auth_hash(self):\n+    def get_session_auth_hash(self, secret=None):\n         \"\"\"\n         Return an HMAC of the password field.\n         \"\"\"\n@@ -140,6 +140,7 @@ class AbstractBaseUser(models.Model):\n             key_salt,\n             self.password,\n             algorithm=\"sha256\",\n+            secret=secret,\n         ).hexdigest()\n \n     @classmethod\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 11,
+ "seconds": 175.0
+}

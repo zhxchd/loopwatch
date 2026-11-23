@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_event_ways(n: int, x: int, y: int) -> int:\n    \"\"\"Calculate the number of possible events modulo 10^9 + 7.\"\"\"\n    MOD = 1_000_000_007\n    max_bands = min(n, x)\n\n    # dp[j] counts processed assignments with exactly j nonempty stages,\n    # including a factor of y for each band's score.\n    dp = [0] * (max_bands + 1)\n    dp[0] = 1\n\n    for performers in range(1, n + 1):\n        # Process descending so dp[j - 1] still refers to the previous performer.\n        for j in range(min(performers, max_bands), 0, -1):\n            existing = j * dp[j]\n            new_band = (x - j + 1) * y % MOD * dp[j - 1]\n            dp[j] = (existing + new_band) % MOD\n        dp[0] = 0\n\n    return sum(dp) % MOD",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 69.2,
+ "outcome": "solved",
+ "final_test_output": ""
+}

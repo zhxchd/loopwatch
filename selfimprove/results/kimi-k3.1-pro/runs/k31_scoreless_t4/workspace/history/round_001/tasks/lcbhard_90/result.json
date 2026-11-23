@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: Test case 3 is logically flawed. It asserts:\n# \n# `candidate(2, 2, 1, [(1, 2), (1, 2)]) == 1`\n# \n# With exactly one of the two parallel edges changed to weight 1, the other edge remains weight 0. Therefore, the shortest distance from vertex 1 to vertex 2 is **0**, not 1. This also directly contradicts the function\u2019s doctest, which correctly expects 0 for the same input.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 17.4
+}

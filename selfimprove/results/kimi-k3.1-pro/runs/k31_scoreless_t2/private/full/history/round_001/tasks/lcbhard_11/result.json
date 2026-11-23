@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 565.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpdzo48e8g/test_program.py\", line 56, in <module>\n    check(expected_black_ball_position)\n  File \"/tmp/tmpdzo48e8g/test_program.py\", line 30, in check\n    assert candidate(2, 1) == 499122178\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

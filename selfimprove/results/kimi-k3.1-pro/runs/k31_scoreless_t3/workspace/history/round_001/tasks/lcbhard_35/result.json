@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef min_time_to_reduce_sum(nums1: List[int], nums2: List[int], x: int) -> int:\n    n = len(nums1)\n    initial_sum = sum(nums1)\n    increment_sum = sum(nums2)\n\n    # dp[j] is the maximum possible reduction using j reset operations.\n    # If an element is the j-th reset, its contribution to the reduction is\n    # nums1[i] + j * nums2[i]. Sorting by nums2 ensures optimal reset ordering.\n    dp = [float(\"-inf\")] * (n + 1)\n    dp[0] = 0\n\n    for processed, (value, increment) in enumerate(\n        sorted(zip(nums1, nums2), key=lambda pair: pair[1]), start=1\n    ):\n        for j in range(processed, 0, -1):\n            candidate = dp[j - 1] + value + j * increment\n            if candidate > dp[j]:\n                dp[j] = candidate\n\n    for time in range(n + 1):\n        remaining_sum = initial_sum + time * increment_sum - dp[time]\n        if remaining_sum <= x:\n            return time\n\n    return -1\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 152.5
+}

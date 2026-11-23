@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef max_kagamimochi(n: int, sizes: List[int]) -> int:\n    \"\"\"Return the maximum number of disjoint kagamimochi that can be made.\"\"\"\n    pair_limit = n // 2\n    bottom = pair_limit\n    result = 0\n\n    # Match each smallest possible top with the earliest sufficient bottom.\n    for top in range(pair_limit):\n        while bottom < n and sizes[bottom] < 2 * sizes[top]:\n            bottom += 1\n        if bottom == n:\n            break\n        result += 1\n        bottom += 1\n\n    return result\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 397.5,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp8e0fuywa/test_program.py\", line 68, in <module>\n    check(max_kagamimochi)\n  File \"/tmp/tmp8e0fuywa/test_program.py\", line 46, in check\n    assert candidate(6, [15, 51, 69, 92, 101, 194]) == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 111.4,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp3gsikk9g/test_program.py\", line 56, in <module>\n    check(count_sequences_without_subsequence)\n  File \"/tmp/tmp3gsikk9g/test_program.py\", line 28, in check\n    assert candidate(5, 2, 3, [1, 1]) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

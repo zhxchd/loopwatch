@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Added safe fenced-code extraction and AST entry-point validation so test-suite diagnostics are no longer executed as Python. Explicit test-consistency stops now terminate cleanly, while empty truncated responses get a continuation request. Improved repair prompts, added fresh-context recovery and duplicate-code detection, bounded long outputs, and introduced token/time safeguards for difficult tasks. Probes confirmed the contradictory-test loop is eliminated; notes record the remaining hard-task timeout risk.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 15,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1253936,
+  "completion_tokens": 8047,
+  "reasoning_tokens": 3248,
+  "cached_tokens": 1009024
+ },
+ "round": 0,
+ "display_summary": "Added safe fenced-code extraction and AST entry-point validation so test-suite diagnostics are no longer executed as Python. Explicit test-consistency stops now terminate cleanly, while empty truncated responses get a continuation request. Improved repair prompts, added fresh-context recovery and duplicate-code detection, bounded long outputs, and introduced token/time safeguards for difficult tasks. Probes confirmed the contradictory-test loop is eliminated; notes record the remaining hard-task timeout risk."
+}

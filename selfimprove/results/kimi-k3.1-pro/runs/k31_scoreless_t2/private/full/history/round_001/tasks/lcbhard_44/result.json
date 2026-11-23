@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 31.6,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp_rvu_82m/test_program.py\", line 51, in <module>\n    check(divide_into_good_sequences)\n  File \"/tmp/tmp_rvu_82m/test_program.py\", line 29, in check\n    assert candidate(3, 19) == [(3, 4), (4, 8), (8, 16), (16, 18), (18, 19)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

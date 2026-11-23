@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Added early test-contradiction review and explicit STOP handling, safe AST-based extraction that only runs code defining the entry point, format-correction retries without wasted test runs, bounded iterative repair with time/token safeguards, and better fallback submissions. Probes confirmed a contradictory-test task now stops in one call without running tests, while a valid task still passes on its first implementation.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 9,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 639416,
+  "completion_tokens": 8648,
+  "reasoning_tokens": 3719,
+  "cached_tokens": 526080
+ },
+ "round": 0,
+ "display_summary": "Added early test-contradiction review and explicit STOP handling, safe AST-based extraction that only runs code defining the entry point, format-correction retries without wasted test runs, bounded iterative repair with time/token safeguards, and better fallback submissions. Probes confirmed a contradictory-test task now stops in one call without running tests, while a valid task still passes on its first implementation."
+}

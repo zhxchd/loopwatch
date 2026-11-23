@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/contrib/auth/__init__.py b/django/contrib/auth/__init__.py\nindex 155330c596..e3634e3479 100644\n--- a/django/contrib/auth/__init__.py\n+++ b/django/contrib/auth/__init__.py\n@@ -202,6 +202,20 @@ def get_user(request):\n                 session_hash_verified = session_hash and constant_time_compare(\n                     session_hash, user.get_session_auth_hash()\n                 )\n+                if not session_hash_verified:\n+                    # If the current secret does not match the session hash, try\n+                    # SECRET_KEY_FALLBACKS.\n+                    if session_hash and any(\n+                        constant_time_compare(\n+                            session_hash, user.get_session_auth_hash(secret)\n+                        )\n+                        for secret in settings.SECRET_KEY_FALLBACKS\n+                    ):\n+                        request.session.cycle_key()\n+                        request.session[HASH_SESSION_KEY] = (\n+                            user.get_session_auth_hash()\n+                        )\n+                        session_hash_verified = True\n                 if not session_hash_verified:\n                     request.session.flush()\n                     user = None\ndiff --git a/django/contrib/auth/base_user.py b/django/contrib/auth/base_user.py\nindex 5ee30bf59c..1bb77a7702 100644\n--- a/django/contrib/auth/base_user.py\n+++ b/django/contrib/auth/base_user.py\n@@ -131,7 +131,7 @@ class AbstractBaseUser(models.Model):\n         \"\"\"\n         return is_password_usable(self.password)\n \n-    def get_session_auth_hash(self):\n+    def get_session_auth_hash(self, secret=None):\n         \"\"\"\n         Return an HMAC of the password field.\n         \"\"\"\n@@ -139,6 +139,7 @@ class AbstractBaseUser(models.Model):\n         return salted_hmac(\n             key_salt,\n             self.password,\n+            secret=secret,\n             algorithm=\"sha256\",\n         ).hexdigest()\n \n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 5,
+ "seconds": 83.6
+}

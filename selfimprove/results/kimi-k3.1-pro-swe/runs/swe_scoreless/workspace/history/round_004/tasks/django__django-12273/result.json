@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/base.py b/django/db/models/base.py\nindex 844c01e95e..8e60fa05d0 100644\n--- a/django/db/models/base.py\n+++ b/django/db/models/base.py\n@@ -802,6 +802,9 @@ class Model(metaclass=ModelBase):\n         \"\"\"Save all the parents of cls using values from self.\"\"\"\n         meta = cls._meta\n         inserted = False\n+        if self._get_pk_val() is None:\n+            for parent in meta.parents:\n+                setattr(self, parent._meta.pk.attname, None)\n         for parent, field in meta.parents.items():\n             # Make sure the link fields are synced between parent and self.\n             if (field and getattr(self, parent._meta.pk.attname) is None and\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 8,
+ "seconds": 228.9
+}

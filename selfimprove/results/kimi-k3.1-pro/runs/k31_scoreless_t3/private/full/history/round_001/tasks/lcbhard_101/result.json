@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 16.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpshmp_yvo/test_program.py\", line 56, in <module>\n    check(max_product_subsequence)\n  File \"/tmp/tmpshmp_yvo/test_program.py\", line 30, in check\n    assert candidate([1, 2, 3], 2, 10) == 6\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

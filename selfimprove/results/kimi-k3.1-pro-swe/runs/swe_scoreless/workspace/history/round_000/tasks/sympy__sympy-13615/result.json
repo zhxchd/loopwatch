@@ -1,0 +1,10 @@
+{
+ "status": "budget_exceeded",
+ "error": "max_llm_calls=20 reached",
+ "code": "diff --git a/sympy/sets/sets.py b/sympy/sets/sets.py\nindex 917717bb7..4aa355dd2 100644\n--- a/sympy/sets/sets.py\n+++ b/sympy/sets/sets.py\n@@ -1002,6 +1002,10 @@ def _complement(self, other):\n             nums = [m for m in other.args if m.is_number]\n             if nums == []:\n                 return None\n+            if len(nums) != len(other.args):\n+                return Complement(FiniteSet(*[\n+                    m for m in other.args if self.contains(m) != True]),\n+                    self, evaluate=False)\n \n         return Set._complement(self, other)\n \n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": true,
+ "n_llm_calls": 20,
+ "seconds": 344.4
+}

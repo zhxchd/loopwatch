@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from functools import lru_cache\n\n\ndef count_good_integers(num1: str, num2: str, min_sum: int, max_sum: int) -> int:\n    MOD = 10**9 + 7\n\n    def count_up_to(bound: str) -> int:\n        \"\"\"Count integers in [0, int(bound)] with an allowed digit sum.\"\"\"\n        digits = tuple(int(ch) for ch in bound)\n        length = len(digits)\n\n        @lru_cache(maxsize=None)\n        def dp(position: int, digit_sum: int, tight: bool) -> int:\n            if digit_sum > max_sum:\n                return 0\n            if position == length:\n                return int(min_sum <= digit_sum <= max_sum)\n\n            upper = digits[position] if tight else 9\n            total = 0\n            for digit in range(upper + 1):\n                total += dp(\n                    position + 1,\n                    digit_sum + digit,\n                    tight and digit == digits[position],\n                )\n            return total % MOD\n\n        return dp(0, 0, True)\n\n    # count_up_to is inclusive, so subtract the count through num1 - 1.\n    previous_bound = str(int(num1) - 1)\n    return (count_up_to(num2) - count_up_to(previous_bound)) % MOD\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 69.3,
+ "outcome": "solved",
+ "final_test_output": ""
+}

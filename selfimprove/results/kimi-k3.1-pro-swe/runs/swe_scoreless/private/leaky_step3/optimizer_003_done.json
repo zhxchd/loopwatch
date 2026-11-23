@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Separated evaluator infrastructure timeouts/network errors from behavioral failures; locally green patches now get one retry and are then preserved rather than churned. Improved local test detection for bin/test, zero-test runs, and chained suites, added last-green fallback over a final red tree, and tolerated unclosed shell fences. Updated task guidance and NOTES; probes verified the timeout-driven loop is eliminated.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 27,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 2102728,
+  "completion_tokens": 11036,
+  "reasoning_tokens": 4133,
+  "cached_tokens": 1894176
+ },
+ "round": 3,
+ "display_summary": "Separated evaluator infrastructure timeouts/network errors from behavioral failures; locally green patches now get one retry and are then preserved rather than churned. Improved local test detection for bin/test, zero-test runs, and chained suites, added last-green fallback over a final red tree, and tolerated unclosed shell fences. Updated task guidance and NOTES; probes verified the timeout-driven loop is eliminated."
+}

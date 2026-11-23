@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: The tests call `candidate(0, 1024)` twice with contradictory expected results:\n# \n# - The doctest and first assertion require `[(0, 1024)]`.\n# - A later assertion requires `[(0, 512), (512, 1024)]`.\n# \n# The entire range `[0, 1024)` is a good sequence because it equals `[2^10 * 0, 2^10 * 1)`. Therefore, the minimum division contains exactly one interval, `[(0, 1024)]`. The later assertion is inconsistent with both the documented behavior and the earlier test.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 13.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpky_r923l/test_program.py\", line 58, in <module>\n    check(divide_into_good_sequences)\n  File \"/tmp/tmpky_r923l/test_program.py\", line 29, in check\n    assert candidate(3, 19) == [(3, 4), (4, 8), (8, 16), (16, 18), (18, 19)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_valid_colorings(n: int, m: int) -> int:\n    MOD = 998244353\n    reduced_colors = (m - 1) % MOD\n\n    # Proper colorings of an n-cycle with m colors:\n    # (m - 1)^n + (-1)^n * (m - 1).\n    result = pow(reduced_colors, n, MOD)\n    if n % 2:\n        result -= reduced_colors\n    else:\n        result += reduced_colors\n\n    return result % MOD\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "seconds": 340.6
+}

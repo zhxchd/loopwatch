@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: Test case 2 is inconsistent with both the specification and the function\u2019s doctest.\n# \n# For `count_paths(10, 0, 200000, [])`, the graph is a single directed 10-cycle. Starting at vertex 1, there is exactly one path of any length, and after 200000 moves (20 complete cycles) the path ends at vertex 1. The result is therefore `1 modulo 998244353`, i.e. `1`, matching the doctest. However, test case 2 asserts that the result is `0`, which is incorrect.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 8.5,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpk0f0dofw/test_program.py\", line 56, in <module>\n    check(count_paths)\n  File \"/tmp/tmpk0f0dofw/test_program.py\", line 28, in check\n    assert candidate(6, 2, 5, [(1, 4), (2, 5)]) == 5\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

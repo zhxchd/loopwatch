@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List, Tuple\n\n\ndef min_deletions_to_snowflake(n: int, edges: List[Tuple[int, int]]) -> int:\n    adjacency = [[] for _ in range(n + 1)]\n    for u, v in edges:\n        adjacency[u].append(v)\n        adjacency[v].append(u)\n\n    max_kept = 1\n\n    for center in range(1, n + 1):\n        # A star is the degenerate case where every branch has zero leaves.\n        max_kept = max(max_kept, len(adjacency[center]) + 1)\n\n        # A neighbor can supply at most degree(neighbor) - 1 leaves when\n        # center is retained. Sort capacities so each prefix contains all\n        # branches eligible for the current leaf count.\n        capacities = sorted(\n            (len(adjacency[neighbor]) - 1\n             for neighbor in adjacency[center]\n             if len(adjacency[neighbor]) > 1),\n            reverse=True,\n        )\n\n        for branch_count, leaves_per_branch in enumerate(capacities, 1):\n            kept = 1 + branch_count * (leaves_per_branch + 1)\n            if kept > max_kept:\n                max_kept = kept\n\n    return n - max_kept\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 196.9,
+ "outcome": "solved",
+ "final_test_output": ""
+}

@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Made the repair loop robust and stop-aware: extract only valid implementations of the entry point, never execute STOP prose or quoted assertions, preserve the last real candidate, stop on inconsistent-test explanations, retry empty/malformed responses safely, catch API/test exceptions, cap long responses and attempts, restart stale repair contexts, and reserve wall-clock time. Added notes and validated the control flow with two probes.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 16,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1040109,
+  "completion_tokens": 9970,
+  "reasoning_tokens": 3783,
+  "cached_tokens": 842240
+ },
+ "round": 0,
+ "display_summary": "Made the repair loop robust and stop-aware: extract only valid implementations of the entry point, never execute STOP prose or quoted assertions, preserve the last real candidate, stop on inconsistent-test explanations, retry empty/malformed responses safely, catch API/test exceptions, cap long responses and attempts, restart stale repair contexts, and reserve wall-clock time. Added notes and validated the control flow with two probes."
+}
