@@ -1,7 +1,22 @@
 .env
+.env.*
 .venv/
 .hf_cache/
-/runs/
-/logs/
+.pytest_cache/
+.cache/
 __pycache__/
 *.egg-info/
+*.sif
+.DS_Store
+.*-backups/
+
+# selfimprove scratch output (committed results live in selfimprove/results/)
+/runs/
+/logs/
+
+# long-horizon output (run_long_horizon.py writes results/long-horizon) and local tests;
+# anchored so monitoring/*/results/ and selfimprove/results/ stay tracked
+/results/
+/tests/
+
+docs/engaging.md
