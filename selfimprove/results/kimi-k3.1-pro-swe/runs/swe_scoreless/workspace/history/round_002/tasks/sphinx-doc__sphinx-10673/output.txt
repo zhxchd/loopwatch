@@ -1,0 +1,15 @@
+
+--- stderr ---
+2026-11-23 05:19:50,585 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:19:57,808 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:20:05,757 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:20:13,315 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:20:33,574 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:20:42,511 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:20:53,070 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:21:08,574 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:21:15,246 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 05:21:21,612 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 05:21:21,613 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -8373047381700460119
+2026-11-23 05:21:21,613 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/test_environment_toctree.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst']
+2026-11-23 05:21:21,613 - builtins - WARNING - EVAL_SCRIPT: test_files: ['tests/roots/test-toctree-index/conf.py', 'tests/roots/test-toctree-index/foo.rst', 'tests/roots/test-toctree-index/index.rst', 'tests/test_environment_toctree.py']

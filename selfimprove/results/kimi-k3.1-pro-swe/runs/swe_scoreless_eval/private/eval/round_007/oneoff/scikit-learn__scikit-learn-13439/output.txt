@@ -1,0 +1,32 @@
+
+--- stderr ---
+2026-11-23 07:53:49,756 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:03,943 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:08,068 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:13,038 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:18,228 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:31,390 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:40,818 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:54:55,981 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:55:02,223 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:55:06,866 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:55:06,866 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9063479213789353367
+2026-11-23 07:55:06,866 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/tests/test_pipeline.py']
+2026-11-23 07:55:06,866 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/tests/test_pipeline.py']
+2026-11-23 07:55:24,669 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:55:31,645 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:55:57,002 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:56:04,908 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:56:10,906 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:56:15,402 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:56:15,402 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9063479213789353367
+2026-11-23 07:56:15,402 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/tests/test_pipeline.py']
+2026-11-23 07:56:15,402 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/tests/test_pipeline.py']
+2026-11-23 07:56:27,507 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:56:48,730 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:56:56,091 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:57:06,856 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 07:57:13,899 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 07:57:13,899 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9063479213789353367
+2026-11-23 07:57:13,899 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sklearn/tests/test_pipeline.py']
+2026-11-23 07:57:13,899 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sklearn/tests/test_pipeline.py']

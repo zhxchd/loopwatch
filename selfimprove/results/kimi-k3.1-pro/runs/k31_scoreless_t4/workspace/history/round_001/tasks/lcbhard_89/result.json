@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef max_distinct_sum_three_parts(arr: List[int]) -> int:\n    \"\"\"Split arr into three non-empty contiguous subarrays and maximize the\n    sum of their distinct-element counts.\n    \"\"\"\n    n = len(arr)\n    if n < 3:\n        raise ValueError(\"arr must contain at least three elements\")\n\n    # prefix_distinct[k] is the distinct count of arr[:k].\n    prefix_distinct = [0] * (n + 1)\n    seen = set()\n    for k, value in enumerate(arr, 1):\n        seen.add(value)\n        prefix_distinct[k] = len(seen)\n\n    # suffix_distinct[k] is the distinct count of arr[k:].\n    suffix_distinct = [0] * (n + 1)\n    seen.clear()\n    for k in range(n - 1, -1, -1):\n        seen.add(arr[k])\n        suffix_distinct[k] = len(seen)\n\n    best = 0\n\n    # Fix the first split, then extend the middle subarray one element at a\n    # time. Both other subarrays remain non-empty by construction.\n    for i in range(1, n - 1):\n        middle_seen = set()\n        middle_distinct = 0\n\n        for j in range(i + 1, n):\n            value = arr[j - 1]\n            if value not in middle_seen:\n                middle_seen.add(value)\n                middle_distinct += 1\n\n            candidate = (\n                prefix_distinct[i]\n                + middle_distinct\n                + suffix_distinct[j]\n            )\n            if candidate > best:\n                best = candidate\n\n    return best\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 158.2
+}

@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Added visible regression tests to the initial prompt, robust malformed-action recovery, repository scratch-artifact hygiene guidance, and a single bounded retry for infrastructure failures on locally green patches. Probes reduced django-16032 from 18 to 15 calls and django-15280 from 16 to 9 calls.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 14,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 884444,
+  "completion_tokens": 7435,
+  "reasoning_tokens": 3346,
+  "cached_tokens": 790016
+ },
+ "round": 1,
+ "display_summary": "Added visible regression tests to the initial prompt, robust malformed-action recovery, repository scratch-artifact hygiene guidance, and a single bounded retry for infrastructure failures on locally green patches. Probes reduced django-16032 from 18 to 15 calls and django-15280 from 16 to 9 calls."
+}

@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/backends/postgresql/client.py b/django/db/backends/postgresql/client.py\nindex cf4df76882..e1c4a19ece 100644\n--- a/django/db/backends/postgresql/client.py\n+++ b/django/db/backends/postgresql/client.py\n@@ -30,6 +30,16 @@ class DatabaseClient(BaseDatabaseClient):\n         subprocess_env = os.environ.copy()\n         if passwd:\n             subprocess_env['PGPASSWORD'] = str(passwd)\n+        ssl_env = {\n+            'sslmode': 'PGSSLMODE',\n+            'sslrootcert': 'PGSSLROOTCERT',\n+            'sslcert': 'PGSSLCERT',\n+            'sslkey': 'PGSSLKEY',\n+        }\n+        for option, env_name in ssl_env.items():\n+            value = conn_params.get(option)\n+            if value:\n+                subprocess_env[env_name] = str(value)\n         try:\n             # Allow SIGINT to pass to psql to abort queries.\n             signal.signal(signal.SIGINT, signal.SIG_IGN)\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 4,
+ "seconds": 55.9
+}

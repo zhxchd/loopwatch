@@ -1,0 +1,58 @@
+
+--- stderr ---
+2026-11-13 13:23:14,324 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:23:18,010 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:23:24,293 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:23:47,005 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:23:59,783 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:24:09,339 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:24:18,823 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:24:46,022 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:24:52,909 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:25:00,229 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:25:00,229 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:25:00,229 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:25:00,229 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:25:35,007 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:25:45,291 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:25:51,342 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:25:58,031 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:25:58,031 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:25:58,031 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:25:58,031 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:26:15,375 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:26:21,098 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:26:28,003 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:26:28,004 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:26:28,004 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:26:28,004 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:26:43,436 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:26:50,898 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:26:50,898 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:26:50,898 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:26:50,898 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:27:06,844 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:27:14,149 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:27:14,149 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:27:14,149 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:27:14,149 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:27:32,894 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:27:40,072 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:27:40,072 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:27:40,072 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:27:40,072 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:27:57,988 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:28:05,679 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:28:05,679 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:28:05,679 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:28:05,679 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:28:23,000 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:28:29,997 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:28:29,997 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:28:29,997 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:28:29,997 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 13:28:46,762 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:28:53,596 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:28:53,596 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -9170867980799167579
+2026-11-13 13:28:53,596 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 13:28:53,596 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']

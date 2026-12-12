@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def sum_manhattan_distances(m: int, n: int, k: int) -> int:\n    MOD = 1_000_000_007\n    cells = m * n\n\n    # Sum of Manhattan distances over all unordered pairs of grid cells.\n    distance_sum = cells * (cells - 1) * (m + n) // 6\n    distance_sum %= MOD\n\n    # A fixed pair occurs together in C(cells - 2, k - 2) arrangements.\n    # Use the shorter of the two equivalent binomial products.\n    r = min(k - 2, cells - k)\n    numerator = 1\n    denominator = 1\n    for i in range(1, r + 1):\n        numerator = numerator * (cells - 2 - r + i) % MOD\n        denominator = denominator * i % MOD\n\n    multiplicity = numerator * pow(denominator, MOD - 2, MOD) % MOD\n    return distance_sum * multiplicity % MOD\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 524.9,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpaxgliwve/test_program.py\", line 94, in <module>\n    check(sum_manhattan_distances)\n  File \"/tmp/tmpaxgliwve/test_program.py\", line 61, in check\n    assert candidate(1000, 100, 65646) == 123456789\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

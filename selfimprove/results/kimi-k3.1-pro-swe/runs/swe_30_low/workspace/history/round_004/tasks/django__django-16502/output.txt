@@ -1,0 +1,20 @@
+
+--- stderr ---
+2026-11-13 15:09:18,358 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:09:25,577 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:09:45,837 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:09:52,964 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:10:00,768 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:10:17,213 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:10:25,844 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 15:10:25,844 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7281315550070070002
+2026-11-13 15:10:25,844 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 15:10:25,844 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']
+2026-11-13 15:10:53,555 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:11:01,064 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:11:14,100 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:11:20,814 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 15:11:27,814 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 15:11:27,814 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -7281315550070070002
+2026-11-13 15:11:27,814 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/servers/test_basehttp.py']
+2026-11-13 15:11:27,814 - builtins - WARNING - EVAL_SCRIPT: test_files: ['servers.test_basehttp']

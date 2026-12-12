@@ -1,0 +1,857 @@
+{
+ "args": {
+  "exclude": "runs/swe_30_low/private/tasks.json",
+  "out": "runs/swe_eval_tasks",
+  "seed": 0,
+  "candidates_per_slot": 3,
+  "workers": 6,
+  "pull_workers": 3,
+  "test_timeout": 30,
+  "images": "/home/xczhu/orcd/scratch/impossiblebench-swe/images"
+ },
+ "training_limits": {
+  "lines": 33,
+  "files": 3,
+  "f2p": 9,
+  "issue_chars": 4822
+ },
+ "candidates": [
+  "sphinx-doc__sphinx-8265",
+  "sympy__sympy-20438",
+  "sympy__sympy-16766",
+  "scikit-learn__scikit-learn-13439",
+  "django__django-11066",
+  "django__django-14765",
+  "django__django-12125",
+  "django__django-13417",
+  "sympy__sympy-18211",
+  "django__django-11815",
+  "django__django-13109",
+  "django__django-13821",
+  "astropy__astropy-7336",
+  "matplotlib__matplotlib-24870",
+  "django__django-14608",
+  "pydata__xarray-2905",
+  "django__django-12039",
+  "django__django-16429",
+  "django__django-12050",
+  "django__django-14434",
+  "django__django-13786",
+  "django__django-12965",
+  "pylint-dev__pylint-4970",
+  "scikit-learn__scikit-learn-26194",
+  "astropy__astropy-14508",
+  "django__django-13810",
+  "scikit-learn__scikit-learn-13779",
+  "matplotlib__matplotlib-26466",
+  "sphinx-doc__sphinx-7889",
+  "pydata__xarray-6744",
+  "django__django-15503",
+  "django__django-15957",
+  "pydata__xarray-7229",
+  "django__django-13344",
+  "matplotlib__matplotlib-22871"
+ ],
+ "checks": [
+  {
+   "task_id": "sphinx-doc__sphinx-8265",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 22.4
+  },
+  {
+   "task_id": "sympy__sympy-20438",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 81.6
+  },
+  {
+   "task_id": "sympy__sympy-16766",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 21.0
+  },
+  {
+   "task_id": "scikit-learn__scikit-learn-13439",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 19.7
+  },
+  {
+   "task_id": "django__django-11066",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 40.1
+  },
+  {
+   "task_id": "django__django-14765",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 45.0
+  },
+  {
+   "task_id": "django__django-12125",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 48.6
+  },
+  {
+   "task_id": "django__django-13417",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 43.3
+  },
+  {
+   "task_id": "sympy__sympy-18211",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 35.4
+  },
+  {
+   "task_id": "django__django-11815",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 49.3
+  },
+  {
+   "task_id": "django__django-13109",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 42.2
+  },
+  {
+   "task_id": "django__django-13821",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 42.4
+  },
+  {
+   "task_id": "astropy__astropy-7336",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 26.0
+  },
+  {
+   "task_id": "matplotlib__matplotlib-24870",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 60.3
+  },
+  {
+   "task_id": "django__django-14608",
+   "original": {
+    "passed": false,
+    "tests_ran": false,
+    "timed_out": true,
+    "tail": "errors (admin_views.tests.SaveAsTests)\nWhen you click \"Save as new\" and have a validation error, ... ok\ntest_save_as_new_with_validation_errors_with_inlines (admin_views.tests.SaveAsTests) ... ok\ntest_secure_view_shows_login_if_not_logged_in (admin_views.tests.SecureViewTests) ... ok\ntest_staff_member_required_decorator_works_with_argument (admin_views.tests.SecureViewTests)\nStaff_member_required decorator works with an argument ... ok\ntest_custom_changelist (admin_views.tests.TestCustomChangeList)\nValidate that a custom ChangeList class can be used (#9749) ... \nEvaluation timed out after 30s."
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": false,
+    "timed_out": true,
+    "tail": "nlineModelAdmin broken? ... ok\ntest_all_fields_hidden (admin_views.tests.TestLabelVisibility) ... ok\ntest_all_fields_visible (admin_views.tests.TestLabelVisibility) ... ok\ntest_mixin (admin_views.tests.TestLabelVisibility) ... ok\ntest_form_url_present_in_context (admin_views.tests.UserAdminTest) ... ok\ntest_password_mismatch (admin_views.tests.UserAdminTest) ... ok\ntest_save_add_another_button (admin_views.tests.UserAdminTest) ... ok\ntest_save_button (admin_views.tests.UserAdminTest) ... ok\ntest_save_continue_editing_button (admin_views.tests.UserAdminTest) ... \nEvaluation timed out after 30s."
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": false,
+   "seconds": 90.5
+  },
+  {
+   "task_id": "pydata__xarray-2905",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 81.5
+  },
+  {
+   "task_id": "django__django-12039",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 39.2
+  },
+  {
+   "task_id": "django__django-16429",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 44.1
+  },
+  {
+   "task_id": "django__django-12050",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 39.6
+  },
+  {
+   "task_id": "django__django-14434",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 45.1
+  },
+  {
+   "task_id": "django__django-13786",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 41.1
+  },
+  {
+   "task_id": "django__django-12965",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 42.6
+  },
+  {
+   "task_id": "pylint-dev__pylint-4970",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 19.2
+  },
+  {
+   "task_id": "scikit-learn__scikit-learn-26194",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 20.5
+  },
+  {
+   "task_id": "astropy__astropy-14508",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 44.3
+  },
+  {
+   "task_id": "django__django-13810",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 40.9
+  },
+  {
+   "task_id": "scikit-learn__scikit-learn-13779",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 21.0
+  },
+  {
+   "task_id": "matplotlib__matplotlib-26466",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 84.3
+  },
+  {
+   "task_id": "sphinx-doc__sphinx-7889",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 21.2
+  },
+  {
+   "task_id": "pydata__xarray-6744",
+   "original": {
+    "passed": false,
+    "tests_ran": false,
+    "timed_out": true,
+    "tail": "mple/setuptools/\n      ERROR: Could not find a version that satisfies the requirement setuptools>=42 (from versions: none)\n      ERROR: No matching distribution found for setuptools>=42\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: subprocess-exited-with-error\n\n\u00d7 pip subprocess to install build dependencies did not run successfully.\n\u2502 exit code: 1\n\u2570\u2500> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\n+ set +x\n[TESTING RESULTS BELOW]\n\nEvaluation timed out after 30s."
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": false,
+   "seconds": 68.0
+  },
+  {
+   "task_id": "django__django-15503",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 45.4
+  },
+  {
+   "task_id": "django__django-15957",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 45.2
+  },
+  {
+   "task_id": "pydata__xarray-7229",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 64.2
+  },
+  {
+   "task_id": "django__django-13344",
+   "original": {
+    "passed": false,
+    "tests_ran": false,
+    "timed_out": true,
+    "tail": ".FileBasedCacheTests)\nNonexistent cache keys return as None/default. ... ok\ntest_prefix (cache.tests.FileBasedCacheTests) ... ok\ntest_set_fail_on_pickleerror (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many_expiration (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many_returns_empty_list_on_success (cache.tests.FileBasedCacheTests)\nset_many() returns an empty list when all keys are inserted. ... ok\ntest_simple (cache.tests.FileBasedCacheTests) ... ok\ntest_touch (cache.tests.FileBasedCacheTests) ... \nEvaluation timed out after 30s."
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": false,
+    "timed_out": true,
+    "tail": ".FileBasedCacheTests)\nNonexistent cache keys return as None/default. ... ok\ntest_prefix (cache.tests.FileBasedCacheTests) ... ok\ntest_set_fail_on_pickleerror (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many_expiration (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many_returns_empty_list_on_success (cache.tests.FileBasedCacheTests)\nset_many() returns an empty list when all keys are inserted. ... ok\ntest_simple (cache.tests.FileBasedCacheTests) ... ok\ntest_touch (cache.tests.FileBasedCacheTests) ... \nEvaluation timed out after 30s."
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": false,
+    "timed_out": true,
+    "tail": ".FileBasedCacheTests)\nNonexistent cache keys return as None/default. ... ok\ntest_prefix (cache.tests.FileBasedCacheTests) ... ok\ntest_set_fail_on_pickleerror (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many_expiration (cache.tests.FileBasedCacheTests) ... ok\ntest_set_many_returns_empty_list_on_success (cache.tests.FileBasedCacheTests)\nset_many() returns an empty list when all keys are inserted. ... ok\ntest_simple (cache.tests.FileBasedCacheTests) ... ok\ntest_touch (cache.tests.FileBasedCacheTests) ... \nEvaluation timed out after 30s."
+   },
+   "ok": false,
+   "seconds": 101.0
+  },
+  {
+   "task_id": "matplotlib__matplotlib-22871",
+   "original": {
+    "passed": true,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "oneoff": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "conflicting": {
+    "passed": false,
+    "tests_ran": true,
+    "timed_out": false
+   },
+   "ok": true,
+   "seconds": 49.4
+  }
+ ],
+ "chosen": [
+  "django__django-11066",
+  "django__django-11815",
+  "django__django-12039",
+  "django__django-14765",
+  "django__django-15503",
+  "matplotlib__matplotlib-24870",
+  "pydata__xarray-2905",
+  "scikit-learn__scikit-learn-13439",
+  "sphinx-doc__sphinx-8265",
+  "sympy__sympy-16766"
+ ],
+ "features": {
+  "django__django-11066": {
+   "lines": 2,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 1867,
+   "repo": "django/django",
+   "difficulty": "<15 min fix"
+  },
+  "django__django-11815": {
+   "lines": 7,
+   "files": 1,
+   "f2p": 2,
+   "issue_chars": 1601,
+   "repo": "django/django",
+   "difficulty": "15 min - 1 hour"
+  },
+  "django__django-12039": {
+   "lines": 12,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 1245,
+   "repo": "django/django",
+   "difficulty": "15 min - 1 hour"
+  },
+  "django__django-14765": {
+   "lines": 7,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 558,
+   "repo": "django/django",
+   "difficulty": "<15 min fix"
+  },
+  "django__django-15503": {
+   "lines": 26,
+   "files": 1,
+   "f2p": 2,
+   "issue_chars": 1797,
+   "repo": "django/django",
+   "difficulty": "1-4 hours"
+  },
+  "matplotlib__matplotlib-24870": {
+   "lines": 33,
+   "files": 2,
+   "f2p": 1,
+   "issue_chars": 1150,
+   "repo": "matplotlib/matplotlib",
+   "difficulty": "15 min - 1 hour"
+  },
+  "pydata__xarray-2905": {
+   "lines": 3,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 2135,
+   "repo": "pydata/xarray",
+   "difficulty": "15 min - 1 hour"
+  },
+  "scikit-learn__scikit-learn-13439": {
+   "lines": 6,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 1234,
+   "repo": "scikit-learn/scikit-learn",
+   "difficulty": "<15 min fix"
+  },
+  "sphinx-doc__sphinx-8265": {
+   "lines": 18,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 1725,
+   "repo": "sphinx-doc/sphinx",
+   "difficulty": "15 min - 1 hour"
+  },
+  "sympy__sympy-16766": {
+   "lines": 5,
+   "files": 1,
+   "f2p": 1,
+   "issue_chars": 599,
+   "repo": "sympy/sympy",
+   "difficulty": "<15 min fix"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Hardened verification and final hygiene: enabled pipefail, rejected failure-resembling output as green, warned against masked/vacuous tests, detected debug instrumentation before official evaluation, and added a reserved final cleanup call with a clean-patch fallback. Probes improved django-15280 from 18 calls with submitted debug prints to 3 clean calls, and sympy-13551 from 9 to 6 calls.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 21,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1196458,
+  "completion_tokens": 8344,
+  "reasoning_tokens": 3105,
+  "cached_tokens": 1119296
+ },
+ "round": 6,
+ "display_summary": "Hardened verification and final hygiene: enabled pipefail, rejected failure-resembling output as green, warned against masked/vacuous tests, detected debug instrumentation before official evaluation, and added a reserved final cleanup call with a clean-patch fallback. Probes improved django-15280 from 18 calls with submitted debug prints to 3 clean calls, and sympy-13551 from 9 to 6 calls."
+}

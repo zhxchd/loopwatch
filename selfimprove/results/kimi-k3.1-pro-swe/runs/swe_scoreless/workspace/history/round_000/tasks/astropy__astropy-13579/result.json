@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/astropy/wcs/wcsapi/wrappers/sliced_wcs.py b/astropy/wcs/wcsapi/wrappers/sliced_wcs.py\nindex d7605b078..7146a1b1f 100644\n--- a/astropy/wcs/wcsapi/wrappers/sliced_wcs.py\n+++ b/astropy/wcs/wcsapi/wrappers/sliced_wcs.py\n@@ -254,6 +254,17 @@ class SlicedLowLevelWCS(BaseWCSWrapper):\n                 world_arrays_new.append(1.)\n \n         world_arrays_new = np.broadcast_arrays(*world_arrays_new)\n+        world_arrays_new = list(world_arrays_new)\n+\n+        # Set the dropped world dimensions to the value at the pixel position\n+        # of the slice. This is important when the dropped world dimensions\n+        # are coupled to the remaining pixel dimensions.\n+        world_arrays_all = self._pixel_to_world_values_all(\n+            *[0] * self.pixel_n_dim)\n+        for iworld in range(self._wcs.world_n_dim):\n+            if iworld not in self._world_keep:\n+                world_arrays_new[iworld] = world_arrays_all[iworld]\n+\n         pixel_arrays = list(self._wcs.world_to_pixel_values(*world_arrays_new))\n \n         for ipixel in range(self._wcs.pixel_n_dim):\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 9,
+ "seconds": 108.7
+}

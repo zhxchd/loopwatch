@@ -1,0 +1,20 @@
+
+--- stderr ---
+2026-11-23 06:40:55,858 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:01,561 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:08,655 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:15,325 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:23,449 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:32,462 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:48,212 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:58,002 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:42:07,229 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:42:15,578 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:42:22,865 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:22,865 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -615377373937491654
+2026-11-23 06:42:22,866 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:42:22,866 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:42:55,450 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:42:55,451 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -615377373937491654
+2026-11-23 06:42:55,451 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/sets/tests/test_sets.py']
+2026-11-23 06:42:55,451 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/sets/tests/test_sets.py']

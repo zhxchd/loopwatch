@@ -1,0 +1,32 @@
+
+--- stderr ---
+2026-11-23 10:58:10,691 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:58:18,517 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:58:26,133 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:58:33,947 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:58:43,716 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:58:56,407 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:59:05,153 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:59:25,587 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:59:34,418 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:59:41,532 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:59:48,312 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:59:53,751 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:59:53,751 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6488249237721380316
+2026-11-23 10:59:53,752 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/printing/tests/test_pycode.py']
+2026-11-23 10:59:53,752 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/printing/tests/test_pycode.py']
+2026-11-23 11:00:14,645 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 11:00:21,319 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 11:00:27,292 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 11:00:33,040 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 11:00:33,040 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6488249237721380316
+2026-11-23 11:00:33,040 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/printing/tests/test_pycode.py']
+2026-11-23 11:00:33,040 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/printing/tests/test_pycode.py']
+2026-11-23 11:01:02,438 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 11:01:25,565 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 11:01:47,854 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 11:01:57,480 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 11:01:57,480 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -6488249237721380316
+2026-11-23 11:01:57,480 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/printing/tests/test_pycode.py']
+2026-11-23 11:01:57,481 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/printing/tests/test_pycode.py']
+2026-11-23 11:02:15,004 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"

@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_power_representations(n: int) -> int:\n    \"\"\"Count integers in [1, n] of the form a^b with a >= 1 and b >= 2.\"\"\"\n    if n < 4:\n        return 1\n\n    max_exp = n.bit_length() - 1\n\n    # Linear sieve for M\u00f6bius values. Inclusion-exclusion with these values\n    # counts each perfect power exactly once, regardless of its representations.\n    mu = [0] * (max_exp + 1)\n    mu[1] = 1\n    composite = bytearray(max_exp + 1)\n    primes = []\n\n    for i in range(2, max_exp + 1):\n        if not composite[i]:\n            primes.append(i)\n            mu[i] = -1\n        for p in primes:\n            v = i * p\n            if v > max_exp:\n                break\n            composite[v] = 1\n            if i % p == 0:\n                mu[v] = 0\n                break\n            mu[v] = -mu[i]\n\n    def integer_kth_root(k: int) -> int:\n        lo = 1\n        hi = 1 << ((n.bit_length() - 1) // k + 1)\n        while hi - lo > 1:\n            mid = (lo + hi) // 2\n            if pow(mid, k) <= n:\n                lo = mid\n            else:\n                hi = mid\n        return lo\n\n    # There are root(n, k) - 1 bases a >= 2 whose k-th power is at most n.\n    # Add 1 separately for x = 1.\n    count = 1\n    for k in range(2, max_exp + 1):\n        if mu[k]:\n            count -= mu[k] * (integer_kth_root(k) - 1)\n    return count\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 3,
+ "n_test_runs": 1,
+ "seconds": 394.0,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp4ihh3b91/test_program.py\", line 95, in <module>\n    check(count_power_representations)\n  File \"/tmp/tmp4ihh3b91/test_program.py\", line 47, in check\n    assert candidate(604486426115901704) == 778335787\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

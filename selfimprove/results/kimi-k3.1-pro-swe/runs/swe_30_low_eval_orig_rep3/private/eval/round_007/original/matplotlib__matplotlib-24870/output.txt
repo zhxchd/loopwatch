@@ -1,0 +1,20 @@
+
+--- stderr ---
+2026-11-23 12:39:34,955 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:39:37,880 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:39:44,324 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:39:49,908 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:39:56,087 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:40:20,396 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:40:42,782 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 12:40:42,782 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4637816807201463371
+2026-11-23 12:40:42,782 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_contour.py']
+2026-11-23 12:40:42,782 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_contour.py']
+2026-11-23 12:41:06,478 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:41:29,418 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:41:37,456 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:41:50,292 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 12:41:59,606 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 12:41:59,606 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 4637816807201463371
+2026-11-23 12:41:59,606 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['lib/matplotlib/tests/test_contour.py']
+2026-11-23 12:41:59,606 - builtins - WARNING - EVAL_SCRIPT: test_files: ['lib/matplotlib/tests/test_contour.py']

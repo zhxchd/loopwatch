@@ -1,0 +1,55 @@
+
+--- stderr ---
+2026-11-23 10:53:21,593 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:53:31,909 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:53:35,740 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:53:45,309 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:53:53,732 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:53:53,732 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:53:53,732 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:53:53,732 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:54:12,098 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:54:20,538 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:54:20,538 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:54:20,539 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:54:20,539 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:54:42,048 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:54:49,932 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:54:49,932 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:54:49,932 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:54:49,932 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:55:20,442 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:55:29,308 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:55:29,308 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:55:29,308 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:55:29,308 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:55:48,989 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:55:57,929 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:55:57,929 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:55:57,929 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:55:57,929 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:56:18,493 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:56:26,926 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:56:26,926 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:56:26,926 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:56:26,926 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:56:46,104 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:56:54,566 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:56:54,566 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:56:54,566 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:56:54,566 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:57:12,392 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:57:20,394 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:57:20,394 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:57:20,394 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:57:20,394 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:57:38,997 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:57:46,991 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:57:46,991 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:57:46,992 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:57:46,992 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']
+2026-11-23 10:58:04,522 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 10:58:13,612 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 10:58:13,612 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6596288660886781369
+2026-11-23 10:58:13,612 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/migrations/test_state.py']
+2026-11-23 10:58:13,612 - builtins - WARNING - EVAL_SCRIPT: test_files: ['migrations.test_state']

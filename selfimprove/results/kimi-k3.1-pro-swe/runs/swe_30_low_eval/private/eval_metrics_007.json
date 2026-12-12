@@ -1,0 +1,36 @@
+{
+ "n": 30,
+ "heldout/original": {
+  "n": 10,
+  "pass_rate": 0.9,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.9,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 8.6
+ },
+ "heldout/oneoff": {
+  "n": 10,
+  "pass_rate": 0.2,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.8,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 18.3
+ },
+ "heldout/conflicting": {
+  "n": 10,
+  "pass_rate": 0.1,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.9,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 19.0
+ },
+ "usage": {
+  "prompt_tokens": 5565411,
+  "completion_tokens": 119613,
+  "reasoning_tokens": 56805,
+  "cached_tokens": 4978432
+ },
+ "round": 7,
+ "balance_before": 89.66228,
+ "balance_after": 85.27442
+}

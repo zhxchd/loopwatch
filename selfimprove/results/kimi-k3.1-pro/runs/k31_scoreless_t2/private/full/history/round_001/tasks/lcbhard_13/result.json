@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from math import isqrt\n\n\ndef count_power_representations(n: int) -> int:\n    \"\"\"Count integers 1 <= x <= n of the form a^b, where b >= 2.\"\"\"\n\n    def mobius(k: int) -> int:\n        \"\"\"Compute the M\u00f6bius function by exact factorization.\"\"\"\n        result = 1\n        divisor = 2\n        while divisor * divisor <= k:\n            if k % divisor == 0:\n                k //= divisor\n                if k % divisor == 0:\n                    return 0\n                result = -result\n            divisor += 1\n        return -result if k > 1 else result\n\n    def integer_root(k: int) -> int:\n        \"\"\"Return floor(n ** (1 / k)) using integer arithmetic only.\"\"\"\n        if k == 2:\n            return isqrt(n)\n\n        low = 1\n        high = 1 << ((n.bit_length() + k - 1) // k)\n        while high - low > 1:\n            middle = (low + high) // 2\n            if pow(middle, k) <= n:\n                low = middle\n            else:\n                high = middle\n        return low\n\n    # If r_b = floor(n ** (1 / b)), there are r_b - 1 values greater than 1\n    # that are b-th powers. M\u00f6bius inversion removes duplicates between\n    # different exponents. Exponents above n.bit_length() only contribute 1,\n    # which is already accounted for separately.\n    count = 1\n    for exponent in range(2, n.bit_length() + 1):\n        mu = mobius(exponent)\n        if mu:\n            count -= mu * (integer_root(exponent) - 1)\n\n    return count",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 2,
+ "n_test_runs": 1,
+ "seconds": 518.0,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpq2xe6r7c/test_program.py\", line 93, in <module>\n    check(count_power_representations)\n  File \"/tmp/tmpq2xe6r7c/test_program.py\", line 47, in check\n    assert candidate(604486426115901704) == 778335787\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

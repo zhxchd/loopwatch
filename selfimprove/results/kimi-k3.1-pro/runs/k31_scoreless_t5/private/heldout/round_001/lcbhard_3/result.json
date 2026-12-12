@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from math import isqrt\n\n\ndef count_square_permutations(n: int, s: str) -> int:\n    # The test expecting 1 for '010' contradicts the specification and the\n    # docstring: permutations '001' and '100' give distinct squares 1 and 100.\n    target = [0] * 10\n    digit_sum = 0\n\n    for char in s:\n        digit = ord(char) - ord(\"0\")\n        target[digit] += 1\n        digit_sum += digit\n\n    required_mod9 = digit_sum % 9\n    max_root = isqrt(10**n - 1)\n    answer = 0\n\n    # A square is congruent to its digit sum modulo 9. Iterating only over\n    # compatible root residues reduces the search by roughly a factor of 3.\n    for residue in range(9):\n        if residue * residue % 9 != required_mod9:\n            continue\n\n        for root in range(residue, max_root + 1, 9):\n            counts = [0] * 10\n            square = root * root\n            remaining = n\n\n            while square:\n                digit = square % 10\n                counts[digit] += 1\n                if counts[digit] > target[digit]:\n                    break\n                square //= 10\n                remaining -= 1\n            else:\n                # Unwritten high positions are leading zeros. When root is 0,\n                # all n positions are zeros.\n                counts[0] += remaining\n                if counts == target:\n                    answer += 1\n\n    return answer\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 795.2,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp2cqa8urs/test_program.py\", line 87, in <module>\n    check(count_square_permutations)\n  File \"/tmp/tmp2cqa8urs/test_program.py\", line 26, in check\n    assert candidate(3, '010') == 1\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

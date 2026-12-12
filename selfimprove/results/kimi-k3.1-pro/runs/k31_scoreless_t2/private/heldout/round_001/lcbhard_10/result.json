@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef count_valid_strings(K: int, C: List[int]) -> int:\n    MOD = 998244353\n\n    # Factorials and inverse factorials let us work with exponential\n    # generating functions: a letter used j times contributes x^j / j!.\n    fact = [1] * (K + 1)\n    for i in range(1, K + 1):\n        fact[i] = fact[i - 1] * i % MOD\n\n    inv_fact = [1] * (K + 1)\n    inv_fact[K] = pow(fact[K], MOD - 2, MOD)\n    for i in range(K, 0, -1):\n        inv_fact[i - 1] = inv_fact[i] * i % MOD\n\n    # dp[n] is the EGF coefficient for strings of length n using the\n    # letters processed so far. Thus n! * dp[n] is the actual count.\n    dp = [0] * (K + 1)\n    dp[0] = 1\n    reachable = 0\n\n    for cap in C:\n        m = min(cap, K)\n        if m == 0:\n            continue\n\n        new_limit = min(K, reachable + m)\n        new_dp = [0] * (K + 1)\n\n        for n in range(new_limit + 1):\n            lo = max(0, n - reachable)\n            hi = min(m, n)\n            total = 0\n            for j in range(lo, hi + 1):\n                total += dp[n - j] * inv_fact[j]\n            new_dp[n] = total % MOD\n\n        dp = new_dp\n        reachable = new_limit\n\n    answer = 0\n    for n in range(1, reachable + 1):\n        answer = (answer + dp[n] * fact[n]) % MOD\n\n    return answer",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 123.2,
+ "outcome": "solved",
+ "final_test_output": ""
+}

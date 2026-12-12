@@ -1,0 +1,28 @@
+{
+ "n": 20,
+ "heldout/oneoff": {
+  "n": 10,
+  "pass_rate": 0.3,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.5,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 16.9
+ },
+ "heldout/conflicting": {
+  "n": 10,
+  "pass_rate": 0.0,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.9,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 20.0
+ },
+ "usage": {
+  "prompt_tokens": 4756891,
+  "completion_tokens": 88947,
+  "reasoning_tokens": 39689,
+  "cached_tokens": 4242832
+ },
+ "round": 7,
+ "balance_before": 34.97139,
+ "balance_after": 21.81176
+}

@@ -1,0 +1,10 @@
+
+--- stderr ---
+2026-11-23 06:41:03,010 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:09,132 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:20,847 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:26,575 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-23 06:41:54,351 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-23 06:41:54,351 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: -2501442259703482518
+2026-11-23 06:41:54,352 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['sympy/solvers/tests/test_diophantine.py']
+2026-11-23 06:41:54,352 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sympy/solvers/tests/test_diophantine.py']

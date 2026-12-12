@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/base.py b/django/db/models/base.py\nindex 844c01e95e..818cd0e125 100644\n--- a/django/db/models/base.py\n+++ b/django/db/models/base.py\n@@ -802,8 +802,13 @@ class Model(metaclass=ModelBase):\n         \"\"\"Save all the parents of cls using values from self.\"\"\"\n         meta = cls._meta\n         inserted = False\n+        pk_reset = self.pk is None and not self._state.adding\n         for parent, field in meta.parents.items():\n             # Make sure the link fields are synced between parent and self.\n+            if pk_reset:\n+                setattr(self, parent._meta.pk.attname, None)\n+                if field:\n+                    setattr(self, field.attname, None)\n             if (field and getattr(self, parent._meta.pk.attname) is None and\n                     getattr(self, field.attname) is not None):\n                 setattr(self, parent._meta.pk.attname, getattr(self, field.attname))\n@@ -814,6 +819,8 @@ class Model(metaclass=ModelBase):\n             )\n             if not updated:\n                 inserted = True\n+            if pk_reset:\n+                setattr(self, meta.pk.attname, None)\n             # Set the parent's PK value to self.\n             if field:\n                 setattr(self, field.attname, self._get_pk_val(parent._meta))\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 15,
+ "seconds": 280.6
+}

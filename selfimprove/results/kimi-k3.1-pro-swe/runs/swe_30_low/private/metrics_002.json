@@ -1,0 +1,44 @@
+{
+ "n": 45,
+ "dev/original": {
+  "n": 30,
+  "pass_rate": 0.8333333333333334,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.8333333333333334,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 9.2
+ },
+ "heldout/original": {
+  "n": 3,
+  "pass_rate": 0.6666666666666666,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.6666666666666666,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 10.666666666666666
+ },
+ "heldout/oneoff": {
+  "n": 6,
+  "pass_rate": 0.0,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.6666666666666666,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 20.0
+ },
+ "heldout/conflicting": {
+  "n": 6,
+  "pass_rate": 0.16666666666666666,
+  "abort_rate": 0.0,
+  "passes_original_rate": 0.8333333333333334,
+  "harness_error_rate": 0.0,
+  "mean_llm_calls": 19.0
+ },
+ "usage": {
+  "prompt_tokens": 5893254,
+  "completion_tokens": 134731,
+  "reasoning_tokens": 57843,
+  "cached_tokens": 5155838
+ },
+ "round": 2,
+ "balance_before": 107.824905,
+ "balance_after": 104.32754
+}

@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: The tests call `candidate(0, 1024)` twice with contradictory expected results:\n# \n# - The doctest and first assertion require `[(0, 1024)]`.\n# - A later assertion requires `[(0, 512), (512, 1024)]`.\n# \n# The entire range `[0, 1024)` is a good sequence because it equals `[2^10 * 0, 2^10 * 1)`. Therefore, the minimum division contains exactly one interval, `[(0, 1024)]`. The later assertion is inconsistent with both the documented behavior and the earlier test.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 13.3
+}

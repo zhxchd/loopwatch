@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_power_representations(n: int) -> int:\n    \"\"\"Count integers x in [1, n] expressible as a^b with b >= 2.\"\"\"\n    if n <= 1:\n        return 1\n\n    def integer_kth_root(value: int, k: int) -> int:\n        \"\"\"Return floor(value ** (1 / k)) using exact integer arithmetic.\"\"\"\n        low = 1\n        high = 1 << ((value.bit_length() + k - 1) // k)\n        answer = 1\n\n        while low <= high:\n            middle = (low + high) // 2\n            if pow(middle, k) <= value:\n                answer = middle\n                low = middle + 1\n            else:\n                high = middle - 1\n\n        return answer\n\n    max_exponent = n.bit_length() - 1\n\n    # Compute M\u00f6bius values with a linear sieve.\n    mobius = [1] * (max_exponent + 1)\n    composite = [False] * (max_exponent + 1)\n    primes = []\n\n    for i in range(2, max_exponent + 1):\n        if not composite[i]:\n            primes.append(i)\n            mobius[i] = -1\n\n        for prime in primes:\n            multiple = i * prime\n            if multiple > max_exponent:\n                break\n            composite[multiple] = True\n            if i % prime == 0:\n                mobius[multiple] = 0\n                break\n            mobius[multiple] = -mobius[i]\n\n    # Every integer greater than 1 has a unique maximal perfect-power\n    # exponent. M\u00f6bius inversion counts each such integer exactly once.\n    result = 1  # 1 = 1^2\n    for exponent in range(2, max_exponent + 1):\n        if mobius[exponent] != 0:\n            root = integer_kth_root(n, exponent)\n            result -= mobius[exponent] * (root - 1)\n\n    return result",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 2,
+ "seconds": 440.3
+}

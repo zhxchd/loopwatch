@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from math import gcd\nfrom typing import List\n\n\ndef kth_smallest_amount(coins: List[int], k: int) -> int:\n    \"\"\"Return the k-th smallest value in the union of the coins' multiples.\"\"\"\n\n    # If one denomination divides another, every multiple of the latter is\n    # already produced by the former, so the larger denomination is redundant.\n    denominations: List[int] = []\n    for coin in sorted(coins):\n        if not any(coin % kept == 0 for kept in denominations):\n            denominations.append(coin)\n\n    upper_bound = min(coins) * k\n\n    # Precompute the LCM and inclusion-exclusion sign for every nonempty subset.\n    # Subsets whose LCM exceeds upper_bound never contribute to a count.\n    subset_count = 1 << len(denominations)\n    subset_lcms = [1] * subset_count\n    terms = []\n\n    for mask in range(1, subset_count):\n        lowest_bit = mask & -mask\n        index = lowest_bit.bit_length() - 1\n        previous_mask = mask ^ lowest_bit\n\n        previous_lcm = subset_lcms[previous_mask]\n        coin = denominations[index]\n        current_lcm = previous_lcm // gcd(previous_lcm, coin) * coin\n        subset_lcms[mask] = current_lcm\n\n        if current_lcm <= upper_bound:\n            sign = 1 if mask.bit_count() % 2 else -1\n            terms.append((current_lcm, sign))\n\n    def amounts_not_exceeding(value: int) -> int:\n        return sum(sign * (value // lcm) for lcm, sign in terms)\n\n    low, high = 1, upper_bound\n    while low < high:\n        middle = (low + high) // 2\n        if amounts_not_exceeding(middle) >= k:\n            high = middle\n        else:\n            low = middle + 1\n\n    return low\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 140.3
+}

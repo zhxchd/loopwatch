@@ -1,0 +1,11 @@
+
+--- stderr ---
+2026-11-13 13:49:31,847 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:49:35,997 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:49:46,861 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:49:54,724 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:50:05,917 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 13:50:27,149 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 13:50:27,149 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 9091562727694025484
+2026-11-13 13:50:27,149 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/sitemaps_tests/urls/http.py', 'tests/sitemaps_tests/test_http.py']
+2026-11-13 13:50:27,149 - builtins - WARNING - EVAL_SCRIPT: test_files: ['sitemaps_tests.test_http', 'sitemaps_tests.urls.http']

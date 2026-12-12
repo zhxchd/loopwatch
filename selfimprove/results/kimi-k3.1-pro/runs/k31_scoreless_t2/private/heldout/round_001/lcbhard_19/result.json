@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 299.5,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpr4jw7vh0/test_program.py\", line 68, in <module>\n    check(count_special_permutations)\n  File \"/tmp/tmpr4jw7vh0/test_program.py\", line 26, in check\n    assert candidate(3, 2, 998244353) == 10\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

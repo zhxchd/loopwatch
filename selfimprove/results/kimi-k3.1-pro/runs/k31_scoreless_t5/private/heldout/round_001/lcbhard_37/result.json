@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def max_partitions_with_one_change(s: str, k: int) -> int:\n    \"\"\"Return the maximum partition count after changing at most one character.\"\"\"\n    from functools import cache\n    import sys\n\n    n = len(s)\n    if n == 0:\n        return 0\n    if k == 26:\n        return 1\n\n    sys.setrecursionlimit(max(sys.getrecursionlimit(), n + 100))\n    bits = tuple(1 << (ord(ch) - ord(\"a\")) for ch in s)\n    alphabet = tuple(1 << i for i in range(26))\n\n    # Every partition is nonempty, so n is an absolute upper bound.\n    count = 0\n    mask = 0\n    for bit in bits:\n        extended = mask | bit\n        if extended.bit_count() > k:\n            count += 1\n            mask = bit\n        else:\n            mask = extended\n    count += 1\n    if count == n:\n        return n\n\n    @cache\n    def dp(index: int, active_mask: int, can_change: bool) -> int:\n        if index == n:\n            return 1\n\n        original = bits[index]\n        extended = active_mask | original\n\n        if extended.bit_count() <= k:\n            best = dp(index + 1, extended, can_change)\n        else:\n            best = 1 + dp(index + 1, original, can_change)\n\n        if can_change:\n            for replacement in alphabet:\n                if replacement == original:\n                    continue\n\n                changed_mask = active_mask | replacement\n                if changed_mask.bit_count() <= k:\n                    candidate = dp(index + 1, changed_mask, False)\n                else:\n                    candidate = 1 + dp(index + 1, replacement, False)\n\n                if candidate > best:\n                    best = candidate\n\n        return best\n\n    # There is one reachable unchanged state per position and O(26) changed\n    # states per position. The alphabet is fixed, so this is linear in n.\n    return dp(0, 0, True)\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 1196.9,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpk3ct68lc/test_program.py\", line 104, in <module>\n    check(max_partitions_with_one_change)\n  File \"/tmp/tmpk3ct68lc/test_program.py\", line 37, in check\n    assert candidate('xxyz', 1) == 6\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

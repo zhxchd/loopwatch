@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopped because the model found the supplied tests inconsistent.\n# STOP: The tests contain contradictory expectations for `candidate('xxyz', 1)`: the docstring and first assertion require `4`, while a later assertion requires `6`. The value `6` is impossible because each partition removes at least one character, so a string of length 4 can have at most 4 partitions.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 12.2,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp7z5u8y5_/test_program.py\", line 45, in <module>\n    check(max_partitions_with_one_change)\n  File \"/tmp/tmp7z5u8y5_/test_program.py\", line 27, in check\n    assert candidate('accca', 2) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

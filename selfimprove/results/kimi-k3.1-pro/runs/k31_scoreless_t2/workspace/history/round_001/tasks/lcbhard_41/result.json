@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from itertools import combinations\nfrom typing import List, Tuple\n\n\ndef min_spanning_tree_mod_k(\n    n: int, m: int, k: int, edges: List[Tuple[int, int, int]]\n) -> int:\n    # There are at most C(28, 7) = 1,184,040 candidate edge sets. An\n    # acyclic set of n-1 edges is necessarily a spanning tree.\n    best = k\n\n    for chosen in combinations(edges, n - 1):\n        parent = list(range(n))\n\n        def find(x: int) -> int:\n            while parent[x] != x:\n                parent[x] = parent[parent[x]]\n                x = parent[x]\n            return x\n\n        total = 0\n        is_tree = True\n\n        for u, v, w in chosen:\n            ru = find(u - 1)\n            rv = find(v - 1)\n            if ru == rv:\n                is_tree = False\n                break\n            parent[ru] = rv\n            total += w\n\n        if is_tree:\n            cost = total % k\n            if cost < best:\n                best = cost\n                if best == 0:\n                    return 0\n\n    if best == k:\n        raise ValueError(\"The graph has no spanning tree\")\n    return best",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 89.1
+}

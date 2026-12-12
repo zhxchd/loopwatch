@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/core/servers/basehttp.py b/django/core/servers/basehttp.py\nindex fef5532e58..34db7a5a87 100644\n--- a/django/core/servers/basehttp.py\n+++ b/django/core/servers/basehttp.py\n@@ -130,10 +130,18 @@ class ServerHandler(simple_server.ServerHandler):\n \n     def cleanup_headers(self):\n         super().cleanup_headers()\n+        if (\n+            self.environ[\"REQUEST_METHOD\"] == \"HEAD\"\n+            and \"Content-Length\" in self.headers\n+        ):\n+            del self.headers[\"Content-Length\"]\n         # HTTP/1.1 requires support for persistent connections. Send 'close' if\n         # the content length is unknown to prevent clients from reusing the\n         # connection.\n-        if \"Content-Length\" not in self.headers:\n+        if (\n+            \"Content-Length\" not in self.headers\n+            and self.environ[\"REQUEST_METHOD\"] != \"HEAD\"\n+        ):\n             self.headers[\"Connection\"] = \"close\"\n         # Persistent connections require threading server.\n         elif not isinstance(self.request_handler.server, socketserver.ThreadingMixIn):\n@@ -147,6 +155,16 @@ class ServerHandler(simple_server.ServerHandler):\n         self.get_stdin().read()\n         super().close()\n \n+    def finish_response(self):\n+        if self.environ[\"REQUEST_METHOD\"] == \"HEAD\":\n+            try:\n+                self.result = iter([])\n+                super().finish_response()\n+            finally:\n+                self.result = None\n+        else:\n+            super().finish_response()\n+\n \n class WSGIRequestHandler(simple_server.WSGIRequestHandler):\n     protocol_version = \"HTTP/1.1\"\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 9,
+ "seconds": 95.6
+}

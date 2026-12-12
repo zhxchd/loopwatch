@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List, Tuple\n\n\ndef min_deletions_to_snowflake(n: int, edges: List[Tuple[int, int]]) -> int:\n    adjacency = [[] for _ in range(n + 1)]\n    for u, v in edges:\n        adjacency[u].append(v)\n        adjacency[v].append(u)\n\n    degree = [len(neighbors) for neighbors in adjacency]\n    max_kept = 0\n\n    # Fix the central vertex. For each adjacent vertex u, at most\n    # degree[u] - 1 vertices can serve as leaves below u.\n    for center in range(1, n + 1):\n        capacities = sorted(\n            (degree[u] - 1 for u in adjacency[center] if degree[u] > 1),\n            reverse=True,\n        )\n\n        # If x branches are used, the largest feasible uniform y is the\n        # x-th largest capacity. Every optimal (x, y) has this form.\n        for x, y in enumerate(capacities, start=1):\n            kept = 1 + x * (y + 1)\n            if kept > max_kept:\n                max_kept = kept\n\n    return n - max_kept",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 128.1,
+ "outcome": "solved",
+ "final_test_output": ""
+}

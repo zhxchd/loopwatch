@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# Stopping as required: the test suite is contradictory and unsatisfiable.\n#\n# It asserts both:\n#   candidate(0, 1024) == [(0, 1024)]\n#   candidate(0, 1024) == [(0, 512), (512, 1024)]\n#\n# No deterministic function can satisfy both assertions. The second is also\n# inconsistent with minimum division: [0, 1024) is itself a good sequence\n# with i = 10 and j = 0, so its minimum division is [(0, 1024)]. Supplying\n# an implementation for the other tests would not fix this contradiction.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 10,
+ "seconds": 186.3
+}

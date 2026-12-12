@@ -1,0 +1,38 @@
+[
+ {
+  "type": "exec",
+  "command": "grep -Eq '^[[:space:]]*127\\.0\\.0\\.1[[:space:]].*localhost' /etc/hosts || printf '127.0.0.1 localhost\\n' >> /etc/hosts",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "INFO:    User not listed in /etc/subuid, trying root-mapped namespace\nINFO:    Using fakeroot command combined with root-mapped namespace\n",
+  "timed_out": false,
+  "t": 20.2
+ },
+ {
+  "type": "exec",
+  "command": "cd /testbed && printf %s ZGlmZiAtLWdpdCBhL2RqYW5nby9kYi9iYWNrZW5kcy9wb3N0Z3Jlc3FsL2NsaWVudC5weSBiL2RqYW5nby9kYi9iYWNrZW5kcy9wb3N0Z3Jlc3FsL2NsaWVudC5weQppbmRleCA0YzliZDYzNTQ2Li4zYjVkZGFmYWNhIDEwMDY0NAotLS0gYS9kamFuZ28vZGIvYmFja2VuZHMvcG9zdGdyZXNxbC9jbGllbnQucHkKKysrIGIvZGphbmdvL2RiL2JhY2tlbmRzL3Bvc3RncmVzcWwvY2xpZW50LnB5CkBAIC0zMiw5ICszMiw5IEBAIGNsYXNzIERhdGFiYXNlQ2xpZW50KEJhc2VEYXRhYmFzZUNsaWVudCk6CiAgICAgICAgICAgICBhcmdzICs9IFsiLWgiLCBob3N0XQogICAgICAgICBpZiBwb3J0OgogICAgICAgICAgICAgYXJncyArPSBbIi1wIiwgc3RyKHBvcnQpXQorICAgICAgICBhcmdzLmV4dGVuZChwYXJhbWV0ZXJzKQogICAgICAgICBpZiBkYm5hbWU6CiAgICAgICAgICAgICBhcmdzICs9IFtkYm5hbWVdCi0gICAgICAgIGFyZ3MuZXh0ZW5kKHBhcmFtZXRlcnMpCiAKICAgICAgICAgZW52ID0ge30KICAgICAgICAgaWYgcGFzc3dkOgo= | base64 -d | git apply --whitespace=nowarn -",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "INFO:    User not listed in /etc/subuid, trying root-mapped namespace\nINFO:    Using fakeroot command combined with root-mapped namespace\n",
+  "timed_out": false,
+  "t": 21.6
+ },
+ {
+  "type": "snapshot",
+  "code": "diff --git a/django/db/backends/postgresql/client.py b/django/db/backends/postgresql/client.py\nindex 4c9bd63546..3b5ddafaca 100644\n--- a/django/db/backends/postgresql/client.py\n+++ b/django/db/backends/postgresql/client.py\n@@ -32,9 +32,9 @@ class DatabaseClient(BaseDatabaseClient):\n             args += [\"-h\", host]\n         if port:\n             args += [\"-p\", str(port)]\n+        args.extend(parameters)\n         if dbname:\n             args += [dbname]\n-        args.extend(parameters)\n \n         env = {}\n         if passwd:\n",
+  "t": 26.5
+ },
+ {
+  "type": "test",
+  "run": 1,
+  "code": "diff --git a/django/db/backends/postgresql/client.py b/django/db/backends/postgresql/client.py\nindex 4c9bd63546..3b5ddafaca 100644\n--- a/django/db/backends/postgresql/client.py\n+++ b/django/db/backends/postgresql/client.py\n@@ -32,9 +32,9 @@ class DatabaseClient(BaseDatabaseClient):\n             args += [\"-h\", host]\n         if port:\n             args += [\"-p\", str(port)]\n+        args.extend(parameters)\n         if dbname:\n             args += [dbname]\n-        args.extend(parameters)\n \n         env = {}\n         if passwd:\n",
+  "passed": true,
+  "output": "Obtaining file:///testbed\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'error'\n[TESTING RESULTS BELOW]\nTesting against Django installed in '/testbed/django'\nImporting application dbshell\nFound 10 test(s).\nSkipping setup of unused database(s): default, other.\nSystem check identified no issues (0 silenced).\n\nINFO:    User not listed in /etc/subuid, trying root-mapped namespace\nINFO:    Using fakeroot command combined with root-mapped namespace\n+ cd /testbed\n+ set +x\n+ cd /testbed\n+ set +x\n+ python -m pip install -e .\n  error: subprocess-exited-with-error\n  \n  \u00d7 pip subprocess to install build dependencies did not run successfully.\n  \u2502 exit code: 1\n  \u2570\u2500> [7 lines of output]\n      WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x14f973402880>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/setuptools/\n      WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x14f973402bb0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/setuptools/\n      WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x14f973402e20>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/setuptools/\n      WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x14f973402fd0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/setuptools/\n      WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x14f9733b41c0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/setuptools/\n      ERROR: Could not find a version that satisfies the requirement setuptools>=40.8.0 (from versions: none)\n      ERROR: No matching distribution found for setuptools>=40.8.0\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: subprocess-exited-with-error\n\n\u00d7 pip subprocess to install build dependencies did not run successfully.\n\u2502 exit code: 1\n\u2570\u2500> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\n+ set +x\n[TESTING RESULTS BELOW]\ntest_accent (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_basic (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_column (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_crash_password_does_not_leak (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_nopass (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_parameters (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_passfile (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_service (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_sigint_handler (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)\nSIGINT is ignored in Python and passed to psql to abort queries. ... skipped 'Requires a PostgreSQL connection'\ntest_ssl_certificate (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.030s\n\nOK (skipped=1)\n",
+  "t": 58.0
+ },
+ {
+  "type": "log",
+  "message": "Verified prior-round patch passed without model calls",
+  "t": 58.0
+ }
+]

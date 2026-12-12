@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from math import gcd\nfrom typing import List\n\n\ndef kth_smallest_amount(coins: List[int], k: int) -> int:\n    \"\"\"Return the k-th smallest value in the union of the coins' multiples.\"\"\"\n    n = len(coins)\n    upper = min(coins) * k\n\n    # Precompute every subset LCM. Inclusion-exclusion then counts the\n    # distinct multiples of at least one denomination that are <= x.\n    subset_count = 1 << n\n    lcms = [1] * subset_count\n    signs = [0] * subset_count\n    signs[0] = -1\n    terms = []\n\n    for mask in range(1, subset_count):\n        lowest_bit = mask & -mask\n        coin_index = lowest_bit.bit_length() - 1\n        previous = mask ^ lowest_bit\n\n        previous_lcm = lcms[previous]\n        current_lcm = (\n            previous_lcm // gcd(previous_lcm, coins[coin_index])\n        ) * coins[coin_index]\n\n        lcms[mask] = current_lcm\n        sign = -signs[previous]\n        signs[mask] = sign\n\n        # Such a subset contributes zero throughout the search range.\n        if current_lcm <= upper:\n            terms.append((current_lcm, sign))\n\n    def count_not_greater(x: int) -> int:\n        total = 0\n        for lcm_value, sign in terms:\n            total += sign * (x // lcm_value)\n        return total\n\n    low, high = 1, upper\n    while low < high:\n        middle = (low + high) // 2\n        if count_not_greater(middle) >= k:\n            high = middle\n        else:\n            low = middle + 1\n\n    return low",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 136.4
+}

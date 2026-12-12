@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 166.4,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp6mwpv1i3/test_program.py\", line 49, in <module>\n    check(min_ng_list_size)\n  File \"/tmp/tmp6mwpv1i3/test_program.py\", line 30, in check\n    assert candidate(7, ['AB', 'BC', 'CA', 'CD', 'DE', 'DF', 'XX']) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

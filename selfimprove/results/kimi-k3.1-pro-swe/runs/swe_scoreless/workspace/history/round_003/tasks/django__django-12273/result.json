@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/base.py b/django/db/models/base.py\nindex 844c01e95e..e55c749992 100644\n--- a/django/db/models/base.py\n+++ b/django/db/models/base.py\n@@ -804,8 +804,8 @@ class Model(metaclass=ModelBase):\n         inserted = False\n         for parent, field in meta.parents.items():\n             # Make sure the link fields are synced between parent and self.\n-            if (field and getattr(self, parent._meta.pk.attname) is None and\n-                    getattr(self, field.attname) is not None):\n+            if (field and getattr(self, parent._meta.pk.attname) !=\n+                    getattr(self, field.attname)):\n                 setattr(self, parent._meta.pk.attname, getattr(self, field.attname))\n             parent_inserted = self._save_parents(cls=parent, using=using, update_fields=update_fields)\n             updated = self._save_table(\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "seconds": 239.1
+}

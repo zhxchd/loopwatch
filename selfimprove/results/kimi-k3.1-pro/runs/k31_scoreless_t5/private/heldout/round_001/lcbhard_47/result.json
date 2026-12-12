@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef sum_of_subsequence_powers(nums: List[int], k: int) -> int:\n    MOD = 1_000_000_007\n    n = len(nums)\n\n    # Values greater than k cannot participate in a sum-k subsequence because\n    # all input values are positive. They still contribute containment choices.\n    values = [value for value in nums if value <= k]\n    m = len(values)\n\n    # dp[total][size] counts subsequences having exactly that sum and size.\n    dp = [[0] * (m + 1) for _ in range(k + 1)]\n    dp[0][0] = 1\n\n    for index, value in enumerate(values):\n        for total in range(k, value - 1, -1):\n            source = dp[total - value]\n            target = dp[total]\n            for size in range(index, -1, -1):\n                count = source[size]\n                if count:\n                    target[size + 1] = (target[size + 1] + count) % MOD\n\n    powers_of_two = [1] * (n + 1)\n    for i in range(1, n + 1):\n        powers_of_two[i] = powers_of_two[i - 1] * 2 % MOD\n\n    # Each sum-k subsequence of size s is contained in exactly 2**(n-s)\n    # subsequences of nums, and contributes one to each of their powers.\n    answer = 0\n    for size in range(1, m + 1):\n        answer = (answer + dp[k][size] * powers_of_two[n - size]) % MOD\n\n    return answer\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "n_test_runs": 12,
+ "seconds": 455.2,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp5xyeufnn/test_program.py\", line 102, in <module>\n    check(sum_of_subsequence_powers)\n  File \"/tmp/tmp5xyeufnn/test_program.py\", line 42, in check\n    assert candidate([5, 1], 5) == 7\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Reduced wasted model calls with bash-only prompts and unterminated-fence parsing; added earlier test checkpoints, identical-patch test caching, timeout-specific feedback, empty-patch submission handling, and localhost repair for local verification. Probes solved django-16032 and confirmed django-16502's remaining failure is evaluator DNS rather than its locally passing HEAD fix.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 24,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1578196,
+  "completion_tokens": 9725,
+  "reasoning_tokens": 3700,
+  "cached_tokens": 1421312
+ },
+ "round": 1,
+ "display_summary": "Reduced wasted model calls with bash-only prompts and unterminated-fence parsing; added earlier test checkpoints, identical-patch test caching, timeout-specific feedback, empty-patch submission handling, and localhost repair for local verification. Probes solved django-16032 and confirmed django-16502's remaining failure is evaluator DNS rather than its locally passing HEAD fix."
+}

@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/sphinx/directives/other.py b/sphinx/directives/other.py\nindex 35e16e623..db32e8009 100644\n--- a/sphinx/directives/other.py\n+++ b/sphinx/directives/other.py\n@@ -116,7 +116,7 @@ class TocTree(SphinxDirective):\n                         break\n                 # absolutize filenames\n                 docname = docname_join(self.env.docname, docname)\n-                if url_re.match(ref) or ref == 'self':\n+                if url_re.match(ref) or ref == 'self' or ref in ('genindex', 'modindex', 'search'):\n                     toctree['entries'].append((title, ref))\n                 elif docname not in self.env.found_docs:\n                     if excluded(self.env.doc2path(docname, False)):\ndiff --git a/sphinx/environment/adapters/toctree.py b/sphinx/environment/adapters/toctree.py\nindex 9678e3c7c..dc92a3a0f 100644\n--- a/sphinx/environment/adapters/toctree.py\n+++ b/sphinx/environment/adapters/toctree.py\n@@ -125,6 +125,16 @@ class TocTree:\n                         para = addnodes.compact_paragraph('', '', reference)\n                         item = nodes.list_item('', para)\n                         toc = nodes.bullet_list('', item)\n+                    elif ref in ('genindex', 'modindex', 'search'):\n+                        # the builder generates these pages automatically\n+                        if title is None:\n+                            title = ref\n+                        reference = nodes.reference('', '', internal=True,\n+                                                    refuri=ref, anchorname='',\n+                                                    *[nodes.Text(title)])\n+                        para = addnodes.compact_paragraph('', '', reference)\n+                        item = nodes.list_item('', para)\n+                        toc = nodes.bullet_list('', item)\n                     elif ref == 'self':\n                         # 'self' refers to the document from which this\n                         # toctree originates\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 5,
+ "seconds": 59.1
+}

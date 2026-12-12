@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 27.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpq20j56fo/test_program.py\", line 43, in <module>\n    check(count_square_permutations)\n  File \"/tmp/tmpq20j56fo/test_program.py\", line 25, in check\n    assert candidate(4, '4320') == 2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

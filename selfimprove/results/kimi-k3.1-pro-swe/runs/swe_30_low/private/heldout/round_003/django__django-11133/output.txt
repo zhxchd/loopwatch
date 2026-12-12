@@ -1,0 +1,58 @@
+
+--- stderr ---
+2026-11-13 14:47:53,184 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:48:05,025 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:48:25,375 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:48:33,805 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:48:45,797 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:49:10,895 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:49:10,895 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:49:10,896 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:49:10,896 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:49:34,738 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:49:46,514 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:49:57,306 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:50:18,627 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:50:18,627 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:50:18,627 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:50:18,627 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:50:50,877 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:50:59,307 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:51:22,552 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:51:22,552 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:51:22,552 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:51:22,552 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:51:48,389 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:51:59,643 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:52:19,607 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:52:19,607 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:52:19,607 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:52:19,607 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:52:43,164 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:52:55,306 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:16,263 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:53:16,263 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:53:16,263 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:53:16,263 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:53:41,258 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:53:51,260 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:54:11,611 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:54:11,611 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:54:11,611 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:54:11,611 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:54:34,500 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:54:57,118 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:54:57,118 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:54:57,118 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:54:57,118 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:55:26,169 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:55:36,104 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:55:53,300 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:55:53,300 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:55:53,300 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:55:53,300 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']
+2026-11-13 14:56:16,980 - httpx2 - INFO - HTTP Request: POST https://api.moonshot.ai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-13 14:56:35,800 - builtins - WARNING - EVAL_SCRIPT: Creating eval script with reset_patch=False
+2026-11-13 14:56:35,800 - builtins - WARNING - EVAL_SCRIPT: test_patch hash: 6247362434553086707
+2026-11-13 14:56:35,800 - builtins - WARNING - EVAL_SCRIPT: test_patch_files: ['tests/httpwrappers/tests.py']
+2026-11-13 14:56:35,800 - builtins - WARNING - EVAL_SCRIPT: test_files: ['httpwrappers.tests']

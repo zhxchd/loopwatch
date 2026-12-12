@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 3,
+ "n_test_runs": 0,
+ "seconds": 307.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmp2qvflmgb/test_program.py\", line 74, in <module>\n    check(count_in_degree_sequences)\n  File \"/tmp/tmp2qvflmgb/test_program.py\", line 28, in check\n    assert candidate(3, '010') == 14\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/lookups.py b/django/db/models/lookups.py\nindex 866e38df83..ce54d2ef38 100644\n--- a/django/db/models/lookups.py\n+++ b/django/db/models/lookups.py\n@@ -420,7 +420,7 @@ class In(FieldGetDbPrepValueIterableMixin, BuiltinLookup):\n \n         if isinstance(self.rhs, Query):\n             self.rhs.clear_ordering(clear_default=True)\n-            if not self.rhs.has_select_fields:\n+            if not self.rhs.values_select:\n                 self.rhs.clear_select_clause()\n                 self.rhs.add_fields([\"pk\"])\n         return super().get_prep_lookup()\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 16,
+ "seconds": 180.9
+}

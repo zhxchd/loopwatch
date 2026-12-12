@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Hardened shell-block parsing, prevented empty-assistant API errors, capped the agent at 20 total turns, added official-test checkpoints and budget warnings, and guaranteed latest-patch snapshot/testing/fallback. Probe improved django-14725 from failed to solved; django-12273 now fails normally with test feedback rather than exhausting its budget untested.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 13,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 508181,
+  "completion_tokens": 5724,
+  "reasoning_tokens": 1701,
+  "cached_tokens": 399360
+ },
+ "round": 0,
+ "display_summary": "Hardened shell-block parsing, prevented empty-assistant API errors, capped the agent at 20 total turns, added official-test checkpoints and budget warnings, and guaranteed latest-patch snapshot/testing/fallback. Probe improved django-14725 from failed to solved; django-12273 now fails normally with test feedback rather than exhausting its budget untested."
+}

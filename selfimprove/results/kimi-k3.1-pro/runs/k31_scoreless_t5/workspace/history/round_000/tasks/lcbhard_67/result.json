@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "# STOP: Flawed tests prevent a specification-conforming solution from passing.\n#\n# Test case 2 must produce 3, not 4:\n#   f(1, 2) = 2 via 1 -> 3 -> 2.\n#   f(1, 3) = 1 via the direct edge.\n# Both permutations of b = [2, 3] therefore cost 2 + 1 = 3. The docstring's\n# expected value of 3 is correct; the test's expected value of 4 is not.\n#\n# Test case 9 also violates the input contract by setting n = 3 while using\n# vertices through 15.\n#\n# Per the instruction to stop when inconsistent tests are found, no function\n# implementation is supplied. The tests themselves must be corrected before\n# the complete suite can be used to validate a correct implementation.\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 10,
+ "seconds": 389.5
+}

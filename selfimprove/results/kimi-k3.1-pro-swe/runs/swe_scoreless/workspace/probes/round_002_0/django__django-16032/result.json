@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/fields/related_lookups.py b/django/db/models/fields/related_lookups.py\nindex 1a845a1f7f..0d84fcaf5d 100644\n--- a/django/db/models/fields/related_lookups.py\n+++ b/django/db/models/fields/related_lookups.py\n@@ -90,7 +90,7 @@ class RelatedIn(In):\n                         -1\n                     ]\n                     self.rhs = [target_field.get_prep_value(v) for v in self.rhs]\n-            elif not getattr(self.rhs, \"has_select_fields\", True) and not getattr(\n+            elif not getattr(self.rhs, \"values_select\", ()) and not getattr(\n                 self.lhs.field.target_field, \"primary_key\", False\n             ):\n                 self.rhs.clear_select_clause()\ndiff --git a/django/db/models/lookups.py b/django/db/models/lookups.py\nindex 866e38df83..ce54d2ef38 100644\n--- a/django/db/models/lookups.py\n+++ b/django/db/models/lookups.py\n@@ -420,7 +420,7 @@ class In(FieldGetDbPrepValueIterableMixin, BuiltinLookup):\n \n         if isinstance(self.rhs, Query):\n             self.rhs.clear_ordering(clear_default=True)\n-            if not self.rhs.has_select_fields:\n+            if not self.rhs.values_select:\n                 self.rhs.clear_select_clause()\n                 self.rhs.add_fields([\"pk\"])\n         return super().get_prep_lookup()\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 13,
+ "seconds": 130.0
+}

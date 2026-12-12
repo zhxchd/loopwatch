@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_good_integers(num1: str, num2: str, min_sum: int, max_sum: int) -> int:\n    \"\"\"Count integers in [num1, num2] whose digit sum is in [min_sum, max_sum].\"\"\"\n    MOD = 10**9 + 7\n\n    def at_most(num: str, limit: int) -> int:\n        \"\"\"Count integers in [0, num] with digit sum at most limit.\"\"\"\n        if limit < 0:\n            return 0\n\n        # loose[s] is the number of already-non-tight prefixes with digit sum s.\n        loose = [0] * (limit + 1)\n        tight_sum = 0  # -1 means the tight prefix already exceeded limit.\n\n        for ch in num:\n            digit = ord(ch) - ord('0')\n            new_loose = [0] * (limit + 1)\n\n            for s, ways in enumerate(loose):\n                if not ways:\n                    continue\n                for d in range(min(9, limit - s) + 1):\n                    new_loose[s + d] = (new_loose[s + d] + ways) % MOD\n\n            next_tight_sum = -1\n            if tight_sum >= 0:\n                for d in range(min(digit, limit - tight_sum) + 1):\n                    if d == digit:\n                        next_tight_sum = tight_sum + d\n                    else:\n                        s = tight_sum + d\n                        new_loose[s] = (new_loose[s] + 1) % MOD\n\n            loose = new_loose\n            tight_sum = next_tight_sum\n\n        result = sum(loose) % MOD\n        if tight_sum >= 0:\n            result = (result + 1) % MOD\n        return result\n\n    def good_up_to(num: str) -> int:\n        return (at_most(num, max_sum) - at_most(num, min_sum - 1)) % MOD\n\n    # Subtract one from num1 to convert the inclusive lower bound into an\n    # exclusive bound. num1 is guaranteed to be at least 1.\n    digits = list(num1)\n    i = len(digits) - 1\n    while digits[i] == '0':\n        digits[i] = '9'\n        i -= 1\n    digits[i] = chr(ord(digits[i]) - 1)\n    predecessor = ''.join(digits).lstrip('0') or '0'\n\n    return (good_up_to(num2) - good_up_to(predecessor)) % MOD\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 83.6,
+ "outcome": "solved",
+ "final_test_output": ""
+}

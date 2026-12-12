@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from math import gcd\nfrom typing import List\n\n\ndef kth_smallest_amount(coins: List[int], k: int) -> int:\n    # If one denomination divides another, every amount produced by the larger\n    # denomination is already produced by the smaller one.\n    denominations = sorted(coins)\n    essential = []\n    for coin in denominations:\n        if not any(coin % smaller == 0 for smaller in essential):\n            essential.append(coin)\n\n    # The smallest denomination alone supplies k amounts by this point.\n    upper_bound = essential[0] * k\n\n    # Each term is (LCM of a nonempty subset, inclusion-exclusion sign).\n    # Terms whose LCM exceeds the upper bound always contribute zero.\n    terms = []\n\n    def build_terms(start: int, current_lcm: int, subset_size: int) -> None:\n        for i in range(start, len(essential)):\n            coin = essential[i]\n            next_lcm = current_lcm // gcd(current_lcm, coin) * coin\n            if next_lcm > upper_bound:\n                continue\n\n            sign = 1 if subset_size % 2 == 0 else -1\n            terms.append((next_lcm, sign))\n            build_terms(i + 1, next_lcm, subset_size + 1)\n\n    build_terms(0, 1, 0)\n\n    def amount_count(limit: int) -> int:\n        total = 0\n        for lcm_value, sign in terms:\n            total += sign * (limit // lcm_value)\n        return total\n\n    low, high = 0, upper_bound\n    while low < high:\n        middle = (low + high) // 2\n        if amount_count(middle) >= k:\n            high = middle\n        else:\n            low = middle + 1\n\n    return low\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 113.0
+}

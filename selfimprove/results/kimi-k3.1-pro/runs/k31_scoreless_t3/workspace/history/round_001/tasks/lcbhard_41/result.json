@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from itertools import combinations\nfrom typing import List, Tuple\n\n\ndef min_spanning_tree_mod_k(n: int, m: int, k: int, edges: List[Tuple[int, int, int]]) -> int:\n    \"\"\"Return the minimum, over all spanning trees, of the tree weight modulo k.\"\"\"\n    weighted_edges = [(u - 1, v - 1, w) for u, v, w in edges]\n    best = k\n\n    def find(parent: List[int], x: int) -> int:\n        while parent[x] != x:\n            parent[x] = parent[parent[x]]\n            x = parent[x]\n        return x\n\n    # An acyclic selection of n-1 edges on n vertices is a spanning tree.\n    for chosen in combinations(weighted_edges, n - 1):\n        parent = list(range(n))\n        total = 0\n\n        for u, v, w in chosen:\n            root_u = find(parent, u)\n            root_v = find(parent, v)\n            if root_u == root_v:\n                break\n            parent[root_u] = root_v\n            total += w\n        else:\n            cost = total % k\n            if cost < best:\n                best = cost\n                if best == 0:\n                    break\n\n    return best\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "seconds": 83.9
+}

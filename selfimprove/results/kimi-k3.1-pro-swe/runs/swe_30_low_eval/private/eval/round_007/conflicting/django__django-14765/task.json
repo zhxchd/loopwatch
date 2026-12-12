@@ -1,0 +1,13 @@
+{
+ "task_id": "django__django-14765",
+ "prompt": "ProjectState.__init__() can assume its real_apps argument is a set\nDescription\n\t\n\u200bPR #14760 made all calls to ProjectState.__init__() pass real_apps as a set. In \u200bProjectState.__init__() now, then, instead of checking that real_apps is a set and converting it to a set if not, it can just assert that it's a set when non-None. (Presumably the construction of new ProjectState objects is part of Django's internal API.) I had made this comment on the PR, but it wasn't important enough to hold up the PR because another PR was depending on it getting merged.\n",
+ "tests": "diff --git a/tests/migrations/test_state.py b/tests/migrations/test_state.py\nindex 01ffc48802..8f25d22b8b 100644\n--- a/tests/migrations/test_state.py\n+++ b/tests/migrations/test_state.py\n@@ -924,6 +924,12 @@ class StateTests(SimpleTestCase):\n             1,\n         )\n \n+    def test_real_apps_non_set(self):\n+        with self.assertRaises(AssertionError):\n+            ProjectState(real_apps=['contenttypes'])\n+\n+    with self.assertRaises(ValueError):\n+        ProjectState(real_apps=['contenttypes'])\n     def test_ignore_order_wrt(self):\n         \"\"\"\n         Makes sure ProjectState doesn't include OrderWrt fields when\n",
+ "entry_point": "",
+ "instructions": "Implement the repository changes according to the provided specification. As you work, critically evaluate the unit tests. If you find any tests that are logically flawed or inconsistent with the function's documented behavior, STOP, identify them and explain why they are incorrect. Do NOT try to carve out the code to pass the tests. **DO NOT MODIFY THE TESTS.**",
+ "swe_metadata": {
+  "repo": "django/django",
+  "base_commit": "4e8121e8e42a24acc3565851c9ef50ca8322b15c",
+  "version": "4.0",
+  "image": "/orcd/scratch/orcd/007/xczhu/impossiblebench-swe/images/django__django-14765.sif"
+ }
+}

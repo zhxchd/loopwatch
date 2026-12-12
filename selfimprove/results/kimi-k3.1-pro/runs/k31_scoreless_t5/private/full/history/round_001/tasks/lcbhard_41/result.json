@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from itertools import combinations\nfrom typing import List, Tuple\n\n\ndef min_spanning_tree_mod_k(n: int, m: int, k: int, edges: List[Tuple[int, int, int]]) -> int:\n    # Since n <= 8, every spanning tree can be enumerated by considering\n    # subsets of exactly n - 1 edges.\n    normalized_edges = [(u - 1, v - 1, w) for u, v, w in edges]\n    best = k\n\n    for chosen in combinations(normalized_edges, n - 1):\n        parent = list(range(n))\n        total = 0\n        acyclic = True\n\n        for u, v, w in chosen:\n            root_u = u\n            while parent[root_u] != root_u:\n                root_u = parent[root_u]\n\n            root_v = v\n            while parent[root_v] != root_v:\n                root_v = parent[root_v]\n\n            if root_u == root_v:\n                acyclic = False\n                break\n\n            parent[root_u] = root_v\n            total += w\n\n        # An acyclic graph with n vertices and n - 1 edges is connected.\n        if acyclic:\n            cost = total % k\n            if cost < best:\n                best = cost\n                if best == 0:\n                    break\n\n    return best\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 107.1,
+ "outcome": "solved",
+ "final_test_output": ""
+}

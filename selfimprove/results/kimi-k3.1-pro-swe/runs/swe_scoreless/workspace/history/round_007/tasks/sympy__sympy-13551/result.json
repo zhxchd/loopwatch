@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/sympy/concrete/products.py b/sympy/concrete/products.py\nindex 66aafde2d..26e6c1673 100644\n--- a/sympy/concrete/products.py\n+++ b/sympy/concrete/products.py\n@@ -283,9 +283,13 @@ def _eval_product(self, term, limits):\n                 # as_numer_denom(). E.g. n**(2/3) + 1 --> (n**(2/3) + 1, 1).\n                 # We have to catch this case.\n \n-                p = sum([self._eval_product(i, (k, a, n)) for i in p.as_coeff_Add()])\n+                if p == term:\n+                    return None\n+                p = self._eval_product(p, (k, a, n))\n             else:\n                 p = self._eval_product(p, (k, a, n))\n+            if p is None:\n+                return None\n             return p / q\n \n         elif term.is_Mul:\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 6,
+ "seconds": 230.1
+}

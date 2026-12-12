@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/django/db/models/expressions.py b/django/db/models/expressions.py\nindex c1a76584f0..46d6025749 100644\n--- a/django/db/models/expressions.py\n+++ b/django/db/models/expressions.py\n@@ -869,6 +869,11 @@ class ExpressionWrapper(Expression):\n     def __repr__(self):\n         return \"{}({})\".format(self.__class__.__name__, self.expression)\n \n+    def get_group_by_cols(self, alias=None):\n+        expression = self.expression.copy()\n+        expression.output_field = self.output_field\n+        return expression.get_group_by_cols(alias)\n+\n \n class When(Expression):\n     template = 'WHEN %(condition)s THEN %(result)s'\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 6,
+ "seconds": 72.8
+}

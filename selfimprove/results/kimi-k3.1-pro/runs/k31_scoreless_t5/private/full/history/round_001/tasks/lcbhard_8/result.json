@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "import math\nfrom typing import List\n\n\ndef kth_smallest_amount(coins: List[int], k: int) -> int:\n    # A denomination that is a multiple of a smaller denomination contributes\n    # no new amounts and can be discarded.\n    denominations: List[int] = []\n    for coin in sorted(coins):\n        if not any(coin % smaller == 0 for smaller in denominations):\n            denominations.append(coin)\n\n    # The k-th amount cannot exceed k copies of the smallest denomination.\n    upper = denominations[0] * k\n\n    # Precompute inclusion-exclusion terms for counting amounts <= x:\n    # sum floor(x / lcm(subset)), with odd-sized subsets added and even-sized\n    # subsets subtracted.\n    terms = []\n\n    def build_terms(start: int, current_lcm: int, sign: int) -> None:\n        for i in range(start, len(denominations)):\n            coin = denominations[i]\n            next_lcm = current_lcm * coin // math.gcd(current_lcm, coin)\n            if next_lcm > upper:\n                # Extending this subset can only produce still larger LCMs.\n                continue\n            terms.append((next_lcm, sign))\n            build_terms(i + 1, next_lcm, -sign)\n\n    build_terms(0, 1, 1)\n\n    def count_not_exceeding(amount: int) -> int:\n        return sum(sign * (amount // value) for value, sign in terms)\n\n    lower = 1\n    while lower < upper:\n        middle = (lower + upper) // 2\n        if count_not_exceeding(middle) >= k:\n            upper = middle\n        else:\n            lower = middle + 1\n\n    return lower\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 45.0,
+ "outcome": "solved",
+ "final_test_output": ""
+}

@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 133.3,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpogyrw_zv/test_program.py\", line 47, in <module>\n    check(min_time_to_reduce_sum)\n  File \"/tmp/tmpogyrw_zv/test_program.py\", line 22, in check\n    assert candidate([65], [3], 69) == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

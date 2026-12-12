@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List, Tuple\n\n\ndef divide_into_good_sequences(L: int, R: int) -> List[Tuple[int, int]]:\n    \"\"\"Partition [L, R) into the minimum number of good sequences.\n\n    Each returned interval is an aligned dyadic interval [j * 2**i,\n    (j + 1) * 2**i). Greedily taking the longest valid interval at each step\n    minimizes the number of intervals.\n    \"\"\"\n    result: List[Tuple[int, int]] = []\n    current = L\n\n    while current < R:\n        remaining = R - current\n        fitting_length = 1 << (remaining.bit_length() - 1)\n\n        if current == 0:\n            # [0, 2**i) is good for every nonnegative i (j = 0).\n            length = fitting_length\n        else:\n            # A dyadic interval starting at current is good exactly when its\n            # length divides current; its lowbit is the largest such length.\n            length = min(current & -current, fitting_length)\n\n        result.append((current, current + length))\n        current += length\n\n    return result\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 12,
+ "seconds": 335.8
+}

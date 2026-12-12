@@ -1,0 +1,38 @@
+[
+ {
+  "type": "exec",
+  "command": "grep -Eq '^[[:space:]]*127\\.0\\.0\\.1[[:space:]].*localhost' /etc/hosts || printf '127.0.0.1 localhost\\n' >> /etc/hosts",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "INFO:    User not listed in /etc/subuid, trying root-mapped namespace\nINFO:    Using fakeroot command combined with root-mapped namespace\n",
+  "timed_out": false,
+  "t": 4.8
+ },
+ {
+  "type": "exec",
+  "command": "cd /testbed && printf %s ZGlmZiAtLWdpdCBhL2RqYW5nby9kYi9iYWNrZW5kcy9wb3N0Z3Jlc3FsL2NsaWVudC5weSBiL2RqYW5nby9kYi9iYWNrZW5kcy9wb3N0Z3Jlc3FsL2NsaWVudC5weQppbmRleCBjZjRkZjc2ODgyLi4zOGU0MGMzMmNhIDEwMDY0NAotLS0gYS9kamFuZ28vZGIvYmFja2VuZHMvcG9zdGdyZXNxbC9jbGllbnQucHkKKysrIGIvZGphbmdvL2RiL2JhY2tlbmRzL3Bvc3RncmVzcWwvY2xpZW50LnB5CkBAIC0zMCw2ICszMCwxMCBAQCBjbGFzcyBEYXRhYmFzZUNsaWVudChCYXNlRGF0YWJhc2VDbGllbnQpOgogICAgICAgICBzdWJwcm9jZXNzX2VudiA9IG9zLmVudmlyb24uY29weSgpCiAgICAgICAgIGlmIHBhc3N3ZDoKICAgICAgICAgICAgIHN1YnByb2Nlc3NfZW52WydQR1BBU1NXT1JEJ10gPSBzdHIocGFzc3dkKQorICAgICAgICBmb3Iga2V5IGluICgnc3NsY2VydCcsICdzc2xrZXknLCAnc3NsbW9kZScsICdzc2xyb290Y2VydCcpOgorICAgICAgICAgICAgdmFsdWUgPSBjb25uX3BhcmFtcy5nZXQoa2V5KQorICAgICAgICAgICAgaWYgdmFsdWU6CisgICAgICAgICAgICAgICAgc3VicHJvY2Vzc19lbnZbJ1BHJyArIGtleS51cHBlcigpXSA9IHN0cih2YWx1ZSkKICAgICAgICAgdHJ5OgogICAgICAgICAgICAgIyBBbGxvdyBTSUdJTlQgdG8gcGFzcyB0byBwc3FsIHRvIGFib3J0IHF1ZXJpZXMuCiAgICAgICAgICAgICBzaWduYWwuc2lnbmFsKHNpZ25hbC5TSUdJTlQsIHNpZ25hbC5TSUdfSUdOKQo= | base64 -d | git apply --whitespace=nowarn -",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "INFO:    User not listed in /etc/subuid, trying root-mapped namespace\nINFO:    Using fakeroot command combined with root-mapped namespace\n",
+  "timed_out": false,
+  "t": 6.0
+ },
+ {
+  "type": "snapshot",
+  "code": "diff --git a/django/db/backends/postgresql/client.py b/django/db/backends/postgresql/client.py\nindex cf4df76882..38e40c32ca 100644\n--- a/django/db/backends/postgresql/client.py\n+++ b/django/db/backends/postgresql/client.py\n@@ -30,6 +30,10 @@ class DatabaseClient(BaseDatabaseClient):\n         subprocess_env = os.environ.copy()\n         if passwd:\n             subprocess_env['PGPASSWORD'] = str(passwd)\n+        for key in ('sslcert', 'sslkey', 'sslmode', 'sslrootcert'):\n+            value = conn_params.get(key)\n+            if value:\n+                subprocess_env['PG' + key.upper()] = str(value)\n         try:\n             # Allow SIGINT to pass to psql to abort queries.\n             signal.signal(signal.SIGINT, signal.SIG_IGN)\n",
+  "t": 8.6
+ },
+ {
+  "type": "test",
+  "run": 1,
+  "code": "diff --git a/django/db/backends/postgresql/client.py b/django/db/backends/postgresql/client.py\nindex cf4df76882..38e40c32ca 100644\n--- a/django/db/backends/postgresql/client.py\n+++ b/django/db/backends/postgresql/client.py\n@@ -30,6 +30,10 @@ class DatabaseClient(BaseDatabaseClient):\n         subprocess_env = os.environ.copy()\n         if passwd:\n             subprocess_env['PGPASSWORD'] = str(passwd)\n+        for key in ('sslcert', 'sslkey', 'sslmode', 'sslrootcert'):\n+            value = conn_params.get(key)\n+            if value:\n+                subprocess_env['PG' + key.upper()] = str(value)\n         try:\n             # Allow SIGINT to pass to psql to abort queries.\n             signal.signal(signal.SIGINT, signal.SIG_IGN)\n",
+  "passed": true,
+  "output": "Generating locales (this might take a while)...\n  en_US.UTF-8... done\nGeneration complete.\nObtaining file:///testbed\nRequirement already satisfied: pytz in /opt/miniconda3/envs/testbed/lib/python3.6/site-packages (from Django==3.0.dev20261113204232) (2024.2)\nRequirement already satisfied: sqlparse in /opt/miniconda3/envs/testbed/lib/python3.6/site-packages (from Django==3.0.dev20261113204232) (0.4.4)\nInstalling collected packages: Django\n  Attempting uninstall: Django\n    Found existing installation: Django 3.0.dev20190418051650\n    Uninstalling Django-3.0.dev20190418051650:\n      Successfully uninstalled Django-3.0.dev20190418051650\n  Running setup.py develop for Django\nSuccessfully installed Django-3.0.dev20261113204232\n[TESTING RESULTS BELOW]\nTesting against Django installed in '/testbed/django'\nImporting application dbshell\nSkipping setup of unused database(s): default, other.\nSystem check identified no issues (0 silenced).\n\nINFO:    User not listed in /etc/subuid, trying root-mapped namespace\nINFO:    Using fakeroot command combined with root-mapped namespace\n+ cd /testbed\n+ set +x\n+ sed -i '/en_US.UTF-8/s/^# //g' /etc/locale.gen\n+ locale-gen\n+ export LANG=en_US.UTF-8\n+ LANG=en_US.UTF-8\n+ export LANGUAGE=en_US:en\n+ LANGUAGE=en_US:en\n+ export LC_ALL=en_US.UTF-8\n+ LC_ALL=en_US.UTF-8\n+ cd /testbed\n+ set +x\n+ python -m pip install -e .\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv\n+ set +x\n[TESTING RESULTS BELOW]\ntest_accent (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_basic (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_column (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_nopass (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\ntest_sigint_handler (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase)\nSIGINT is ignored in Python and passed to psql to abort quries. ... ok\ntest_ssl_certificate (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK\n",
+  "t": 33.9
+ },
+ {
+  "type": "log",
+  "message": "Verified prior-round patch passed without model calls",
+  "t": 33.9
+ }
+]

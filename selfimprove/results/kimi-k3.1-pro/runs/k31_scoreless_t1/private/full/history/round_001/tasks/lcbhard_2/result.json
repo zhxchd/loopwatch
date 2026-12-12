@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 12.8,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmphp762oxz/test_program.py\", line 45, in <module>\n    check(count_valid_colorings)\n  File \"/tmp/tmphp762oxz/test_program.py\", line 26, in check\n    assert candidate(3, 3) == 6\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

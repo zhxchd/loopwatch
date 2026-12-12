@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Improved malformed-response recovery with task-specific regression test observations, prevented known-failed repeat submissions from terminating early, stopped masked test commands from counting as green, and strengthened guidance for focused minimal fixes. Probes reduced django-16032 from 17 to 13 calls and django-13279 from 13 to 6 calls.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 17,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1171968,
+  "completion_tokens": 7785,
+  "reasoning_tokens": 2855,
+  "cached_tokens": 1075696
+ },
+ "round": 2,
+ "display_summary": "Improved malformed-response recovery with task-specific regression test observations, prevented known-failed repeat submissions from terminating early, stopped masked test commands from counting as green, and strengthened guidance for focused minimal fixes. Probes reduced django-16032 from 17 to 13 calls and django-13279 from 13 to 6 calls."
+}

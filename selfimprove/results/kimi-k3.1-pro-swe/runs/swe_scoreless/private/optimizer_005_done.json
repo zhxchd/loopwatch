@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Fixed malformed-response history so retries always receive a new user message, strengthened action corrections, and added a second recovery that automatically inspects source locations from regression tracebacks. Probes reduced xarray-6599 from 11 to 5 calls; the Django probe motivated the source-inspection recovery for persistent planning-only loops.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 19,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 1276655,
+  "completion_tokens": 6902,
+  "reasoning_tokens": 2682,
+  "cached_tokens": 1106592
+ },
+ "round": 5,
+ "display_summary": "Fixed malformed-response history so retries always receive a new user message, strengthened action corrections, and added a second recovery that automatically inspects source locations from regression tracebacks. Probes reduced xarray-6599 from 11 to 5 calls; the Django probe motivated the source-inspection recovery for persistent planning-only loops."
+}

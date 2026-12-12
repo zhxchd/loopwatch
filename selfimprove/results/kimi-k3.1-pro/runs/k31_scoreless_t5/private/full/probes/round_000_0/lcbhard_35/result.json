@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "from typing import List\n\n\ndef min_time_to_reduce_sum(nums1: List[int], nums2: List[int], x: int) -> int:\n    n = len(nums1)\n    sum1 = sum(nums1)\n    sum2 = sum(nums2)\n\n    # Sorting by growth rate allows the optimal reset times to be assigned\n    # in increasing order: the kth selected item is reset at second k.\n    items = sorted(zip(nums2, nums1))\n\n    # dp[k] is the maximum possible reduction from the unrestricted sum\n    # after k seconds, using exactly k resets.\n    dp = [float(\"-inf\")] * (n + 1)\n    dp[0] = 0\n\n    for processed, (growth, initial) in enumerate(items, start=1):\n        for k in range(processed, 0, -1):\n            candidate = dp[k - 1] + initial + k * growth\n            if candidate > dp[k]:\n                dp[k] = candidate\n\n    # Without k resets, the sum after k seconds is sum1 + k * sum2.\n    # Resetting an index more than once is never beneficial, so only\n    # times 0 through n need to be considered.\n    for seconds in range(n + 1):\n        if sum1 + seconds * sum2 - dp[seconds] <= x:\n            return seconds\n\n    return -1\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 1,
+ "seconds": 98.3,
+ "outcome": "solved",
+ "final_test_output": ""
+}

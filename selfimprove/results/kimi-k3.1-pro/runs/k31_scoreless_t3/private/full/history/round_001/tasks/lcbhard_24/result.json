@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 1,
+ "n_test_runs": 0,
+ "seconds": 30.8,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpl3sot4lr/test_program.py\", line 76, in <module>\n    check(count_good_arrays)\n  File \"/tmp/tmpl3sot4lr/test_program.py\", line 29, in check\n    assert candidate(3, 2, 1) == 4\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

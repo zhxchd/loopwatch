@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "diff --git a/sympy/concrete/products.py b/sympy/concrete/products.py\nindex 66aafde2d..11b000483 100644\n--- a/sympy/concrete/products.py\n+++ b/sympy/concrete/products.py\n@@ -278,15 +278,14 @@ def _eval_product(self, term, limits):\n             p, q = term.as_numer_denom()\n             q = self._eval_product(q, (k, a, n))\n             if q.is_Number:\n-\n-                # There is expression, which couldn't change by\n-                # as_numer_denom(). E.g. n**(2/3) + 1 --> (n**(2/3) + 1, 1).\n-                # We have to catch this case.\n-\n-                p = sum([self._eval_product(i, (k, a, n)) for i in p.as_coeff_Add()])\n+                # A product of a sum is not the sum of the products of its\n+                # terms. If the sum cannot be evaluated as a whole, leave the\n+                # product unevaluated.\n+                return None\n             else:\n                 p = self._eval_product(p, (k, a, n))\n-            return p / q\n+                if p is not None:\n+                    return p / q\n \n         elif term.is_Mul:\n             exclude, include = [], []\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 7,
+ "seconds": 99.0
+}

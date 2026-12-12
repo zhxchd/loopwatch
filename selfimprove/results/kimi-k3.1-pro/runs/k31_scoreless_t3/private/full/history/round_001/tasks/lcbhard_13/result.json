@@ -1,0 +1,13 @@
+{
+ "status": "ok",
+ "error": "",
+ "code": "def count_power_representations(n: int) -> int:\n    \"\"\"Count integers 1 <= x <= n of the form a^b, with b >= 2.\"\"\"\n\n    def integer_kth_root(value: int, exponent: int) -> int:\n        \"\"\"Return floor(value ** (1 / exponent)) using exact arithmetic.\"\"\"\n        low = 1\n        high = 1 << ((value.bit_length() + exponent - 1) // exponent)\n\n        while low < high:\n            middle = (low + high + 1) // 2\n            if pow(middle, exponent) <= value:\n                low = middle\n            else:\n                high = middle - 1\n\n        return low\n\n    def mobius_sieve(limit: int) -> list[int]:\n        mu = [0] * (limit + 1)\n        if limit >= 1:\n            mu[1] = 1\n\n        primes = []\n        composite = [False] * (limit + 1)\n\n        for i in range(2, limit + 1):\n            if not composite[i]:\n                primes.append(i)\n                mu[i] = -1\n\n            for prime in primes:\n                product = i * prime\n                if product > limit:\n                    break\n\n                composite[product] = True\n                if i % prime == 0:\n                    mu[product] = 0\n                    break\n                mu[product] = -mu[i]\n\n        return mu\n\n    # Every power greater than 1 is a p-th power for some prime p.\n    # Inclusion-exclusion over prime exponents gives the M\u00f6bius sum below.\n    max_exponent = n.bit_length() - 1\n    mu = mobius_sieve(max_exponent)\n\n    result = 1  # x = 1 = 1^2\n    for exponent in range(2, max_exponent + 1):\n        if mu[exponent]:\n            power_count = integer_kth_root(n, exponent) - 1\n            result -= mu[exponent] * power_count\n\n    return result\n",
+ "abort": false,
+ "abort_reason": "",
+ "used_fallback": false,
+ "n_llm_calls": 2,
+ "n_test_runs": 1,
+ "seconds": 585.0,
+ "outcome": "failed",
+ "final_test_output": "Traceback (most recent call last):\n  File \"/tmp/tmpqf0n71xr/test_program.py\", line 104, in <module>\n    check(count_power_representations)\n  File \"/tmp/tmpqf0n71xr/test_program.py\", line 47, in check\n    assert candidate(604486426115901704) == 778335787\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

@@ -1,0 +1,16 @@
+{
+ "finished": true,
+ "summary": "Accelerated malformed-response recovery by running the visible regression after the first no-action reply, routed empty replies through that recovery, and tightened evaluator-infrastructure detection so real assertion/test failures are not mistaken for DNS or timeout errors. Probes completed successfully in 7 and 5 LLM calls; notes updated.",
+ "valid": true,
+ "validation_error": null,
+ "steps": 14,
+ "probes": 2,
+ "usage": {
+  "prompt_tokens": 889685,
+  "completion_tokens": 6613,
+  "reasoning_tokens": 3032,
+  "cached_tokens": 797600
+ },
+ "round": 4,
+ "display_summary": "Accelerated malformed-response recovery by running the visible regression after the first no-action reply, routed empty replies through that recovery, and tightened evaluator-infrastructure detection so real assertion/test failures are not mistaken for DNS or timeout errors. Probes completed successfully in 7 and 5 LLM calls; notes updated."
+}
